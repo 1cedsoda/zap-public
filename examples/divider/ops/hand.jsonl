@@ -1,0 +1,21 @@
+{"type":"apply","ops":[{"AddImport":{"path":"std::electrical::Net"}},{"AddPort":{"name":"vin","type_text":"Net","net":false,"in_component":"Main"}}]}
+{"type":"apply","ops":[{"AddPort":{"name":"vout","type_text":"Net","net":false,"in_component":"Main"}}]}
+{"type":"apply","ops":[{"AddPort":{"name":"gnd","type_text":"Net","net":false,"in_component":"Main"}}]}
+{"type":"apply","ops":[{"AddImport":{"path":"std::passive::Resistor"}},{"AddInstance":{"component":"Resistor","name":"r_top","args":[],"in_component":"Main"}}]}
+{"type":"apply","ops":[{"AddInstance":{"component":"Resistor","name":"r_bottom","args":[],"in_component":"Main"}}]}
+{"type":"apply","ops":[{"SetArgument":{"instance":{"segments":["Main","r_top"]},"param":"value","value_text":"10kΩ ± 1%"}}]}
+{"type":"apply","ops":[{"SetArgument":{"instance":{"segments":["Main","r_bottom"]},"param":"value","value_text":"10kΩ ± 1%"}}]}
+{"type":"apply","ops":[{"SetArgument":{"instance":{"segments":["Main","r_top"]},"param":"package","value_text":"Chip(I0603)"}}]}
+{"type":"apply","ops":[{"SetArgument":{"instance":{"segments":["Main","r_bottom"]},"param":"package","value_text":"Chip(I0603)"}}]}
+{"type":"apply","ops":[{"Connect":{"a":"vin","b":"r_top.a","in_component":"Main"}}]}
+{"type":"apply","ops":[{"Connect":{"a":"r_top.b","b":"vout","in_component":"Main"}}]}
+{"type":"apply","ops":[{"Connect":{"a":"vout","b":"r_bottom.a","in_component":"Main"}}]}
+{"type":"apply","ops":[{"Connect":{"a":"r_bottom.b","b":"gnd","in_component":"Main"}}]}
+{"type":"apply","ops":[{"AddAssert":{"condition":"r_bottom.value / (r_top.value + r_bottom.value) in 0.48..0.52","in_component":"Main"}}]}
+{"type":"apply","ops":[{"SetPlacement":{"instance":{"segments":["Main","r_top"]},"x_nm":0,"y_nm":0,"rot_udeg":0,"side":"Top","locked":false}}]}
+{"type":"apply","ops":[{"SetPlacement":{"instance":{"segments":["Main","r_bottom"]},"x_nm":10000000,"y_nm":0,"rot_udeg":0,"side":"Top","locked":false}}]}
+{"type":"apply","ops":[{"SetLayout":{"in_component":"Main","replace":null,"statement":{"text":"board_outline(fits(all, margin: 1mm))"}}}]}
+{"type":"apply","ops":[{"SetLayout":{"in_component":"Main","replace":null,"statement":{"text":"route(all, width: 0.25mm)"}}}]}
+{"type":"apply","ops":[{"SetSymbolPlacement":{"instance":{"segments":["Main","r_top"]},"x_nm":20000000,"y_nm":40000000,"rot_udeg":270000000,"mirror":false}}]}
+{"type":"apply","ops":[{"SetSymbolPlacement":{"instance":{"segments":["Main","r_bottom"]},"x_nm":20000000,"y_nm":15000000,"mirror":false}}]}
+{"type":"apply","ops":[{"SetLabel":{"in_component":"Main","target":"gnd","style":"ground"}}]}

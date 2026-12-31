@@ -1,0 +1,27 @@
+# cargo-fuzz targets (`cargo +nightly fuzz run pipeline --target x86_64-unknown-linux-gnu`), outside the workspace: they need nightly and
+# libFuzzer. The same pipeline runs with a fixed case budget in `crates/lang/zap-lang/tests/robust.rs`.
+[package]
+name = "zap-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+zap-syntax = { path = "../crates/lang/zap-syntax" }
+zap-lang = { path = "../crates/lang/zap-lang" }
+zap-base = { path = "../crates/foundation/zap-base" }
+zap-geom = { path = "../crates/geom/zap-geom" }
+
+[[bin]]
+name = "pipeline"
+path = "fuzz_targets/pipeline.rs"
+test = false
+doc = false
+bench = false
+
+# Not a member of the repository's workspace.
+[workspace]

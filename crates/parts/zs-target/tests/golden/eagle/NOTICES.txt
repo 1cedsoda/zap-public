@@ -1,0 +1,7 @@
+Licences of the sources used in this library.
+
+KiCad libraries
+  Licence: CC-BY-SA 4.0 with the KiCad library exception
+  Attribution: KiCad Libraries Team
+  Source: https://gitlab.com/kicad/libraries
+  Parts: AP2112K-3.3TRG1, NE555DR, RC0402FR-0710KL, SS14, STSPIN220, TYPE-C-31-M-12

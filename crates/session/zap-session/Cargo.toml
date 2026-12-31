@@ -1,0 +1,38 @@
+[package]
+name = "zap-session"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+# tests/it.rs holds the integration tests, one program for all.
+autotests = false
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base.workspace = true
+zap-syntax.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+zap-lang = { workspace = true, features = ["comemo"] }
+zap-io = { workspace = true }
+zap-rules.workspace = true
+zap-solvers.workspace = true
+zap-build.workspace = true
+zap-scene.workspace = true
+zap-protocol.workspace = true
+inception.workspace = true
+
+[[test]]
+name = "it"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+zap-test.workspace = true
+serde_json.workspace = true
+# Algebraic laws of the edit algebra (compose, inverse, rebase).
+proptest.workspace = true
+

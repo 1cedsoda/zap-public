@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "motor-driver"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

@@ -1,0 +1,64 @@
+{
+  "BBox": {
+    "height": 13.7795,
+    "width": 27.5984,
+    "x": 3986.1811,
+    "y": 2993.1102
+  },
+  "canvas": "CA~1000~1000~#000000~yes~#FFFFFF~10~1000~1000~line~0.5~mm~1~45~~0.5~4000~3000~0~none",
+  "head": {
+    "c_para": {
+      "Contributor": "ZapSourcing",
+      "package": "D_SMA",
+      "pre": "D?"
+    },
+    "description": "Diode SMA (DO-214AC)",
+    "docType": "4",
+    "editorVersion": "6.5.0",
+    "hasIdFlag": true,
+    "importFlag": 0,
+    "newgId": true,
+    "title": "D_SMA",
+    "transformList": "",
+    "x": "4000",
+    "y": "3000"
+  },
+  "layers": [
+    "1~TopLayer~#FF0000~true~true~true~",
+    "2~BottomLayer~#0000FF~true~false~true~",
+    "3~TopSilkLayer~#FFCC00~true~false~true~",
+    "4~BottomSilkLayer~#66CC33~true~false~true~",
+    "5~TopPasteMaskLayer~#808080~true~false~true~",
+    "6~BottomPasteMaskLayer~#800000~true~false~true~",
+    "7~TopSolderMaskLayer~#800080~true~false~true~",
+    "8~BottomSolderMaskLayer~#AA00FF~true~false~true~",
+    "9~Ratlines~#6464FF~true~false~true~",
+    "10~BoardOutLine~#FF00FF~true~false~true~",
+    "11~Multi-Layer~#C0C0C0~true~false~true~",
+    "12~Document~#FFFFFF~true~false~true~"
+  ],
+  "netColors": [],
+  "objects": [
+    "All~true~false",
+    "Component~true~true",
+    "Pad~true~true",
+    "Track~true~true"
+  ],
+  "shape": [
+    "PAD~RECT~3992.126~3000~9.8425~7.0866~1~~1~0~3987.2047 3003.5433 3997.0472 3003.5433 3997.0472 2996.4567 3987.2047 2996.4567~0~gge1~0~~Y~0~~~3992.126,3000",
+    "PAD~RECT~4007.874~3000~9.8425~7.0866~1~~2~0~4002.9528 3003.5433 4012.7953 3003.5433 4012.7953 2996.4567 4002.9528 2996.4567~0~gge2~0~~Y~0~~~4007.874,3000",
+    "TRACK~0.4724~3~~3986.1811 2993.5039 3986.1811 3006.4961~gge3~0",
+    "TRACK~0.4724~3~~3986.1811 2993.5039 4007.874 2993.5039~gge4~0",
+    "TRACK~0.4724~3~~3986.1811 3006.4961 4007.874 3006.4961~gge5~0",
+    "TRACK~0.3937~12~~3990.9449 3005.9055 3990.9449 2994.0945~gge6~0",
+    "TRACK~0.3937~12~~3997.4431 2996.854 3997.4431 3003.154~gge7~0",
+    "TRACK~0.3937~12~~3997.4431 3000.004 3993.8931 3000.004~gge8~0",
+    "TRACK~0.3937~12~~3997.4431 3000.004 4001.9731 2996.854~gge9~0",
+    "TRACK~0.3937~12~~3997.4431 3000.004 4001.9731 3002.954~gge10~0",
+    "TRACK~0.3937~12~~4001.9731 3000.004 4005.9031 3000.004~gge11~0",
+    "TRACK~0.3937~12~~4001.9731 3002.954 4001.9731 2996.854~gge12~0",
+    "TRACK~0.3937~12~~4009.0551 2994.0945 3990.9449 2994.0945~gge13~0",
+    "TRACK~0.3937~12~~4009.0551 2994.0945 4009.0551 3005.9055~gge14~0",
+    "TRACK~0.3937~12~~4009.0551 3005.9055 3990.9449 3005.9055~gge15~0"
+  ]
+}

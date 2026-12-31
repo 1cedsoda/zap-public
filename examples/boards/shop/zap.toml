@@ -1,0 +1,4 @@
+# The parts that several of these boards use and std does not have. A board names it under `[dependencies]`.
+[package]
+name = "shop"
+kind = "parts"

@@ -1,0 +1,12 @@
+zap-ui (kit)
+
+Third-party material in this crate:
+
+- assets/icons/*.svg: Lucide icons v0.469.0 and v1.96.0 (https://lucide.dev), ISC License, see assets/LUCIDE-LICENSE.
+  Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT).
+  All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+- assets/fonts/*.ttf: IBM Plex Sans and IBM Plex Mono, Copyright 2017 IBM Corp., SIL Open Font License 1.1,
+  see assets/fonts/IBMPlex-OFL.txt.
+
+Dependencies (not vendored): gpui (Zed Industries, Apache-2.0, fork 1cedsoda/gpui) and gpui-base
+(GPUI Kit, Longbridge, Apache-2.0). Nothing is copied from Zed's GPL-3.0 crates (ui, theme, component).

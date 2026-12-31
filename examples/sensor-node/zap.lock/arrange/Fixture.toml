@@ -1,0 +1,47 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["OnBench:fixture"]
+inputs = "3b8cbbb9724a963732f6c4ac3fc3cf07"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"fixture.foot[0]" = { asked = "32aff213dbfa8984", result = { at = "-193.04mm, -101.6mm" } }
+"fixture.foot[1]" = { asked = "32aff213dbfa8984", result = { at = "-154.94mm, -101.6mm" } }
+"fixture.foot[2]" = { asked = "32aff213dbfa8984", result = { at = "-116.84mm, -101.6mm" } }
+"fixture.foot[3]" = { asked = "32aff213dbfa8984", result = { at = "-78.74mm, -101.6mm" } }
+"fixture.guide[0]" = { asked = "32aff213dbfa8984", result = { at = "-40.64mm, -101.6mm" } }
+"fixture.guide[1]" = { asked = "32aff213dbfa8984", result = { at = "-10.16mm, -101.6mm" } }
+"fixture.guide[2]" = { asked = "32aff213dbfa8984", result = { at = "20.32mm, -101.6mm" } }
+"fixture.guide[3]" = { asked = "32aff213dbfa8984", result = { at = "50.8mm, -101.6mm" } }
+"fixture.header" = { asked = "4e49bb07e08fb9e8", result = { at = "10.16mm, -30.48mm" } }
+"fixture.needle[0]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -2.54mm" } }
+"fixture.needle[1]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -22.86mm" } }
+"fixture.needle[2]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -43.18mm" } }
+"fixture.needle[3]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -63.5mm" } }
+
+[[pinned]]
+used_by = ["Tester"]
+inputs = "cc2d248e44870f7e1775088cfa34e5ab"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"foot[0]" = { asked = "32aff213dbfa8984", result = { at = "-193.04mm, -101.6mm" } }
+"foot[1]" = { asked = "32aff213dbfa8984", result = { at = "-154.94mm, -101.6mm" } }
+"foot[2]" = { asked = "32aff213dbfa8984", result = { at = "-116.84mm, -101.6mm" } }
+"foot[3]" = { asked = "32aff213dbfa8984", result = { at = "-78.74mm, -101.6mm" } }
+"guide[0]" = { asked = "32aff213dbfa8984", result = { at = "-40.64mm, -101.6mm" } }
+"guide[1]" = { asked = "32aff213dbfa8984", result = { at = "-10.16mm, -101.6mm" } }
+"guide[2]" = { asked = "32aff213dbfa8984", result = { at = "20.32mm, -101.6mm" } }
+"guide[3]" = { asked = "32aff213dbfa8984", result = { at = "50.8mm, -101.6mm" } }
+"header" = { asked = "4e49bb07e08fb9e8", result = { at = "10.16mm, -30.48mm" } }
+"needle[0]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -2.54mm" } }
+"needle[1]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -22.86mm" } }
+"needle[2]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -43.18mm" } }
+"needle[3]" = { asked = "59b87149359faf37", result = { at = "45.72mm, -63.5mm" } }

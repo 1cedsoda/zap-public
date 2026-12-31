@@ -1,0 +1,7 @@
+# Pinned so local and CI agree under -D warnings. Bump deliberately.
+[toolchain]
+channel = "1.100.1"
+components = ["clippy", "rustfmt"]
+# Every core crate must build for the browser (AGENTS.md "Targets").
+targets = ["wasm32-unknown-unknown"]
+profile = "minimal"

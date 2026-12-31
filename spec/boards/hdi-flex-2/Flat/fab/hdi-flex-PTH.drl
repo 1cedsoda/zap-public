@@ -1,0 +1,35 @@
+M48
+; #@! TF.GenerationSoftware,ZapDesigner,zap,0.0.0
+; #@! TF.FileFunction,Plated,1,6,PTH
+; #@! TF.FilePolarity,Positive
+FMAT,2
+METRIC
+; #@! TA.AperFunction,Plated,PTH,ViaDrill
+T1C0.2
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T2C1.0
+G90
+%
+G05
+T1
+X20.945Y19.0
+X70.5Y15.0
+X23.8Y11.3
+X24.7Y11.3
+X27.9Y18.4
+X22.4Y18.4
+X25.0Y9.8
+X27.9Y9.6
+X29.2Y12.2
+X29.0Y9.5
+X21.9Y19.6
+X32.8Y23.3
+X25.3Y18.3
+X25.6Y12.0
+X41.0Y16.0
+T2
+X3.0Y17.81
+X3.0Y15.27
+X3.0Y12.73
+X3.0Y10.19
+M30

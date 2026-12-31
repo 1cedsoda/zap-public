@@ -1,0 +1,7 @@
+p: (20mm, 10mm) rot 90deg
+p.r1: (1mm, 0.5mm) rot 0deg
+p.r2: (1mm, -1.5mm) rot 180deg
+r: (12.5mm, 3mm) rot 90deg bottom locked
+t[0]: (0mm, 0mm) rot 0deg
+t[1]: (2mm, 0mm) rot 0deg
+t[2]: (4mm, 0mm) rot 0deg

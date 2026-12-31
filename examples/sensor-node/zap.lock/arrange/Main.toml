@@ -1,0 +1,34 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["AllPcbway", "BoardsJlcpcb", "BoardsPcbway", "Default", "Pilot", "Proto", "UsbOnly"]
+inputs = "ce1c4f53e28842b46eed8de478d33f06"
+
+[pinned.from]
+anew = "yes"
+tab = "350.52mm, 177.8mm"
+
+[pinned.items]
+"c_mcu" = { asked = "36fee2e4fe802dae", result = { at = "223.52mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "180.34mm, 5.08mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "218.44mm, 5.08mm" } }
+"hole[2]" = { asked = "32aff213dbfa8984", result = { at = "256.54mm, 5.08mm" } }
+"hole[3]" = { asked = "32aff213dbfa8984", result = { at = "294.64mm, 5.08mm" } }
+"ldo" = { asked = "4aeafb32f8f06c8f", result = { at = "125mm, 220mm", sides = { bottom = ["gnd"], left = ["en", "vin"], right = ["vout"] } } }
+"sensor" = { asked = "1b3dc1d6a5e70f71", result = { at = "235mm, 150mm", sides = { bottom = ["a0", "a1", "a2", "pwr.gnd"], left = ["i2c.scl", "i2c.sda"], right = ["alert"], top = ["pwr.vcc"] } } }
+
+[[pinned]]
+used_by = ["OnBench:node"]
+inputs = "41957e6d66a88cba0646dfe65b6bceba"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"node.c_mcu" = { asked = "9b460466fb1de03c", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"node.hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"node.hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"node.hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"node.hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }

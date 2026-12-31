@@ -1,0 +1,72 @@
+# The ten categories set aside before any trait was written. Drawn by tools/parts/draw_set_aside.py; do not edit.
+seed = "20261228"
+
+[[category]]
+pool = "mechanical"
+schema = "etim"
+id = "EC012366"
+name = "Half-round plastic rod"
+group = "Rods, bands and wire material"
+
+[[category]]
+pool = "mechanical"
+schema = "etim"
+id = "EC000098"
+name = "Washer"
+group = "Accessories/components for fasteners and anchoring systems"
+
+[[category]]
+pool = "mechanical"
+schema = "etim"
+id = "EC004217"
+name = "Wind driven ventilation"
+group = "Fans and ventilators"
+
+[[category]]
+pool = "mechanical"
+schema = "etim"
+id = "EC010214"
+name = "Three-way needle valve"
+group = "Flow control valves"
+
+[[category]]
+pool = "mechanical"
+schema = "etim"
+id = "EC002339"
+name = "Blind rivet"
+group = "Fasteners and anchoring systems"
+
+[[category]]
+pool = "passive_electromechanical"
+schema = "zs"
+id = "crystal_resonator_oscillator"
+name = "crystal_resonator_oscillator"
+group = "passive"
+
+[[category]]
+pool = "passive_electromechanical"
+schema = "zs"
+id = "thermistor_varistor"
+name = "thermistor_varistor"
+group = "passive"
+
+[[category]]
+pool = "passive_electromechanical"
+schema = "zs"
+id = "switch_button_encoder"
+name = "switch_button_encoder"
+group = "electromechanical"
+
+[[category]]
+pool = "semiconductor"
+schema = "zs"
+id = "igbt_thyristor_wide_bandgap"
+name = "igbt_thyristor_wide_bandgap"
+group = "discrete"
+
+[[category]]
+pool = "semiconductor"
+schema = "zs"
+id = "rf_wireless_ic"
+name = "rf_wireless_ic"
+group = "integrated"

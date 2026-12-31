@@ -1,0 +1,135 @@
+# Features of a body, and what a body does without electricity.
+
+[thread]
+title = "Thread"
+level = ["feature"]
+params.designation = { quantity = "designation", property = "thread", ask = ["by_design:words"], words = ["thread size", "thread size metric", "thread size imperial", "screw-in thread", "size of attachment thread connection"], like = "(?i)[0-9]|thread|metric|inch|^(M|G|NPT|UN|PG|R)" }
+params.system = { quantity = "word", words = ["thread type", "type of thread"] }
+params.diameter = { quantity = "length", property = "thread_diameter", words = ["thread diameter"] }
+params.pitch = { quantity = "length", property = "thread_pitch", words = ["pitch thread", "thread pitch"] }
+params.turns_per_length = { quantity = "count", words = ["thread per inch"] }
+params.length = { quantity = "length", property = "thread_length", ask = ["by_design:nominal"], words = ["thread length"] }
+params.gender = { quantity = "word", ask = ["by_design:words"], words = ["internal or external thread"] }
+params.handedness = { quantity = "word", words = ["direction of thread", "left-handed thread"] }
+
+[bore]
+title = "Hole"
+level = ["feature"]
+params.diameter = { quantity = "length", property = "hole_diameter", ask = ["by_design:nominal"], words = ["hole diameter", "diameter bolt hole", "bore diameter"] }
+params.depth = { quantity = "length", words = ["hole depth"] }
+params.count = { quantity = "count", words = ["number of bolt holes", "number of openings", "number of holes"] }
+params.pitch_circle = { quantity = "length", words = ["pitch circle"] }
+params.shape = { quantity = "word", words = ["punch shape"] }
+params.for_thread = { quantity = "designation", words = ["suitable for bolt size metric"] }
+
+[head]
+title = "Head of a fastener"
+level = ["feature"]
+params.shape = { quantity = "word", property = "head", ask = ["by_design:words"], words = ["head form", "head shape"] }
+params.diameter = { quantity = "length", ask = ["by_design:nominal,max"], words = ["head diameter", "diameter cap"] }
+params.height = { quantity = "length", ask = ["by_design:nominal,max"], words = ["head height"] }
+params.width = { quantity = "length", words = ["head width"] }
+params.countersink = { quantity = "angle", words = ["countersink angle"] }
+
+[drive]
+title = "Drive of a fastener"
+level = ["feature"]
+params.kind = { quantity = "word", property = "drive", ask = ["by_design:words"], words = ["screwing system", "drive type"] }
+params.size = { quantity = "designation", words = ["bit size", "wrench width inch"] }
+params.width = { quantity = "length", ask = ["by_design:nominal"], words = ["wrench width", "width across flats"] }
+
+[shaft]
+title = "Shaft"
+level = ["feature"]
+params.diameter = { quantity = "length", ask = ["by_design:nominal"], words = ["shaft diameter", "axle diameter", "diameter axle"] }
+params.length = { quantity = "length", ask = ["by_design:nominal"], words = ["shaft length"] }
+params.shape = { quantity = "word", words = ["shaft shape"] }
+
+[tip]
+title = "Tip of a fastener"
+level = ["feature"]
+params.shape = { quantity = "word", words = ["tip shape"] }
+
+[eye]
+title = "Eye"
+level = ["feature"]
+params.diameter = { quantity = "length", words = ["inner diameter of eye", "eye diameter"] }
+
+[flange]
+title = "Flange"
+level = ["feature"]
+params.nominal_diameter = { quantity = "designation", words = ["nominal diameter of flange"] }
+params.pressure_stage = { quantity = "designation", words = ["flange compression stage", "flange pressure stage", "pressure class"] }
+params.seal_face = { quantity = "word", words = ["flange seal"] }
+
+[teeth]
+title = "Teeth"
+level = ["feature"]
+params.count = { quantity = "count", ask = ["by_design:nominal"], words = ["number of teeth"] }
+params.module = { quantity = "length", ask = ["by_design:nominal"], words = ["gear module"] }
+
+[seal]
+title = "Seal"
+level = ["part", "feature"]
+params.cross_section = { quantity = "length", ask = ["by_design:nominal"], words = ["cord thickness"] }
+params.groove_width = { quantity = "length", words = ["groove width"] }
+params.lips = { quantity = "count", words = ["number of lips"] }
+params.pressure = { quantity = "pressure", ask = ["recommended:max"], words = ["operating pressure"] }
+
+[spring]
+title = "Spring"
+level = ["part", "feature"]
+params.wire_diameter = { quantity = "length", property = "wire_diameter", ask = ["by_design:nominal"], words = ["wire diameter"] }
+params.force = { quantity = "force", ask = ["nominal:nominal"], words = ["spring force"] }
+params.rate = { quantity = "spring_rate", ask = ["nominal:nominal"], words = ["spring rate"] }
+params.travel = { quantity = "length", property = "travel", words = ["tension travel", "spring travel"] }
+
+[bearing_function]
+title = "Bearing"
+level = ["part", "feature"]
+params.dynamic_load = { quantity = "force", ask = ["guaranteed:max"], words = ["dynamic load rating"] }
+params.static_load = { quantity = "force", ask = ["guaranteed:max"], words = ["static load rating"] }
+params.speed = { quantity = "rotational_speed", words = ["limiting speed", "number of revolutions"] }
+
+[anchorage]
+title = "Hold in a wall or plate"
+level = ["part"]
+params.hole_diameter = { quantity = "length", property = "hole_diameter", ask = ["recommended:nominal"], words = ["drill hole diameter"] }
+params.hole_depth = { quantity = "length", ask = ["recommended:min"], words = ["drill hole depth"] }
+params.depth = { quantity = "length", words = ["effective anchorage depth", "anchorage depth"] }
+params.base = { quantity = "word", words = ["suitable for base material"] }
+
+[load_bearing]
+title = "Load it bears"
+level = ["part", "feature"]
+params.tensile_force = { quantity = "force", ask = ["guaranteed:max"], words = ["tensile force", "breaking load", "tensile strength"] }
+params.shear_force = { quantity = "force", ask = ["guaranteed:max"], words = ["shear strength"] }
+params.load = { quantity = "mass", words = ["load", "load bearing capacity", "carrying capacity"] }
+params.strength_class = { quantity = "designation", words = ["strength class", "property class"] }
+
+[heat_path]
+title = "Way for heat"
+level = ["part", "feature"]
+roles.source = { level = "feature", min = 0 }
+params.thermal_resistance = { quantity = "thermal_resistance", property = "thermal_resistance", ask = ["typical:typ"], words = ["thermal resistance"] }
+params.air_speed = { quantity = "speed", words = [] }
+params.surface = { quantity = "area", words = ["cooling surface"] }
+
+[clip]
+title = "Holds another part by force"
+level = ["part", "feature"]
+params.fits = { quantity = "designation", property = "fits", ask = ["by_design:words"], words = [] }
+params.force = { quantity = "force", property = "retention_force", ask = ["typical:typ"], words = ["clamping force"] }
+
+[shielding]
+title = "Shield against fields"
+level = ["part"]
+params.effectiveness = { quantity = "level", ask = ["typical:typ"], conditions = ["frequency"], words = ["shielding effectiveness"] }
+
+[contents]
+title = "Comes with"
+level = ["part"]
+params.washers = { quantity = "count", words = ["number of washers"] }
+params.nuts = { quantity = "count", words = ["number of nuts"] }
+params.screws = { quantity = "count", words = ["number of screws"] }
+params.parts = { quantity = "count", words = ["number of parts"] }

@@ -1,0 +1,46 @@
+# TSSOP-8, industrial grade. Of the time table only what a buyer compares; the bus timings are one open entry.
+id = "memory-cat24c128"
+title = "CAT24C128YI-GT3, EEPROM 128 Kbit I2C"
+document = "7931b97447f706aae89900a1e93fdb6a1b597e642bef82bb079900c0e8be2415"
+terminals = [["1", "A0", "input"], ["2", "A1", "input"], ["3", "A2", "input"], ["4", "VSS", "power_input"], ["5", "SDA", "bidirectional"], ["6", "SCL", "input"], ["7", "WP", "input"], ["8", "VCC", "power_input"]]
+class = [{ schema = "zs", class = "memory_flash_eeprom_sram", source = "read by hand" }]
+node = [
+  { id = "part", level = "part", traits = { outline = {}, operating_conditions = {}, supply = { positive = ["8"], negative = ["4"] } } },
+  { id = "array", level = "unit", traits = { memory_array = {} } },
+  { id = "bus", level = "unit", traits = { bus_interface = { clock = ["6"], data = ["5"], select = ["1", "2", "3"] } } },
+  { id = "order", level = "variant", traits = { ordering = {} } },
+]
+statement = [
+  { on = "part", is = "terminal.voltage", basis = "abs_max", min = -0.5, max = 6.5, at = "p. 2" },
+  { on = "part", is = "operating_conditions.storage_temperature", basis = "abs_max", min = -65, max = 150, at = "p. 2" },
+  { on = "part", is = "operating_conditions.ambient_temperature", basis = "recommended", min = -40, max = 85, at = "p. 3, 10" },
+  { on = "part", is = "supply.voltage", basis = "recommended", min = 1.8, max = 5.5, at = "p. 1, 3" },
+  { on = "part", is = "supply.current", basis = "guaranteed", max = 1e-3, when = { "operating_conditions.state" = "read" }, at = "p. 3" },
+  { on = "part", is = "supply.current", basis = "guaranteed", max = 3e-3, when = { "operating_conditions.state" = "write" }, at = "p. 3" },
+  { on = "part", is = "supply.current", basis = "guaranteed", max = 2e-6, when = { "operating_conditions.state" = "standby" }, at = "p. 3" },
+  { on = "array", is = "memory_array.capacity", basis = "nominal", nominal = 131072, at = "p. 1" },
+  { on = "array", is = "memory_array.organisation", basis = "by_design", words = ["16384 x 8"], at = "p. 1" },
+  { on = "array", is = "memory_array.technology", basis = "by_design", words = ["EEPROM"], at = "p. 1" },
+  { on = "array", is = "memory_array.endurance", basis = "guaranteed", min = 1000000, at = "p. 2" },
+  { on = "array", is = "memory_array.retention", basis = "guaranteed", min = 3155760000, at = "p. 2, 100 years" },
+  { on = "bus", is = "bus_interface.protocol", basis = "by_design", words = ["I2C"], at = "p. 1" },
+  { on = "bus", is = "bus_interface.clock_frequency", basis = "guaranteed", max = 1e6, when = { "supply.voltage" = { min = 2.5, max = 5.5 } }, at = "p. 4" },
+  { on = "bus", is = "bus_interface.clock_frequency", basis = "guaranteed", max = 4e5, when = { "supply.voltage" = { min = 1.8, max = 5.5 } }, at = "p. 4" },
+  { on = "part", is = "outline.package", basis = "by_design", words = ["TSSOP-8"], at = "p. 10" },
+  { on = "order", is = "ordering.number", basis = "nominal", words = ["CAT24C128YI-GT3"], at = "p. 10" },
+  { on = "order", is = "ordering.packing", basis = "nominal", words = ["Tape and reel"], at = "p. 10" },
+  { on = "order", is = "ordering.packing_quantity", basis = "nominal", nominal = 3000, at = "p. 10" },
+]
+open = [
+  { name = "Input low voltage", text = "-0.5 V to 0.3 VCC" },
+  { name = "Input high voltage", text = "0.7 VCC to VCC + 0.5 V" },
+  { name = "Output low voltage", text = "0.4 V max at 3.0 mA" },
+  { name = "Pin leakage", text = "1 µA max" },
+  { name = "Pin capacitance", text = "8 pF max at SDA, 6 pF others" },
+  { name = "Pull-down current of WP and address pins", text = "75 µA max at 5.5 V" },
+  { name = "Bus timings", text = "15 rows of table 5" },
+  { name = "Write cycle time", text = "5 ms max" },
+  { name = "Power-up to ready", text = "1 ms max" },
+  { name = "Page size", text = "64 byte" },
+  { name = "Lead finish", text = "NiPdAu" },
+]

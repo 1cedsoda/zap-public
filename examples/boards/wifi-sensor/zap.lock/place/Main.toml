@@ -1,0 +1,19 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "place"
+version = 2
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "a1b076fd663851171e8cf1f4ce16c79c"
+
+[pinned.items]
+"c_burst" = { asked = "3f2b185a78ce4c93", result = "9.81mm, 29.094574mm" }
+"c_en" = { asked = "d9d595b7861d8cb8", result = "12.36mm, 25.732452mm" }
+"c_in" = { asked = "b6cb97216a8607cc", result = "28.94757mm, 3.59mm" }
+"c_mcu" = { asked = "dd686cfa25de4d85", result = "12.36mm, 27.492453mm" }
+"c_out" = { asked = "a019c8d241f7d694", result = "25.279187mm, 3.36mm" }
+"c_sensor" = { asked = "026d11a5b506c724", result = "5.09mm, 11.784823mm" }
+"r_en" = { asked = "b05047584a3f2aca", result = "12.36mm, 26.612452mm" }
+"r_led" = { asked = "1401b8cf65fdc552", result = "37.29mm, 25mm" }
+"r_strap[0]" = { asked = "446e9fdebd5a199f", result = "12.36mm, 19.377977mm" }
+"r_strap[1]" = { asked = "ae0ddf24e92f387a", result = "33.64mm, 26.09mm" }

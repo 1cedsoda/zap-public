@@ -1,0 +1,17 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Kit:board[(1, 0)]", "Kit:board[(1, 1)]"]
+inputs = "2657861b9305e88aae39a2c85decb38f"
+
+[pinned.high]
+"C" = 1
+"J" = 1
+"U" = 1
+
+[pinned.items]
+"c" = { asked = "C", result = "C1" }
+"j" = { asked = "J", result = "J1" }
+"sensor" = { asked = "U", result = "U1" }

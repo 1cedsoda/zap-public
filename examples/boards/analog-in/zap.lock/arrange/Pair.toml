@@ -1,0 +1,79 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series:pair[0]"]
+inputs = "4d38c1f5d2c7e4a75abbe4373ab7e8fd"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"pair[0].amp.ch[0]" = { asked = "0ba3529ddfe4f0ed", result = { at = "147.32mm, -17.78mm" } }
+"pair[0].amp.ch[1]" = { asked = "39a0984810e25c4d", result = { at = "139.7mm, -73.66mm" } }
+"pair[0].c_amp" = { asked = "5bbe592d22c8cc97", result = { at = "144.78mm, -45.72mm", axis = "upright", pins = ["a", "b"] } }
+"pair[0].c_filter[0]" = { asked = "b0cb09e36c1401ef", result = { at = "81.28mm, -38.1mm", axis = "upright", pins = ["a", "b"] } }
+"pair[0].c_filter[1]" = { asked = "a41a4ca438fdfa6e", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"pair[0].j_in" = { asked = "ff45387acbf1386f", result = { at = "10.16mm, -45.72mm" } }
+"pair[0].r_high[0]" = { asked = "68faf6a7b32b2dd5", result = { at = "50.8mm, -35.56mm", axis = "lying", pins = ["a", "b"] } }
+"pair[0].r_high[1]" = { asked = "50b83297acb7419e", result = { at = "50.8mm, -63.5mm", axis = "lying", pins = ["a", "b"] } }
+"pair[0].r_low[0]" = { asked = "82e16ec7438e3c66", result = { at = "114.3mm, -33.02mm", axis = "upright", pins = ["a", "b"] } }
+"pair[0].r_low[1]" = { asked = "154d9e509e0d1c74", result = { at = "114.3mm, -73.66mm", axis = "upright", pins = ["a", "b"] } }
+
+[[pinned]]
+used_by = ["Series:pair[1]"]
+inputs = "7f4a77fb7ebad1306521c39f76c14350"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"pair[1].amp.ch[0]" = { asked = "d8aa509aa079013f", result = { at = "147.32mm, -17.78mm" } }
+"pair[1].amp.ch[1]" = { asked = "97b6315b481cb420", result = { at = "139.7mm, -73.66mm" } }
+"pair[1].c_amp" = { asked = "5896b1cfa067bafc", result = { at = "144.78mm, -45.72mm", axis = "upright", pins = ["a", "b"] } }
+"pair[1].c_filter[0]" = { asked = "0c3bbac7247817e8", result = { at = "81.28mm, -38.1mm", axis = "upright", pins = ["a", "b"] } }
+"pair[1].c_filter[1]" = { asked = "5666f279869e07ef", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"pair[1].j_in" = { asked = "ff45387acbf1386f", result = { at = "10.16mm, -45.72mm" } }
+"pair[1].r_high[0]" = { asked = "e165c0004b867d97", result = { at = "50.8mm, -35.56mm", axis = "lying", pins = ["a", "b"] } }
+"pair[1].r_high[1]" = { asked = "a9775a6fbd7532c3", result = { at = "50.8mm, -63.5mm", axis = "lying", pins = ["a", "b"] } }
+"pair[1].r_low[0]" = { asked = "606f601fe2c1caf0", result = { at = "114.3mm, -33.02mm", axis = "upright", pins = ["a", "b"] } }
+"pair[1].r_low[1]" = { asked = "5ed1c943991c3fe9", result = { at = "114.3mm, -73.66mm", axis = "upright", pins = ["a", "b"] } }
+
+[[pinned]]
+used_by = ["Series:pair[2]"]
+inputs = "bd5fcb977200874140800960bd28167a"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"pair[2].amp.ch[0]" = { asked = "0f8db422e5021465", result = { at = "147.32mm, -17.78mm" } }
+"pair[2].amp.ch[1]" = { asked = "92a99ce8d34630c1", result = { at = "139.7mm, -73.66mm" } }
+"pair[2].c_amp" = { asked = "acefa639c36ab92c", result = { at = "144.78mm, -45.72mm", axis = "upright", pins = ["a", "b"] } }
+"pair[2].c_filter[0]" = { asked = "c21977ab31205e8a", result = { at = "81.28mm, -38.1mm", axis = "upright", pins = ["a", "b"] } }
+"pair[2].c_filter[1]" = { asked = "4d61ff55b533e30c", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"pair[2].j_in" = { asked = "ff45387acbf1386f", result = { at = "10.16mm, -45.72mm" } }
+"pair[2].r_high[0]" = { asked = "638493ddd1f709df", result = { at = "50.8mm, -35.56mm", axis = "lying", pins = ["a", "b"] } }
+"pair[2].r_high[1]" = { asked = "d447b4d9639ae58f", result = { at = "50.8mm, -63.5mm", axis = "lying", pins = ["a", "b"] } }
+"pair[2].r_low[0]" = { asked = "67fc509c7eefb1a4", result = { at = "114.3mm, -33.02mm", axis = "upright", pins = ["a", "b"] } }
+"pair[2].r_low[1]" = { asked = "0e315e616d75337e", result = { at = "114.3mm, -73.66mm", axis = "upright", pins = ["a", "b"] } }
+
+[[pinned]]
+used_by = ["Series:pair[3]"]
+inputs = "d83ed44feac5b32152b5092b29e916d4"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"pair[3].amp.ch[0]" = { asked = "6e2c33b2a79bf438", result = { at = "147.32mm, -17.78mm" } }
+"pair[3].amp.ch[1]" = { asked = "8b237539da1ffded", result = { at = "139.7mm, -73.66mm" } }
+"pair[3].c_amp" = { asked = "441c4780ee362a29", result = { at = "144.78mm, -45.72mm", axis = "upright", pins = ["a", "b"] } }
+"pair[3].c_filter[0]" = { asked = "d98953033d4fd61d", result = { at = "81.28mm, -38.1mm", axis = "upright", pins = ["a", "b"] } }
+"pair[3].c_filter[1]" = { asked = "2b40de0bfdc42e4a", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"pair[3].j_in" = { asked = "ff45387acbf1386f", result = { at = "10.16mm, -45.72mm" } }
+"pair[3].r_high[0]" = { asked = "3ac6171cc9cba414", result = { at = "50.8mm, -35.56mm", axis = "lying", pins = ["a", "b"] } }
+"pair[3].r_high[1]" = { asked = "d2eacc84bd07a4ad", result = { at = "50.8mm, -63.5mm", axis = "lying", pins = ["a", "b"] } }
+"pair[3].r_low[0]" = { asked = "467e9894ff921570", result = { at = "114.3mm, -33.02mm", axis = "upright", pins = ["a", "b"] } }
+"pair[3].r_low[1]" = { asked = "58e72b8e42f629b1", result = { at = "114.3mm, -73.66mm", axis = "upright", pins = ["a", "b"] } }

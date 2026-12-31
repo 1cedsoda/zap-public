@@ -1,0 +1,3 @@
+# Relative URLs: the client is served at `/` by `zap edit --web` and under a path prefix by a gateway.
+[build]
+public_url = "./"

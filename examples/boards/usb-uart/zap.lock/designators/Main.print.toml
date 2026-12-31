@@ -1,0 +1,35 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "39708d67317bd29a3555985d9573d222"
+
+[pinned.high]
+"C" = 3
+"D" = 2
+"J" = 2
+"Q" = 2
+"R" = 6
+"U" = 3
+
+[pinned.items]
+"c_in" = { asked = "C", result = "C1" }
+"c_out" = { asked = "C", result = "C2" }
+"c_u" = { asked = "C", result = "C3" }
+"esd" = { asked = "U", result = "U1" }
+"j_out" = { asked = "J", result = "J1" }
+"j_usb" = { asked = "J", result = "J2" }
+"ldo" = { asked = "U", result = "U2" }
+"led_rx" = { asked = "D", result = "D1" }
+"led_tx" = { asked = "D", result = "D2" }
+"q_boot" = { asked = "Q", result = "Q1" }
+"q_en" = { asked = "Q", result = "Q2" }
+"r_boot" = { asked = "R", result = "R1" }
+"r_cc[0]" = { asked = "R", result = "R2" }
+"r_cc[1]" = { asked = "R", result = "R3" }
+"r_en" = { asked = "R", result = "R4" }
+"r_rx" = { asked = "R", result = "R5" }
+"r_tx" = { asked = "R", result = "R6" }
+"u" = { asked = "U", result = "U3" }

@@ -1,0 +1,19 @@
+# The head of KiCad's libraries as a schema. Only the names of the libraries are read, from the checkout zs-connect uses.
+id = "kicad"
+version = "2026-12-24"
+download = "https://gitlab.com/kicad/libraries/kicad-symbols"
+
+[terms]
+id = "kicad"
+connection = "kicad"
+version = 1
+url = "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/master/LICENSE.md"
+verified = true
+note = "LICENSE.md read 2026-12-28: CC-BY-SA 4.0 with an exception for designs."
+[terms.licence]
+spdx = "CC-BY-SA-4.0"
+class = "share_alike"
+[[terms.licence.obligations]]
+share_alike = { spdx = "CC-BY-SA-4.0" }
+[[terms.licence.obligations]]
+attribute = { text = "KiCad Libraries, CC-BY-SA 4.0 with the design exception" }

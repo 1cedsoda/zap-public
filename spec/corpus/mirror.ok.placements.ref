@@ -1,0 +1,9 @@
+below: (-6mm, -8mm) rot 0deg mirror x
+below.p: (0mm, 0mm) rot 0deg
+below.q: (4mm, 2mm) rot 90deg
+left: (-6mm, 0mm) rot 0deg
+left.p: (0mm, 0mm) rot 0deg
+left.q: (4mm, 2mm) rot 90deg
+right: (6mm, 0mm) rot 0deg mirror y
+right.p: (0mm, 0mm) rot 0deg
+right.q: (4mm, 2mm) rot 90deg

@@ -1,0 +1,11 @@
+data[0]: r[0].a
+data[1]: r[1].a
+data[2]: r[2].a
+data[3]: r[3].a
+gnd: lamp[Left].cathode, lamp[Right].cathode, led[0].cathode, led[1].cathode, led[2].cathode, led[3].cathode
+lamp[Left].anode: lamp[Left].anode, lamp[Right].anode, r_all.b
+led[0].anode: led[0].anode, r[0].b
+led[1].anode: led[1].anode, r[1].b
+led[2].anode: led[2].anode, r[2].b
+led[3].anode: led[3].anode, r[3].b
+vcc: r_all.a

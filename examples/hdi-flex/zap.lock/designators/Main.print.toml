@@ -1,0 +1,34 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Flat", "Folded"]
+inputs = "09b53616f5090c7f17e6cc275e95b5e6"
+
+[pinned.high]
+"C" = 10
+"J" = 1
+"R" = 2
+"U" = 4
+"Y" = 1
+
+[pinned.items]
+"c_core" = { asked = "C", result = "C1" }
+"c_in" = { asked = "C", result = "C2" }
+"c_mcu[0]" = { asked = "C", result = "C3" }
+"c_mcu[1]" = { asked = "C", result = "C4" }
+"c_mcu[2]" = { asked = "C", result = "C5" }
+"c_mcu[3]" = { asked = "C", result = "C6" }
+"c_out" = { asked = "C", result = "C7" }
+"c_sensor" = { asked = "C", result = "C8" }
+"c_x1" = { asked = "C", result = "C9" }
+"c_x2" = { asked = "C", result = "C10" }
+"flash" = { asked = "U", result = "U1" }
+"j_main" = { asked = "J", result = "J1" }
+"ldo" = { asked = "U", result = "U2" }
+"mcu" = { asked = "U", result = "U3" }
+"r_scl" = { asked = "R", result = "R1" }
+"r_sda" = { asked = "R", result = "R2" }
+"sensor" = { asked = "U", result = "U4" }
+"y1" = { asked = "Y", result = "Y1" }

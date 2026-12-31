@@ -1,0 +1,70 @@
+# The categories of the evaluation and training sets (docs/18-evaluation.typ). `train` and `test` are least numbers of
+# documents. `asks` names what a label of the category answers besides ordering numbers and the outline: `pins`, `ratings`
+# (classes.toml), `table` (value tables by size, code or variant, and the part-number code), `mechanical` (thread, material, forces,
+# mounting holes), `contacts` (what a switch or relay joins in each position), `functions` (bank, use and alternate functions of each pin). `classes` are the classes of classes.toml a case of
+# the category may have; none where no rating is asked.
+# A category without `pins` is never counted as an abstention when no pinout is given.
+
+[passive]
+resistor_chip = { train = 50, test = 5, asks = ["ratings", "table"], classes = ["resistor"] }
+resistor_power_shunt_tht = { train = 40, test = 4, asks = ["ratings", "table"], classes = ["resistor"] }
+resistor_network = { train = 30, test = 3, asks = ["pins", "ratings", "table"], classes = ["resistor"] }
+potentiometer_trimmer = { train = 40, test = 4, asks = ["pins", "ratings", "mechanical"], classes = ["resistor"] }
+thermistor_varistor = { train = 40, test = 4, asks = ["ratings", "table"], classes = ["thermistor", "varistor"] }
+capacitor_ceramic = { train = 50, test = 5, asks = ["ratings", "table"], classes = ["capacitor"] }
+capacitor_electrolytic_polymer_tantalum = { train = 50, test = 5, asks = ["pins", "ratings", "table"], classes = ["capacitor"] }
+capacitor_film_supercap = { train = 40, test = 4, asks = ["ratings", "table"], classes = ["capacitor"] }
+inductor_ferrite = { train = 50, test = 5, asks = ["ratings", "table"], classes = ["inductor", "ferrite"] }
+transformer_choke = { train = 40, test = 4, asks = ["pins", "ratings", "table"], classes = ["transformer", "inductor"] }
+filter_rf_passive_antenna = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["passive", "filter", "antenna"] }
+crystal_resonator_oscillator = { train = 50, test = 5, asks = ["pins", "ratings", "table"], classes = ["crystal", "oscillator"] }
+
+[protection]
+fuse_ptc = { train = 40, test = 4, asks = ["ratings", "table"], classes = ["fuse", "resettable_fuse"] }
+tvs_esd_gdt = { train = 50, test = 5, asks = ["pins", "ratings", "table"], classes = ["tvs", "gas_discharge_tube", "varistor"] }
+
+[discrete]
+diode_rectifier_zener = { train = 50, test = 5, asks = ["pins", "ratings", "table"], classes = ["diode", "zener"] }
+bipolar = { train = 40, test = 4, asks = ["pins", "ratings"], classes = ["bipolar"] }
+mosfet_jfet = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["mosfet", "jfet"] }
+igbt_thyristor_wide_bandgap = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["igbt", "thyristor", "mosfet", "diode"] }
+power_module = { train = 40, test = 4, asks = ["pins", "ratings", "mechanical"], classes = ["igbt", "mosfet", "diode", "thyristor", "module"] }
+
+[opto]
+led_display = { train = 60, test = 6, asks = ["pins", "ratings", "table"], classes = ["led"] }
+optocoupler_photo = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["optocoupler", "photodetector", "led"] }
+
+[integrated]
+logic = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["ic"] }
+amplifier_comparator_reference = { train = 60, test = 6, asks = ["pins", "ratings"], classes = ["ic"] }
+converter_adc_dac = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["ic"] }
+regulator_linear = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["ic"] }
+converter_switching_battery = { train = 60, test = 6, asks = ["pins", "ratings"], classes = ["ic"] }
+driver_motor_gate_led = { train = 50, test = 5, asks = ["pins", "ratings"], classes = ["ic"] }
+interface_isolator_switch = { train = 60, test = 6, asks = ["pins", "ratings"], classes = ["ic"] }
+timer_clock = { train = 40, test = 4, asks = ["pins", "ratings"], classes = ["ic", "oscillator"] }
+memory_flash_eeprom_sram = { train = 60, test = 6, asks = ["pins", "ratings", "functions"], classes = ["memory"] }
+memory_dram_managed = { train = 40, test = 4, asks = ["pins", "ratings", "functions"], classes = ["memory"] }
+microcontroller_small = { train = 60, test = 6, asks = ["pins", "ratings", "functions"], classes = ["ic"] }
+microcontroller_large = { train = 60, test = 6, asks = ["pins", "ratings", "functions"], classes = ["ic"] }
+processor_dsp = { train = 40, test = 4, asks = ["pins", "ratings", "functions"], classes = ["ic"] }
+fpga_cpld = { train = 40, test = 4, asks = ["pins", "ratings", "functions"], classes = ["ic"] }
+rf_wireless_ic = { train = 50, test = 5, asks = ["pins", "ratings", "functions"], classes = ["ic"] }
+sensor = { train = 60, test = 6, asks = ["pins", "ratings"], classes = ["ic"] }
+audio_video = { train = 40, test = 4, asks = ["pins", "ratings"], classes = ["ic"] }
+
+[module]
+module_wireless_gnss = { train = 50, test = 5, asks = ["pins", "ratings", "mechanical", "functions"], classes = ["module", "ic"] }
+module_dcdc_acdc = { train = 50, test = 5, asks = ["pins", "ratings", "mechanical"], classes = ["module"] }
+
+[electromechanical]
+connector_board_wire = { train = 70, test = 7, asks = ["pins", "ratings", "table", "mechanical"], classes = ["plug_connector", "connector"] }
+connector_interface = { train = 60, test = 6, asks = ["pins", "ratings", "mechanical"], classes = ["plug_connector", "connector"] }
+switch_button_encoder = { train = 60, test = 6, asks = ["pins", "ratings", "mechanical", "contacts"], classes = ["switch"] }
+relay_contactor = { train = 50, test = 5, asks = ["pins", "ratings", "table", "mechanical", "contacts"], classes = ["relay"] }
+buzzer_speaker_microphone_motor = { train = 50, test = 5, asks = ["pins", "ratings", "mechanical"], classes = ["sounder", "microphone", "motor"] }
+battery_holder_fuse_holder = { train = 40, test = 4, asks = ["pins", "ratings", "mechanical"], classes = ["holder"] }
+
+[mechanical]
+fastener_spacer_insert = { train = 60, test = 6, asks = ["table", "mechanical"], classes = [] }
+heatsink_shield_enclosure_clip = { train = 60, test = 6, asks = ["ratings", "table", "mechanical"], classes = ["heatsink"] }

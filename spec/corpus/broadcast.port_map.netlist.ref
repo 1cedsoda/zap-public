@@ -1,0 +1,6 @@
+gnd: both[Left].r.b, both[Right].r.b, load[Left].r.b, load[Right].r.b, r[Left].a, r[Right].a
+main.vcc: load[Left].r.a
+spare: both[Left].r.a, both[Right].r.a, load[Right].r.a
+t["out"].p: t["out"].p
+x: r[Left].b, t["in"].p, u[Right].p
+y: r[Right].b, u[Left].p

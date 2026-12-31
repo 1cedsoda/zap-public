@@ -1,0 +1,83 @@
+# Where a chip maker's part number carries the case size. A family datasheet covers every size, so only the
+# number says which one a part has. `pattern` captures the code; `sizes` maps it to the imperial size, and
+# without `sizes` the code is that size. `source` names the maker's document that defines the code, `checked`
+# where and when it was read. An entry with `unverified = true` is from memory: no public document of the
+# maker was found or readable, and what it says counts less.
+
+[[series]]
+source = "Murata, Cat. No. C02E-15, Chip Monolithic Ceramic Capacitors, Part Numbering, Dimension (LxW)"
+checked = "https://datasheet.octopart.com/GJM0225G1E5R7CB01L-Murata-datasheet-8819587.pdf, 2026-12-26"
+pattern = '^(?:GRM|GJM|GQM)(\d{2})[0-9A-Z]'
+sizes = { "02" = "01005", "03" = "0201", "15" = "0402", "18" = "0603", "21" = "0805", "31" = "1206", "32" = "1210", "43" = "1812" }
+
+[[series]]
+source = "Murata, automotive and high-reliability series, assumed to number sizes as GRM does"
+unverified = true
+pattern = '^(?:GCM|GRT|GCJ)(\d{2})[0-9A-Z]'
+sizes = { "02" = "01005", "03" = "0201", "15" = "0402", "18" = "0603", "21" = "0805", "31" = "1206", "32" = "1210", "43" = "1812" }
+
+[[series]]
+source = "Murata, Chip Ferrite Bead, Part Numbering, Dimensions (LxW)"
+checked = "https://datasheet.octopart.com/BLM18AG601SN1D-Murata-datasheet-78375072.pdf, 2026-12-26"
+pattern = '^BLM(\d{2})[A-Z]'
+sizes = { "02" = "01005", "03" = "0201", "15" = "0402", "18" = "0603", "21" = "0805", "31" = "1206" }
+
+[[series]]
+source = "Samsung Electro-Mechanics, Multilayer Ceramic Capacitors, January 2024, Part Numbering, size code"
+checked = "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/196/SAMSUNG-MLCC.pdf, 2026-12-26"
+pattern = '^CL(\d{2})[A-Z]\d'
+sizes = { "02" = "01005", "03" = "0201", "05" = "0402", "10" = "0603", "21" = "0805", "31" = "1206", "32" = "1210", "43" = "1812" }
+
+[[series]]
+source = "Taiyo Yuden, multilayer ceramic capacitors, part number, dimension (LxW)"
+checked = "https://datasheet.octopart.com/UMK107BJ105KA-T-Taiyo-Yuden-datasheet-8857305.pdf, 2026-12-26"
+pattern = '^[AEGHJLPTU]MK(\d{3})[A-Z]'
+sizes = { "042" = "01005", "063" = "0201", "105" = "0402", "107" = "0603", "212" = "0805", "316" = "1206", "325" = "1210" }
+
+# The page refuses scripts; the size table was read in the text a web search returned for it.
+[[series]]
+source = "TDK, Multilayer Ceramic Chip Capacitors, commercial grade general, C series, type and EIA size"
+checked = "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf, 2026-12-26"
+pattern = '^C(0402|0603|1005|1608|2012|3216)(?:X\d|C0G|CH|JB|NP0)'
+sizes = { "0402" = "01005", "0603" = "0201", "1005" = "0402", "1608" = "0603", "2012" = "0805", "3216" = "1206" }
+
+[[series]]
+source = "TDK, C series, the larger sizes, which the text above did not show"
+unverified = true
+pattern = '^C(3225|4532)(?:X\d|C0G|CH|JB|NP0)'
+sizes = { "3225" = "1210", "4532" = "1812" }
+
+[[series]]
+source = "Yageo, RC_L series, ordering information, (1) size"
+checked = "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L, 2026-12-26"
+pattern = '^RC(0201|0402|0603|0805|1206|1210|2010|2512)[A-Z]'
+
+[[series]]
+source = "Yageo, AC series, ordering information, (1) size"
+checked = "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L, 2026-12-26"
+pattern = '^AC(0201|0402|0603|0805|1206|1210|2010|2512)[A-Z]'
+
+[[series]]
+source = "Yageo, CC (MLCC) and RT series, assumed to state the size as RC and AC do"
+unverified = true
+pattern = '^(?:CC|RT)(0201|0402|0603|0805|1206|1210|1812|2010|2512)[A-Z]'
+
+[[series]]
+source = "Vishay, D/CRCW e3, document 20035, part number, type/size"
+checked = "https://www.vishay.com/docs/20035/dcrcwe3.pdf, 2026-12-26"
+pattern = '^CRCW(0402|0603|0805|1206|1210|2010|2512)\d'
+
+[[series]]
+source = "Vishay, CRCW0201 e3, document 20052, part number"
+checked = "https://www.vishay.com/docs/20052/crcw0201e3.pdf, 2026-12-26"
+pattern = '^CRCW(0201)\d'
+
+[[series]]
+source = "UNI-ROYAL, Thick Film Chip Resistors, Explanation of Part No. System, 1st to 4th codes"
+checked = "https://www.uni-royal.cn/images/userfile/file/1787191733c56505e6d9ab55c7.pdf, 2026-12-26"
+pattern = '^(0201|0402|0603|0805|1206|1210|1812|2010|2512)W[0-9A-Z]{2}\d'
+
+[[series]]
+source = "KEMET, C1002 X7R, Ordering Information, case size (L x W)"
+checked = "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf, 2026-12-26"
+pattern = '^C(0402|0603|0805|1206|1210|1812)C\d{3}'

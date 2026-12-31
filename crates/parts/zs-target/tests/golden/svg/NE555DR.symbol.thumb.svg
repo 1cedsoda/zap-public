@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.8 -8.8 17.6 17.6" style="background:#0b1220" role="img" aria-label="Symbol NE555D">
+<title>Symbol NE555D</title>
+<g transform="scale(1,-1)">
+<rect x="-6" y="-6" width="12" height="12" fill="#2a1520" stroke="#fb7185" stroke-width="0.2"/>
+<line x1="0" y1="-8" x2="0" y2="-6" stroke="#f87171" stroke-width="0.1"/><circle cx="0" cy="-8" r="0.12" fill="none" stroke="#f87171" stroke-width="0.05"/>
+<line x1="2" y1="8" x2="2" y2="6" stroke="#f87171" stroke-width="0.1"/><circle cx="2" cy="8" r="0.12" fill="none" stroke="#f87171" stroke-width="0.05"/>
+<line x1="-8" y1="-4" x2="-6" y2="-4" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="-4" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+<line x1="8" y1="0" x2="6" y2="0" stroke="#fb923c" stroke-width="0.1"/><circle cx="8" cy="0" r="0.12" fill="none" stroke="#fb923c" stroke-width="0.05"/>
+<line x1="-8" y1="4" x2="-6" y2="4" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="4" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+<line x1="0" y1="8" x2="0" y2="6" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="0" cy="8" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+<line x1="-8" y1="-2" x2="-6" y2="-2" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="-2" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+<line x1="-8" y1="2" x2="-6" y2="2" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="2" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+</g>
+</svg>

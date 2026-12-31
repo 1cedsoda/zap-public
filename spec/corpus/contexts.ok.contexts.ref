@@ -1,0 +1,19 @@
+context Default
+  target JlcpcbStandard2L
+  quantity 10 | 30, plan 30
+  language en
+  fab Jlcpcb
+  smt Jlcpcb: r
+  root Main
+  not fitted tp[0]
+context Series
+  target JlcpcbStandard2L
+  quantity 1000, plan 1000
+  language en
+  base v2.3, allow Sourcing
+  fab Jlcpcb
+  smt Jlcpcb: r
+  hand InHouse: tp[1]
+  root Main
+  not fitted tp[0]
+campaign spring: Default, Series

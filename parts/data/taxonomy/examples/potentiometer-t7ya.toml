@@ -1,0 +1,41 @@
+# One value of the series, 470 kΩ, as the ordering example of page 4.
+id = "potentiometer-t7ya"
+title = "T7YA474MB40, cermet trimmer 470 kΩ"
+document = "8211cd2c5bc53ed2aedf323d2f4aa28e317ac31b8bf415b8a9e252e6435d3797"
+terminals = [["1", "a", "passive"], ["2", "b", "passive"], ["3", "c", "passive"]]
+class = [{ schema = "zs", class = "potentiometer_trimmer", source = "read by hand" }]
+node = [
+  { id = "part", level = "part", traits = { outline = {}, operating_conditions = {}, ingress_protection = {} } },
+  { id = "track", level = "unit", traits = { resistive_element = { end_a = ["1"], end_b = ["3"], wiper = ["2"] } } },
+  { id = "order", level = "variant", traits = { ordering = {} } },
+]
+statement = [
+  { on = "track", is = "resistive_element.resistance", basis = "nominal", nominal = 470e3, tolerance = { plus = 20.0, minus = 20.0, relative = true }, span = { min = 10, max = 2.2e6, series = "E3" }, at = "p. 2, 4" },
+  { on = "track", is = "resistive_element.power", basis = "abs_max", max = 0.13, when = { "operating_conditions.ambient_temperature" = 70 }, at = "p. 3" },
+  { on = "track", is = "resistive_element.voltage", basis = "abs_max", max = 250, at = "p. 3" },
+  { on = "track", is = "resistive_element.wiper_current", basis = "abs_max", max = 1.53e-3, at = "p. 3" },
+  { on = "track", is = "resistive_element.temperature_coefficient", basis = "typical", min = -100e-6, max = 100e-6, at = "p. 1, 3" },
+  { on = "track", is = "resistive_element.taper", basis = "by_design", words = ["Linear"], at = "p. 3" },
+  { on = "part", is = "operating_conditions.ambient_temperature", basis = "recommended", min = -55, max = 125, at = "p. 2" },
+  { on = "part", is = "ingress_protection.ip", basis = "nominal", words = ["IP64"], at = "p. 2" },
+  { on = "part", is = "outline.diameter", basis = "by_design", nominal = 0.007, tolerance = { plus = 0.0005, minus = 0.0005 }, at = "p. 1" },
+  { on = "part", is = "outline.height", basis = "by_design", nominal = 0.00585, tolerance = { plus = 0.0005, minus = 0.0005 }, at = "p. 1" },
+  { on = "part", is = "outline.mass", basis = "guaranteed", max = 0.0005, at = "p. 2" },
+  { on = "order", is = "ordering.number", basis = "nominal", words = ["T7YA474MB40"], at = "p. 4" },
+  { on = "order", is = "ordering.packing", basis = "nominal", words = ["Box"], at = "p. 4" },
+  { on = "order", is = "ordering.packing_quantity", basis = "nominal", nominal = 200, at = "p. 4" },
+]
+open = [
+  { name = "Electrical travel", text = "270° ± 15°" },
+  { name = "Mechanical travel", text = "300° ± 5°" },
+  { name = "Contact resistance variation", text = "3 % or 3 Ω" },
+  { name = "End resistance", text = "1 Ω typ" },
+  { name = "Dielectric strength", text = "1000 V RMS" },
+  { name = "Insulation resistance", text = "10⁶ MΩ" },
+  { name = "Operating torque", text = "1.5 Ncm max" },
+  { name = "End stop torque", text = "3 Ncm max" },
+  { name = "Climatic category", text = "55 / 100 / 56" },
+  { name = "Rotational life", text = "200 cycles, ±3 %" },
+  { name = "Resistive element", text = "Cermet" },
+  { name = "Terminal finish", text = "SnAg alloy (e2)" },
+]

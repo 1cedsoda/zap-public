@@ -1,0 +1,18 @@
+# Package codes makers put into their part numbers: aliases of outlines, but only on that maker's parts. A code
+# that stands for several counts lists a name for each; the part's own count picks one. `source` is where the
+# maker spells the code out.
+
+[[maker]]
+slug = "ti"
+# What may follow the code: reel, lead finish, revision and grade.
+suffix = '(?:[RT]|X)?(?:G4|E4|G3|M3)?(?:/NOPB|\.[AB]|-?Q1)?'
+codes = [
+  { code = "DSG", names = ["DFN-8-1EP_2x2mm_P0.5mm"], source = "https://www.ti.com/lit/ds/symlink/tmp1075.pdf: WSON (DSG, 8), 2.00 x 2.00 mm" },
+  { code = "DGK", names = ["MSOP-8"], source = "https://www.ti.com/lit/ds/symlink/tmp1075.pdf: VSSOP (DGK, 8)" },
+  { code = "DBV", names = ["SOT-23-5", "SOT-23-6"], source = "https://www.ti.com/lit/ds/symlink/tlv9002.pdf: DBV (SOT-23)" },
+  { code = "DCK", names = ["SC-70-5", "SC-70-6"], source = "https://www.ti.com/lit/ds/symlink/tlv9002.pdf: DCK (SC70)" },
+  { code = "DDC", names = ["SOT-23-5", "SOT-23-6"], source = "TPS563201 datasheet: DDC (6), 1.60 x 2.90 mm" },
+  { code = "PW", names = ["TSSOP-8_4.4x3mm_P0.65mm", "TSSOP-14_4.4x5mm_P0.65mm", "TSSOP-16_4.4x5mm_P0.65mm", "TSSOP-20_4.4x6.5mm_P0.65mm"], source = "https://www.ti.com/lit/ds/symlink/tlv9002.pdf: TSSOP (8), 3.00 x 4.40 mm" },
+  { code = "D", names = ["SOIC-8", "SOIC-14", "SOIC-16"], source = "https://www.ti.com/lit/ds/symlink/tlv9002.pdf: D (SOIC)" },
+  { code = "M5", names = ["SOT-23-5"], source = "LMV321-N datasheet, package option addendum: LMV321M5/NOPB, SOT-23, DBV, 5" },
+]

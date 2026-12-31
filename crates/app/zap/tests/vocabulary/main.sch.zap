@@ -1,0 +1,5 @@
+place(r, at: (20mm, 40mm), rot: 270deg)
+label(gnd, style: ground)
+wire(r.b, to: c.a, via: [(20mm, 30mm)])
+expand(p)
+style(gnd, color: "#207020", width: 0.4mm)

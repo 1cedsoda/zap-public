@@ -1,0 +1,25 @@
+[package]
+name = "zs-check"
+description = "Checks that run like unit tests on parts: terminal counts, footprint agreement, pin 1, ratings plausibility, series consistency."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+zs-identity.workspace = true
+zs-ir.workspace = true
+zs-model.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dev-dependencies]
+zap-base.workspace = true
+zap-build.workspace = true
+zap-geom.workspace = true
+zap-lang.workspace = true
+zs-gen.workspace = true
+zs-target.workspace = true

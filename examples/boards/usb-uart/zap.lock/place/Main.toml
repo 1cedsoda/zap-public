@@ -1,0 +1,16 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "place"
+version = 2
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "7b6fddd570638cf293c4779527b6a1d6"
+
+[pinned.items]
+"c_in" = { asked = "b6cb97216a8607cc", result = "12.207004mm, 17.036961mm" }
+"c_out" = { asked = "a019c8d241f7d694", result = "18.535562mm, 16.85107mm" }
+"c_u" = { asked = "7c2302822d2e477a", result = "19.620588mm, 12.178624mm" }
+"r_boot" = { asked = "0849a278490c4e4b", result = "31.3891mm, 9.652152mm" }
+"r_en" = { asked = "96f3d77f92db325d", result = "31.3891mm, 14.652152mm" }
+"r_rx" = { asked = "c7e392193b570f88", result = "30.66mm, 2.5mm" }
+"r_tx" = { asked = "cca1f75e5a0a9ec0", result = "36.25mm, 3.589999mm" }

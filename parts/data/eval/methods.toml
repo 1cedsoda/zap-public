@@ -1,0 +1,101 @@
+# The contestants of docs/18-evaluation.typ. A method is a reader, an extractor and a checker, or a combination of
+# other methods. Whatever changes an answer stands here or in a prompt file: both are part of the request, whose hash
+# names the kept answer.
+#
+# reader: `text` (text layer, OCR where today's extractors ask for it), `images`, `none`. B and C come as further
+#   readers that give page text (another OCR, the labelled text) under the same extractors.
+# extractor: `heuristics` (today's, in process), `model`.
+# prompt: a changed prompt is a new file (`extract-5.md`), so that `rescore --prompts 4` still finds the old answers: it takes of
+#   every prompt the last round up to 4. From round 5 on a line `<<table` opens a block that only a category asking `table` gets.
+# pages: what a model gets of a long document. Up to `all_up_to` pages everything; else the model first picks from an
+#   index of the text (`index`) or small page images (`thumbnails`), at most `max` pages.
+# combine: `fallback` (the second method where the first abstains), `agree` (what both say stands, the rest goes to
+#   review), `check` (the failed rules go back to the model once).
+
+# What has to be right for a document to count as right.
+[scope]
+pinout = ["pins"]
+footprint = ["pins", "dimensions"]
+# A section that the category of a part does not ask is left out of its scope.
+full = ["pins", "dimensions", "land_pattern", "ratings", "ordering", "table", "codes", "contacts", "mechanical"]
+
+# `pool` is a proxy of your own for several accounts, on this machine. The key is read at run time: `env:<name>` is a variable,
+# `user-line:<file>` the line `<user>=<key>` of whoever runs it, only ever sent to this machine; ZS_MODEL_KEY goes before both,
+# ZS_MODEL_BASE before `base`.
+[endpoint.pool]
+base = "http://127.0.0.1:8317/v1"
+key = "env:ZS_MODEL_KEY"
+
+[endpoint.openrouter]
+base = "https://openrouter.ai/api/v1"
+key = "env:ZS_OPENROUTER_KEY"
+
+# `version` is the day the name was tried; the name the server answers with is kept beside every answer.
+[model.claude]
+id = "claude-sonnet-5-6"
+family = "claude"
+version = "2026-12-28"
+endpoint = "pool"
+schema = true
+max_output = 16000
+
+[model.gpt]
+id = "gpt-6.2-sol"
+family = "gpt"
+version = "2026-12-28"
+endpoint = "pool"
+schema = true
+max_output = 16000
+
+[model.gemini]
+id = "google/gemini-4-argon"
+family = "gemini"
+version = "2026-12-28"
+endpoint = "pool"
+schema = true
+max_output = 16000
+
+[method.A]
+title = "Heuristics on page text and OCR"
+reader = "text"
+extractor = "heuristics"
+
+[method.D]
+title = "Page text to a language model"
+reader = "text"
+extractor = "model"
+model = "claude"
+prompt = "extract-5.md"
+pages = { by = "index", prompt = "pages-5.md", all_up_to = 8, max = 12 }
+
+[method.E]
+title = "Page images to a vision model"
+reader = "images"
+dpi = 150
+extractor = "model"
+model = "claude"
+prompt = "extract-5.md"
+pages = { by = "thumbnails", prompt = "pages-5.md", dpi = 50, all_up_to = 6, max = 12 }
+
+[method.F]
+title = "A, and E where A abstains"
+combine = "fallback"
+of = ["A", "E"]
+
+[method.G]
+title = "E, checked by rules, asked once more"
+combine = "check"
+of = ["E"]
+prompt = "check.md"
+
+[method.H]
+title = "What A and E agree on"
+combine = "agree"
+of = ["A", "E"]
+
+[method.Z]
+title = "The model without the document (control)"
+reader = "none"
+extractor = "model"
+model = "claude"
+prompt = "recall.md"

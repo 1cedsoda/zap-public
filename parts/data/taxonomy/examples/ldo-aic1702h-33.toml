@@ -1,0 +1,48 @@
+# Variant AIC1702H-33GV5 (3.3 V, enable high, SOT-23-5): the other packages have other pin numbers.
+id = "ldo-aic1702h-33"
+title = "AIC1702H-33GV5TR, linear regulator 3.3 V 350 mA"
+document = "470680add3df93c2c54238cdb8dcc5976d86ffc010110989f81296f7748bc06c"
+terminals = [["1", "VIN", "power_input"], ["2", "GND", "power_input"], ["3", "EN", "input"], ["4", "NC", "not_connected"], ["5", "VOUT", "power_output"]]
+class = [{ schema = "zs", class = "regulator_linear", source = "read by hand" }]
+node = [
+  { id = "part", level = "part", traits = { outline = {}, operating_conditions = {}, dissipation = {}, mounting = {} } },
+  { id = "reg", level = "unit", traits = { linear_regulator = { input = ["1"], output = ["5"], ground = ["2"], enable = ["3"] } } },
+  { id = "order", level = "variant", traits = { ordering = {} } },
+]
+statement = [
+  { on = "reg", is = "regulator.input_voltage", basis = "abs_max", max = 7.0, at = "p. 4" },
+  { on = "3", is = "terminal.voltage", basis = "abs_max", max = 7.0, at = "p. 4" },
+  { on = "part", is = "operating_conditions.ambient_temperature", basis = "abs_max", min = -40, max = 85, at = "p. 4" },
+  { on = "part", is = "dissipation.junction_temperature", basis = "abs_max", max = 150, at = "p. 4" },
+  { on = "part", is = "operating_conditions.storage_temperature", basis = "abs_max", min = -65, max = 150, at = "p. 4" },
+  { on = "part", is = "mounting.solder_temperature", basis = "abs_max", max = 260, when = { time = 10 }, at = "p. 4" },
+  { on = "reg", is = "regulator.input_voltage", basis = "recommended", min = 2.0, max = 6.8, at = "p. 5" },
+  { on = "reg", is = "regulator.output_voltage", basis = "nominal", nominal = 3.3, tolerance = { plus = 2.0, minus = 2.0, relative = true }, at = "p. 3, 5" },
+  { on = "reg", is = "regulator.output_current", basis = "recommended", max = 0.35, at = "p. 1" },
+  { on = "reg", is = "linear_regulator.dropout", basis = "typical", typ = 0.55, when = { output_current = 0.35 }, at = "p. 1, 5" },
+  { on = "reg", is = "linear_regulator.dropout", basis = "guaranteed", max = 0.2, when = { output_current = 0.35 }, at = "p. 1, text" },
+  { on = "reg", is = "regulator.quiescent_current", basis = "typical", typ = 3e-6, when = { output_current = 0.35 }, at = "p. 5" },
+  { on = "reg", is = "regulator.quiescent_current", basis = "guaranteed", max = 6e-6, when = { output_current = 0.35 }, at = "p. 5" },
+  { on = "reg", is = "linear_regulator.ripple_rejection", basis = "typical", typ = 40, when = { frequency = 1000 }, at = "p. 5" },
+  { on = "part", is = "outline.package", basis = "by_design", words = ["SOT-23-5"], at = "p. 3" },
+  { on = "part", is = "outline.length", basis = "by_design", min = 0.0028, max = 0.0030, at = "p. 13, D" },
+  { on = "part", is = "outline.width", basis = "by_design", min = 0.0026, max = 0.0030, at = "p. 13, E" },
+  { on = "part", is = "outline.height", basis = "by_design", min = 0.00095, max = 0.00145, at = "p. 13, A" },
+  { on = "order", is = "ordering.number", basis = "nominal", words = ["AIC1702H-33GV5TR"], at = "p. 3" },
+  { on = "order", is = "ordering.packing", basis = "nominal", words = ["Tape and reel"], at = "p. 3" },
+]
+open = [
+  { name = "Line regulation", text = "2 mV typ, 15 mV max" },
+  { name = "Load regulation", text = "2 mV typ, 20 mV max, 1 mA to 350 mA" },
+  { name = "Current limit", text = "400 mA min, 500 mA typ" },
+  { name = "Short circuit current", text = "350 mA" },
+  { name = "Output voltage temperature coefficient", text = "100 ppm/°C" },
+  { name = "Shutdown standby current", text = "0.2 µA max" },
+  { name = "Shutdown pin current", text = "0 nA typ, 100 nA max" },
+  { name = "Shutdown exit delay time", text = "0.5 ms at 30 mA" },
+  { name = "Output discharge resistance", text = "20 Ω typ, 40 Ω max" },
+  { name = "VEN threshold", text = "high 1.6 V min, low 0.4 V max" },
+  { name = "Thermal shutdown temperature", text = "135 °C" },
+  { name = "Thermal shutdown hysteresis", text = "25 °C" },
+  { name = "Input and output capacitor", text = "1 µF ceramic, minimum for stability" },
+]

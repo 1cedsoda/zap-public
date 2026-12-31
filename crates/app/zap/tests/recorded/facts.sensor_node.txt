@@ -1,0 +1,137 @@
+color: avcc Rgba { r: 12, g: 133, b: 99, a: 255 }
+color #10: boot Rgba { r: 37, g: 99, b: 235, a: 255 }
+color #11: bus.scl Rgba { r: 156, g: 54, b: 181, a: 255 }
+color #12: bus.sda Rgba { r: 194, g: 37, b: 92, a: 255 }
+color #13: c_x1.a Rgba { r: 112, g: 72, b: 232, a: 255 }
+color #14: c_x2.a Rgba { r: 92, g: 124, b: 18, a: 255 }
+color #15: cc1 Rgba { r: 37, g: 99, b: 235, a: 255 }
+color #16: cc2 Rgba { r: 92, g: 124, b: 18, a: 255 }
+color #17: flash.clk Rgba { r: 16, g: 152, b: 173, a: 255 }
+color #18: flash.hold Rgba { r: 140, g: 82, b: 45, a: 255 }
+color #19: flash.si Rgba { r: 232, g: 89, b: 12, a: 255 }
+color #2: bar.data[0] Rgba { r: 184, g: 134, b: 0, a: 255 }
+color #20: flash.so Rgba { r: 194, g: 37, b: 92, a: 255 }
+color #21: flash.wp Rgba { r: 92, g: 124, b: 18, a: 255 }
+color #22: gnd Rgba { r: 73, g: 80, b: 87, a: 255 }
+color #23: io Rgba { r: 16, g: 152, b: 173, a: 255 }
+color #24: mcu.gpio26 Rgba { r: 112, g: 72, b: 232, a: 255 }
+color #25: rail.vcc Rgba { r: 168, g: 28, b: 56, a: 255 }
+color #26: sense Rgba { r: 232, g: 89, b: 12, a: 255 }
+color #27: status Rgba { r: 37, g: 99, b: 235, a: 255 }
+color #28: supply.vcc Rgba { r: 201, g: 42, b: 42, a: 255 }
+color #29: uart.rx Rgba { r: 156, g: 54, b: 181, a: 255 }
+color #3: bar.data[1] Rgba { r: 184, g: 134, b: 0, a: 255 }
+color #30: uart.tx Rgba { r: 12, g: 133, b: 99, a: 255 }
+color #31: usb.vcc Rgba { r: 168, g: 28, b: 56, a: 255 }
+color #32: usb_d.n Rgba { r: 140, g: 82, b: 45, a: 255 }
+color #33: usb_d.p Rgba { r: 232, g: 89, b: 12, a: 255 }
+color #34: vbus Rgba { r: 134, g: 20, b: 32, a: 255 }
+color #35: vcore Rgba { r: 194, g: 37, b: 92, a: 255 }
+color #4: bar.data[2] Rgba { r: 184, g: 134, b: 0, a: 255 }
+color #5: bar.data[3] Rgba { r: 184, g: 134, b: 0, a: 255 }
+color #6: bar.led[0].anode Rgba { r: 194, g: 37, b: 92, a: 255 }
+color #7: bar.led[1].anode Rgba { r: 194, g: 37, b: 92, a: 255 }
+color #8: bar.led[2].anode Rgba { r: 194, g: 37, b: 92, a: 255 }
+color #9: bar.led[3].anode Rgba { r: 194, g: 37, b: 92, a: 255 }
+drawing: bar Placed { position: Point2 { x: Nm(229870000), y: Nm(129540000) }, rotation: Angle(0), mirror: Some(Y), bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #10: esd near j_usb.pin[Dn2] None false
+drawing #11: fb Placed { position: Point2 { x: Nm(60000000), y: Nm(215000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #12: flash Placed { position: Point2 { x: Nm(95000000), y: Nm(110000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #13: j_uart Placed { position: Point2 { x: Nm(255000000), y: Nm(180000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #14: j_usb Placed { position: Point2 { x: Nm(20000000), y: Nm(185000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #15: l_a near mcu.adc_avdd None false
+drawing #16: label boot Input
+drawing #17: label io Bidirectional
+drawing #18: label status Output
+drawing #19: ldo Placed { position: Point2 { x: Nm(125000000), y: Nm(220000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #2: c_a near l_a.b None false
+drawing #20: mcu Placed { position: Point2 { x: Nm(150000000), y: Nm(170000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #21: r_cc1 near j_usb.pin[Cc1] None false
+drawing #22: r_cc2 near j_usb.pin[Cc2] None false
+drawing #23: r_in Placed { position: Point2 { x: Nm(230000000), y: Nm(93980000) }, rotation: Angle(180000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #24: r_scl Placed { position: Point2 { x: Nm(203200000), y: Nm(165100000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #25: r_sda Placed { position: Point2 { x: Nm(213360000), y: Nm(165100000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #26: sensor Placed { position: Point2 { x: Nm(235000000), y: Nm(150000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #27: tvs near fb.b None false
+drawing #28: y1 Placed { position: Point2 { x: Nm(104140000), y: Nm(154940000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #29: z_in near r_in.b None false
+drawing #3: c_bulk near d_rev.cathode None false
+drawing #4: c_core near mcu.dvdd None false
+drawing #5: c_in near ldo.vin None false
+drawing #6: c_out near ldo.vout None false
+drawing #7: c_x1 Placed { position: Point2 { x: Nm(99060000), y: Nm(142240000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #8: c_x2 Placed { position: Point2 { x: Nm(114300000), y: Nm(142240000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+drawing #9: d_rev Placed { position: Point2 { x: Nm(90000000), y: Nm(215000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose: bar Placed { position: Point2 { x: Nm(34000000), y: Nm(33000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #10: c_a Placed { position: Point2 { x: Nm(31000000), y: Nm(29500000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #11: c_bulk Placed { position: Point2 { x: Nm(17000000), y: Nm(11000000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #12: c_core Placed { position: Point2 { x: Nm(31000000), y: Nm(24000000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #13: c_in Placed { position: Point2 { x: Nm(20500000), y: Nm(19500000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #14: c_out Placed { position: Point2 { x: Nm(27500000), y: Nm(19500000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #15: d_rev Placed { position: Point2 { x: Nm(16000000), y: Nm(16000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #16: esd Placed { position: Point2 { x: Nm(12000000), y: Nm(20000000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #17: fb Placed { position: Point2 { x: Nm(15500000), y: Nm(25000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #18: flash Placed { position: Point2 { x: Nm(25000000), y: Nm(30000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #19: hole[0] Placed { position: Point2 { x: Nm(1000000), y: Nm(4000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #2: bar.led[0] Placed { position: Point2 { x: Nm(0), y: Nm(0) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #20: hole[1] Placed { position: Point2 { x: Nm(58000000), y: Nm(4000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #21: hole[2] Placed { position: Point2 { x: Nm(1000000), y: Nm(37000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #22: hole[3] Placed { position: Point2 { x: Nm(58000000), y: Nm(37000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #23: j_uart Placed { position: Point2 { x: Nm(50000000), y: Nm(33000000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #24: j_usb Placed { position: Point2 { x: Nm(5000000), y: Nm(20000000) }, rotation: Angle(270000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #25: l_a Placed { position: Point2 { x: Nm(31000000), y: Nm(27000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #26: ldo Placed { position: Point2 { x: Nm(24000000), y: Nm(20000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #27: mcu Placed { position: Point2 { x: Nm(37000000), y: Nm(20000000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #28: r_cc1 Placed { position: Point2 { x: Nm(11000000), y: Nm(29000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #29: r_cc2 Placed { position: Point2 { x: Nm(11000000), y: Nm(11000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #3: bar.led[1] Placed { position: Point2 { x: Nm(3000000), y: Nm(0) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #30: r_in Placed { position: Point2 { x: Nm(44000000), y: Nm(15000000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #31: r_sda Placed { position: Point2 { x: Nm(46000000), y: Nm(26500000) }, rotation: Angle(0), mirror: None, bottom: false, locked: true, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #32: sensor Placed { position: Point2 { x: Nm(51000000), y: Nm(22000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #33: tvs Placed { position: Point2 { x: Nm(16000000), y: Nm(20500000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #34: y1 Placed { position: Point2 { x: Nm(37000000), y: Nm(12000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #35: z_in Placed { position: Point2 { x: Nm(47000000), y: Nm(15000000) }, rotation: Angle(0), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #4: bar.led[2] Placed { position: Point2 { x: Nm(6000000), y: Nm(0) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #5: bar.led[3] Placed { position: Point2 { x: Nm(9000000), y: Nm(0) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #6: bar.r[0] Placed { position: Point2 { x: Nm(0), y: Nm(-2500000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #7: bar.r[1] Placed { position: Point2 { x: Nm(3000000), y: Nm(-2500000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #8: bar.r[2] Placed { position: Point2 { x: Nm(6000000), y: Nm(-2500000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+pose #9: bar.r[3] Placed { position: Point2 { x: Nm(9000000), y: Nm(-2500000) }, rotation: Angle(90000000), mirror: None, bottom: false, locked: false, span: Span { file: FileId(4294967295), start: 0, end: 0 } }
+purpose: c_a: Filter(avcc)
+purpose #2: c_bulk: Bulk(vin)
+purpose #3: c_mcu: Decoupling(mcu.pwr.vcc)
+purpose #4: l_a: Filter(avcc)
+purpose #5: r_cc1: PullDown(cc1)
+purpose #6: r_cc2: PullDown(cc2)
+purpose #7: r_scl: PullUp(bus.scl)
+purpose #8: r_sda: PullUp(bus.sda)
+statement: Fit { parts: [], margin: Nm(1000000), radius: Nm(2000000) }
+statement #10: route None Some(Nm(200000)) Some(Nm(150000))
+statement #11: route Some(Some("rail.vcc")) Some(Nm(400000)) Some(Nm(150000))
+statement #12: track ["d_rev.cathode", "c_bulk.a", "c_in.a", "ldo.vin"] ["Auto None", "Auto None", "Auto None"] Some(Nm(500000)) None Top
+statement #13: track ["esd.io1", "e Relative { anchor: Pin { part: Path { segments: [Name(\"esd\")] }, pin: Path { segments: [Name(\"esd\"), Name(\"io1\")] } }, offset: Vec2 { x: Nm(-1600000), y: Nm(0) } } None None", "m Relative { anchor: Pin { part: Path { segments: [Name(\"mcu\")] }, pin: Path { segments: [Name(\"mcu\"), Name(\"usb\"), Name(\"p\")] } }, offset: Vec2 { x: Nm(0), y: Nm(1600000) } } None None", "mcu.usb.p"] ["Manual([]) None", "Auto None", "Manual([]) None"] Some(Nm(200000)) Some(Nm(150000)) Top
+statement #14: track ["esd.io2", "e Relative { anchor: Pin { part: Path { segments: [Name(\"esd\")] }, pin: Path { segments: [Name(\"esd\"), Name(\"io2\")] } }, offset: Vec2 { x: Nm(-1600000), y: Nm(0) } } None None", "m Relative { anchor: Pin { part: Path { segments: [Name(\"mcu\")] }, pin: Path { segments: [Name(\"mcu\"), Name(\"usb\"), Name(\"n\")] } }, offset: Vec2 { x: Nm(0), y: Nm(1600000) } } None None", "mcu.usb.n"] ["Manual([]) None", "Auto None", "Manual([]) None"] Some(Nm(200000)) Some(Nm(150000)) Top
+statement #15: track ["fb.b", "tvs.cathode", "d_rev.anode"] ["Auto None", "Auto None"] Some(Nm(500000)) None Top
+statement #16: track ["j_usb.pin[Dn1]", "esd.io2"] ["Auto None"] Some(Nm(200000)) Some(Nm(150000)) Top
+statement #17: track ["j_usb.pin[Dp1]", "esd.io1"] ["Auto None"] Some(Nm(200000)) Some(Nm(150000)) Top
+statement #18: track ["j_usb.pin[Vbus]", "esd.vbus", "fb.a"] ["Auto None", "Auto None"] Some(Nm(500000)) None Top
+statement #19: zone Some("gnd") Bottom Outline (Nm(300000), Thermal { spoke: Nm(300000), gap: Nm(250000) }, 0, false)
+statement #2: Gap { a: Parts { of: Path { segments: [Name("c_mcu")] }, parts: [Path { segments: [Name("c_mcu")] }] }, b: Pins { of: "mcu.pwr.vcc", pins: [(Path { segments: [Name("mcu")] }, Path { segments: [Name("mcu"), Name("pwr"), Name("vcc")] })] }, bound: AtMost(Nm(2500000)) }
+statement #20: zone Some("gnd") Top Outline (Nm(300000), Thermal { spoke: Nm(300000), gap: Nm(250000) }, 0, false)
+statement #3: Gap { a: Parts { of: Path { segments: [Name("c_x1")] }, parts: [Path { segments: [Name("c_x1")] }] }, b: Pins { of: "y1.a", pins: [(Path { segments: [Name("y1")] }, Path { segments: [Name("y1"), Name("a")] })] }, bound: AtMost(Nm(2000000)) }
+statement #4: Gap { a: Parts { of: Path { segments: [Name("c_x2")] }, parts: [Path { segments: [Name("c_x2")] }] }, b: Pins { of: "y1.b", pins: [(Path { segments: [Name("y1")] }, Path { segments: [Name("y1"), Name("b")] })] }, bound: AtMost(Nm(2000000)) }
+statement #5: Pattern { parts: [Path { segments: [Name("r_sda")] }, Path { segments: [Name("r_scl")] }], step: (Nm(0), Nm(-2000000)) }
+statement #6: bundle 2 Nm(200000)
+statement #7: pose c_mcu Angle(90000000) false false
+statement #8: pose c_x1 Angle(90000000) false false
+statement #9: pose c_x2 Angle(90000000) false false
+wish: Distance { a: Part(Path { segments: [Name("c_mcu")] }), b: Pins([Path { segments: [Name("mcu"), Name("pwr"), Name("vcc")] }]) } Some(Interval { lo: -inf, hi: 0.0025 }) Some(Lower(Linear))
+wish #10: Distance { a: Part(Path { segments: [Name("r_sda")] }), b: Pins([Path { segments: [Name("mcu"), Name("gpio4")] }, Path { segments: [Name("sensor"), Name("i2c"), Name("sda")] }]) } None Some(Lower(Linear))
+wish #2: Distance { a: Part(Path { segments: [Name("c_x1")] }), b: Pins([Path { segments: [Name("y1"), Name("a")] }]) } Some(Interval { lo: -inf, hi: 0.002 }) Some(Lower(Linear))
+wish #3: Distance { a: Part(Path { segments: [Name("c_x2")] }), b: Pins([Path { segments: [Name("y1"), Name("b")] }]) } Some(Interval { lo: -inf, hi: 0.002 }) Some(Lower(Linear))
+wish #4: Loop { pins: [Path { segments: [Name("c_mcu"), Name("a")] }, Path { segments: [Name("mcu"), Name("pwr"), Name("vcc")] }, Path { segments: [Name("mcu"), Name("pwr"), Name("gnd")] }, Path { segments: [Name("c_mcu"), Name("b")] }] } None Some(Lower(Linear))
+wish #5: Distance { a: Part(Path { segments: [Name("c_bulk")] }), b: Pins([Path { segments: [Name("c_in"), Name("a")] }, Path { segments: [Name("d_rev"), Name("cathode")] }, Path { segments: [Name("ldo"), Name("en")] }, Path { segments: [Name("ldo"), Name("vin")] }]) } Some(Interval { lo: -inf, hi: 0.02 }) Some(Lower(Linear))
+wish #6: Distance { a: Part(Path { segments: [Name("c_mcu")] }), b: Pins([Path { segments: [Name("mcu"), Name("pwr"), Name("vcc")] }]) } Some(Interval { lo: -inf, hi: 0.003 }) Some(Lower(Linear))
+wish #7: Distance { a: Part(Path { segments: [Name("r_cc1")] }), b: Pins([Path { segments: [Name("j_usb"), Name("pin"), Key(Atom("Cc1"))] }]) } None Some(Lower(Linear))
+wish #8: Distance { a: Part(Path { segments: [Name("r_cc2")] }), b: Pins([Path { segments: [Name("j_usb"), Name("pin"), Key(Atom("Cc2"))] }]) } None Some(Lower(Linear))
+wish #9: Distance { a: Part(Path { segments: [Name("r_scl")] }), b: Pins([Path { segments: [Name("mcu"), Name("gpio5")] }, Path { segments: [Name("sensor"), Name("i2c"), Name("scl")] }]) } None Some(Lower(Linear))

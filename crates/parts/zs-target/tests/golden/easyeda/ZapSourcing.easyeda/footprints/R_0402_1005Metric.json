@@ -1,0 +1,57 @@
+{
+  "BBox": {
+    "height": 3.7008,
+    "width": 7.3228,
+    "x": 3996.3386,
+    "y": 2998.1496
+  },
+  "canvas": "CA~1000~1000~#000000~yes~#FFFFFF~10~1000~1000~line~0.5~mm~1~45~~0.5~4000~3000~0~none",
+  "head": {
+    "c_para": {
+      "Contributor": "ZapSourcing",
+      "package": "R_0402_1005Metric",
+      "pre": "R?"
+    },
+    "description": "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)",
+    "docType": "4",
+    "editorVersion": "6.5.0",
+    "hasIdFlag": true,
+    "importFlag": 0,
+    "newgId": true,
+    "title": "R_0402_1005Metric",
+    "transformList": "",
+    "x": "4000",
+    "y": "3000"
+  },
+  "layers": [
+    "1~TopLayer~#FF0000~true~true~true~",
+    "2~BottomLayer~#0000FF~true~false~true~",
+    "3~TopSilkLayer~#FFCC00~true~false~true~",
+    "4~BottomSilkLayer~#66CC33~true~false~true~",
+    "5~TopPasteMaskLayer~#808080~true~false~true~",
+    "6~BottomPasteMaskLayer~#800000~true~false~true~",
+    "7~TopSolderMaskLayer~#800080~true~false~true~",
+    "8~BottomSolderMaskLayer~#AA00FF~true~false~true~",
+    "9~Ratlines~#6464FF~true~false~true~",
+    "10~BoardOutLine~#FF00FF~true~false~true~",
+    "11~Multi-Layer~#C0C0C0~true~false~true~",
+    "12~Document~#FFFFFF~true~false~true~"
+  ],
+  "netColors": [],
+  "objects": [
+    "All~true~false",
+    "Component~true~true",
+    "Pad~true~true",
+    "Track~true~true"
+  ],
+  "shape": [
+    "PAD~RECT~3997.9921~3000~2.126~2.5197~1~~1~0~3996.9291 3001.2598 3999.0551 3001.2598 3999.0551 2998.7402 3996.9291 2998.7402~0~gge1~0~~Y~0~~~3997.9921,3000",
+    "PAD~RECT~4002.0079~3000~2.126~2.5197~1~~2~0~4000.9449 3001.2598 4003.0709 3001.2598 4003.0709 2998.7402 4000.9449 2998.7402~0~gge2~0~~Y~0~~~4002.0079,3000",
+    "TRACK~0.4724~3~~3999.3951 2998.5039 4000.6049 2998.5039~gge3~0",
+    "TRACK~0.4724~3~~3999.3951 3001.4961 4000.6049 3001.4961~gge4~0",
+    "TRACK~0.3937~12~~3997.9331 2998.937 4002.0669 2998.937~gge5~0",
+    "TRACK~0.3937~12~~4002.0669 2998.937 4002.0669 3001.063~gge6~0",
+    "TRACK~0.3937~12~~4002.0669 3001.063 3997.9331 3001.063~gge7~0",
+    "TRACK~0.3937~12~~3997.9331 3001.063 3997.9331 2998.937~gge8~0"
+  ]
+}

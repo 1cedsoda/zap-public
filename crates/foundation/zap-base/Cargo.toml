@@ -1,0 +1,34 @@
+[package]
+name = "zap-base"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license = "Apache-2.0"
+
+[lib]
+doctest = false
+
+[features]
+# Serialize the plain data (geometry, colors, diagnostics) for the editor protocol, CLI JSON, LSP and MCP.
+serde = ["dep:serde"]
+# JSON Schemas of that data, for the registry of queries.
+schema = ["serde", "dep:schemars"]
+
+[dependencies]
+inception.workspace = true
+libm.workspace = true
+# Exact decimal literals (96-bit mantissa, scale up to 28); wrapped, never exposed.
+rust_decimal = { version = "1.43", default-features = false }
+# rustc's diagnostic renderer; plain output only.
+annotate-snippets = "0.12.18"
+# Content hashes of files and package checksums in the lock file; pure Rust, builds for wasm32.
+sha2 = { version = "0.11.3", default-features = false }
+serde = { workspace = true, optional = true }
+schemars = { workspace = true, optional = true }
+
+[dev-dependencies]
+proptest.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

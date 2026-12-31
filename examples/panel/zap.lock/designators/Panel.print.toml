@@ -1,0 +1,104 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Kit"]
+inputs = "3068fdccbd412e169377d74bc652d7df"
+
+[pinned.high]
+"FID" = 6
+"H" = 4
+"MB" = 16
+"U" = 60
+
+[pinned.items]
+"bites[0]" = { asked = "MB", result = "MB1" }
+"bites[10]" = { asked = "MB", result = "MB11" }
+"bites[11]" = { asked = "MB", result = "MB12" }
+"bites[12]" = { asked = "MB", result = "MB13" }
+"bites[13]" = { asked = "MB", result = "MB14" }
+"bites[14]" = { asked = "MB", result = "MB15" }
+"bites[15]" = { asked = "MB", result = "MB16" }
+"bites[1]" = { asked = "MB", result = "MB2" }
+"bites[2]" = { asked = "MB", result = "MB3" }
+"bites[3]" = { asked = "MB", result = "MB4" }
+"bites[4]" = { asked = "MB", result = "MB5" }
+"bites[5]" = { asked = "MB", result = "MB6" }
+"bites[6]" = { asked = "MB", result = "MB7" }
+"bites[7]" = { asked = "MB", result = "MB8" }
+"bites[8]" = { asked = "MB", result = "MB9" }
+"bites[9]" = { asked = "MB", result = "MB10" }
+"fiducial_bottom[0]" = { asked = "FID", result = "FID1" }
+"fiducial_bottom[1]" = { asked = "FID", result = "FID2" }
+"fiducial_bottom[2]" = { asked = "FID", result = "FID3" }
+"fiducial_top[0]" = { asked = "FID", result = "FID4" }
+"fiducial_top[1]" = { asked = "FID", result = "FID5" }
+"fiducial_top[2]" = { asked = "FID", result = "FID6" }
+"tooling[0]" = { asked = "H", result = "H1" }
+"tooling[1]" = { asked = "H", result = "H2" }
+"tooling[2]" = { asked = "H", result = "H3" }
+"tooling[3]" = { asked = "H", result = "H4" }
+
+[[pinned]]
+used_by = ["Scored"]
+inputs = "b8c8864a89f192ea1196f36627a0e7c7"
+
+[pinned.high]
+"FID" = 6
+"H" = 4
+"U" = 60
+
+[pinned.items]
+"fiducial_bottom[0]" = { asked = "FID", result = "FID1" }
+"fiducial_bottom[1]" = { asked = "FID", result = "FID2" }
+"fiducial_bottom[2]" = { asked = "FID", result = "FID3" }
+"fiducial_top[0]" = { asked = "FID", result = "FID4" }
+"fiducial_top[1]" = { asked = "FID", result = "FID5" }
+"fiducial_top[2]" = { asked = "FID", result = "FID6" }
+"tooling[0]" = { asked = "H", result = "H1" }
+"tooling[1]" = { asked = "H", result = "H2" }
+"tooling[2]" = { asked = "H", result = "H3" }
+"tooling[3]" = { asked = "H", result = "H4" }
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "5f4ad984b1d5e0c72d87fa0be790c3cb"
+
+[pinned.high]
+"FID" = 6
+"H" = 4
+"MB" = 20
+"U" = 60
+
+[pinned.items]
+"bites[0]" = { asked = "MB", result = "MB1" }
+"bites[10]" = { asked = "MB", result = "MB11" }
+"bites[11]" = { asked = "MB", result = "MB12" }
+"bites[12]" = { asked = "MB", result = "MB13" }
+"bites[13]" = { asked = "MB", result = "MB14" }
+"bites[14]" = { asked = "MB", result = "MB15" }
+"bites[15]" = { asked = "MB", result = "MB16" }
+"bites[16]" = { asked = "MB", result = "MB17" }
+"bites[17]" = { asked = "MB", result = "MB18" }
+"bites[18]" = { asked = "MB", result = "MB19" }
+"bites[19]" = { asked = "MB", result = "MB20" }
+"bites[1]" = { asked = "MB", result = "MB2" }
+"bites[2]" = { asked = "MB", result = "MB3" }
+"bites[3]" = { asked = "MB", result = "MB4" }
+"bites[4]" = { asked = "MB", result = "MB5" }
+"bites[5]" = { asked = "MB", result = "MB6" }
+"bites[6]" = { asked = "MB", result = "MB7" }
+"bites[7]" = { asked = "MB", result = "MB8" }
+"bites[8]" = { asked = "MB", result = "MB9" }
+"bites[9]" = { asked = "MB", result = "MB10" }
+"fiducial_bottom[0]" = { asked = "FID", result = "FID1" }
+"fiducial_bottom[1]" = { asked = "FID", result = "FID2" }
+"fiducial_bottom[2]" = { asked = "FID", result = "FID3" }
+"fiducial_top[0]" = { asked = "FID", result = "FID4" }
+"fiducial_top[1]" = { asked = "FID", result = "FID5" }
+"fiducial_top[2]" = { asked = "FID", result = "FID6" }
+"tooling[0]" = { asked = "H", result = "H1" }
+"tooling[1]" = { asked = "H", result = "H2" }
+"tooling[2]" = { asked = "H", result = "H3" }
+"tooling[3]" = { asked = "H", result = "H4" }

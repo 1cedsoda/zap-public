@@ -1,0 +1,23 @@
+[package]
+name = "zs-taxonomy"
+description = "Many taxonomies on one hub: traits on the levels of a part, schemas as modules, mappings between them."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+clap.workspace = true
+csv.workspace = true
+hex.workspace = true
+regex.workspace = true
+serde.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+zs-model.workspace = true
+zs-schema.workspace = true
+zs-terms.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

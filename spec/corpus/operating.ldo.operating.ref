@@ -1,0 +1,15 @@
+gnd: 0 V
+lit: 3.3 V (3.2505 .. 3.3495), not counting d1.anode
+v3: 3.3 V (3.2505 .. 3.3495)
+vin: 5 V (4.75 .. 5.25)
+load v3 -> gnd: 0.035 A (0.02 .. 0.05)
+u1 regulator v3 -> vin: 0.045 A (0.02975247524752475 .. 0.06025252525252525), not counting d1.anode
+r1 resistance v3 -> gnd: 0.01 A (0.009752475247524752 .. 0.010252525252525253)
+r2 resistance v3 -> lit: 0 A, not counting d1.anode
+j1 source vin -> gnd: 0.045055 A (0.02975247524752475 .. 0.060332525252525256), not counting d1.anode u1.en
+heat of the root: 0.1155 W (0.06501 .. 0.167475), enclosed
+heat of u1: 0.076775 W (0.041668341584158414 .. 0.12089492424242425), enclosed, not counting d1.anode u1.en
+heat of r1: 0.033 W (0.03170042079207921 .. 0.034340833333333334)
+heat of r2: 0 W, not counting d1.anode
+u1 regulator v3 -> vin: input above output >= 0.4 V holds: 1.7 V (1.4005 .. 1.9995)
+u1 regulator v3 -> vin: output current 0 .. 0.6 A is not proven: 0.045 A (0.02975247524752475 .. 0.06025252525252525), not counting d1.anode

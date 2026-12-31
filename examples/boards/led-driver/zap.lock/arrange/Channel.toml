@@ -1,0 +1,51 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series:ch[0]"]
+inputs = "5c8a2204b9d177508fc2a511f9b586e6"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"ch[0].c_in" = { asked = "54a219b73869a60d", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"ch[0].d" = { asked = "f302ee79bc0121b9", result = { at = "114.3mm, -7.62mm", axis = "upright", pins = ["cathode", "anode"] } }
+"ch[0].l" = { asked = "df09b3d5963b1d53", result = { at = "114.3mm, -48.26mm", axis = "lying", pins = ["b", "a"] } }
+"ch[0].r_off" = { asked = "bf4d4e4f9247cd03", result = { at = "10.16mm, -60.96mm", axis = "upright", pins = ["a", "b"] } }
+"ch[0].r_pwm" = { asked = "401c0bae0eb84b79", result = { at = "35.56mm, -60.96mm", axis = "lying", pins = ["a", "b"] } }
+"ch[0].r_sense" = { asked = "39385fdd215dd1d3", result = { at = "40.64mm, -15.24mm", axis = "upright", pins = ["a", "b"] } }
+"ch[0].u" = { asked = "c945c34a1b0904d8", result = { at = "81.28mm, -30.48mm" } }
+
+[[pinned]]
+used_by = ["Series:ch[1]"]
+inputs = "ff17a7a7563baf40bb94bfe29a6e3b1b"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"ch[1].c_in" = { asked = "62280918a310aacc", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"ch[1].d" = { asked = "345248a3363f0f33", result = { at = "114.3mm, -7.62mm", axis = "upright", pins = ["cathode", "anode"] } }
+"ch[1].l" = { asked = "7b4196b1fd9e1a1e", result = { at = "114.3mm, -48.26mm", axis = "lying", pins = ["b", "a"] } }
+"ch[1].r_off" = { asked = "86bba022250396f1", result = { at = "10.16mm, -60.96mm", axis = "upright", pins = ["a", "b"] } }
+"ch[1].r_pwm" = { asked = "003a381bcc4384d9", result = { at = "35.56mm, -60.96mm", axis = "lying", pins = ["a", "b"] } }
+"ch[1].r_sense" = { asked = "9369dd7c5a944824", result = { at = "40.64mm, -15.24mm", axis = "upright", pins = ["a", "b"] } }
+"ch[1].u" = { asked = "c945c34a1b0904d8", result = { at = "81.28mm, -30.48mm" } }
+
+[[pinned]]
+used_by = ["Series:ch[2]"]
+inputs = "c15d7449d44f1ec8be4cf166b99f9afc"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"ch[2].c_in" = { asked = "954c645bbd0e1943", result = { at = "81.28mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"ch[2].d" = { asked = "a8f6dee82127c9dd", result = { at = "114.3mm, -7.62mm", axis = "upright", pins = ["cathode", "anode"] } }
+"ch[2].l" = { asked = "6753fe16417dad8a", result = { at = "114.3mm, -48.26mm", axis = "lying", pins = ["b", "a"] } }
+"ch[2].r_off" = { asked = "7ed2d2e631f5ea4b", result = { at = "10.16mm, -60.96mm", axis = "upright", pins = ["a", "b"] } }
+"ch[2].r_pwm" = { asked = "e830095f3c97cee9", result = { at = "35.56mm, -60.96mm", axis = "lying", pins = ["a", "b"] } }
+"ch[2].r_sense" = { asked = "9fdab279590033e2", result = { at = "40.64mm, -15.24mm", axis = "upright", pins = ["a", "b"] } }
+"ch[2].u" = { asked = "c945c34a1b0904d8", result = { at = "81.28mm, -30.48mm" } }

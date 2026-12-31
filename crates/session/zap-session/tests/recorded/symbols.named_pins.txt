@@ -1,0 +1,23 @@
+CrystalCase [("a", "n0"), ("b", "n1"), ("gnd", "n2")]: 9 marks, 21e613102565d5cc
+CrystalCase [("x1", "n0"), ("x2", "n1"), ("case", "n2")]: 9 marks, 21e613102565d5cc
+CrystalCase [("xin", "n0"), ("xout", "n1"), ("lid", "n2")]: 9 marks, 21e613102565d5cc
+Nmos [("g", "n0"), ("d", "n1"), ("s", "n2"), ("b", "n3")]: 14 marks, b3d1321fe4d0328a
+Nmos [("g", "n0"), ("d", "n1"), ("s", "n2"), ("body", "n3")]: 14 marks, b3d1321fe4d0328a
+Nmos [("g", "n0"), ("d", "n1"), ("s", "n2")]: 12 marks, 56ac065251779966
+Nmos [("gate", "n0"), ("drain", "n1"), ("source", "n2"), ("bulk", "n3")]: 14 marks, b3d1321fe4d0328a
+Npn [("b", "n0"), ("c", "n1"), ("e", "n2")]: 8 marks, 12b23a8fd2843bfb
+Npn [("base", "n0"), ("collector", "n1"), ("emitter", "n2")]: 8 marks, 12b23a8fd2843bfb
+OpAmp { units: 2 } [("inn_a", "n0"), ("inp_a", "n1"), ("out_a", "n2"), ("inn_b", "n3"), ("inp_b", "n4"), ("out_b", "n5"), ("vcc", "n6"), ("gnd", "n7")]: 16 marks, 181fcef926fcd6e6
+OpAmp {} [("in_n", "n0"), ("in_p", "n1"), ("output", "n2"), ("vcc", "n3"), ("vee", "n4")]: 9 marks, 6b7568c8f8320967
+OpAmp {} [("inm", "n0"), ("plus", "n1"), ("o", "n2"), ("vdd", "n3"), ("vss", "n4")]: 9 marks, 6b7568c8f8320967
+OpAmp {} [("inn", "n0"), ("inp", "n1"), ("out", "n2")]: 7 marks, 597d77439b00fc1f
+OpAmp {} [("inn_a", "n0"), ("inp_a", "n1"), ("out_a", "n2"), ("pwr", "n3"), ("vneg", "n4")]: 9 marks, 6b7568c8f8320967
+OpAmp {} [("inv", "n0"), ("inp", "n1"), ("out", "n2"), ("vpos", "n3"), ("v_neg", "n4")]: 9 marks, 6b7568c8f8320967
+OpAmp {} [("minus", "n0"), ("pos", "n1"), ("out", "n2"), ("vp", "n3"), ("gnd", "n4")]: 9 marks, 6b7568c8f8320967
+OpAmp {} [("neg", "n0"), ("noninv", "n1"), ("out", "n2"), ("v_pos", "n3"), ("vn", "n4")]: 9 marks, 6b7568c8f8320967
+Pmos [("g", "n0"), ("d", "n1"), ("s", "n2"), ("b", "n3")]: 14 marks, 8bc7586ba54282c9
+Pmos [("g", "n0"), ("d", "n1"), ("s", "n2"), ("body", "n3")]: 14 marks, 8bc7586ba54282c9
+Pmos [("g", "n0"), ("d", "n1"), ("s", "n2")]: 12 marks, 02dee67297d27d05
+Pmos [("gate", "n0"), ("drain", "n1"), ("source", "n2"), ("bulk", "n3")]: 14 marks, 8bc7586ba54282c9
+Pnp [("b", "n0"), ("c", "n1"), ("e", "n2")]: 8 marks, 2a2c540924efc005
+Pnp [("base", "n0"), ("collector", "n1"), ("emitter", "n2")]: 8 marks, 2a2c540924efc005

@@ -1,0 +1,22 @@
+# What `zs loop --baseline` lets pass. The replay is deterministic, so every difference comes from the code;
+# the tolerances only spare a better extractor from accounting for each claim. Part answers have none.
+
+[tolerance]
+# Fraction a count may drop.
+identities = 0.02
+claims = 0.02
+mirror = 0.02
+# Open conflicts a property may gain.
+conflicts = 0
+# Growth of a package's largest pad offset against a library, in millimetres.
+offset_mm = 0.005
+
+# Routes by kind, best first: the planner's own order. Moving down, or to a route that is not listed, is a
+# regression even if the answer is still `ready`.
+[routes]
+footprint = ["generate.footprint", "import.kicad.footprint", "import.librepcb.footprint"]
+symbol = ["generate.symbol.standard", "import.kicad.symbol", "import.librepcb.symbol", "generate.symbol"]
+body = ["body.model", "body.box"]
+document = ["fetch.document"]
+pin_table = ["standard.pin_table", "extract.datasheet"]
+report = ["check.part"]

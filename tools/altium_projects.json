@@ -1,0 +1,183 @@
+[
+  {
+    "name": "hall",
+    "repository": "uwrobotics/MarsRoverHardware",
+    "commit": "602b52c1fb2bbb91b9ad74089614d83a8d2abd92",
+    "licence": "CC-BY-SA-4.0",
+    "folder": "Projects/Hall Effect Current Sensor/Rev2",
+    "project": "Current Sensor.PrjPCB",
+    "layers": 4,
+    "copper": [
+      "Gerbers/Current Sensor.GTL",
+      "Gerbers/Current Sensor.G1",
+      "Gerbers/Current Sensor.G2",
+      "Gerbers/Current Sensor.GBL"
+    ],
+    "differs": [
+      1.4,
+      5.3,
+      7.0,
+      0.4
+    ],
+    "errors": {},
+    "files": {
+      "Current Sensor.PrjPCB": "fb625f35f1d721bc4bd252932e546c46861c508ccc7a321070a98837eb12b9c6",
+      "Current Sensor.PcbDoc": "db9108e43f6603a2bb6db95782211b93f401ae88cbbfdaa427e6b34ed68fc2d1",
+      "Current Sensor.SchDoc": "610d1643ea1a0bf9083fca1638bca855848d00644062e0970921236962ac96ee",
+      "Gerbers/Current Sensor.GTL": "f51fb47e3c93a1bd0d6ea55333bf87a992297c5fef08477dd6a42ef7a2fa5be4",
+      "Gerbers/Current Sensor.G1": "5d7ac5cc77de534eb79ca3be0432c10451720c49503854be37feaa48c641b157",
+      "Gerbers/Current Sensor.G2": "a863c180394bf6ee17c2af6a6b0c8174b6aa6ac9a5593d28f91a8f4fe47ce43d",
+      "Gerbers/Current Sensor.GBL": "f0e9d78e2190e2152cebe01fe05bc404cb351116ae04182f7163ba968eb884f3"
+    }
+  },
+  {
+    "name": "odrive",
+    "repository": "ODriveRobotics/ODriveHardware",
+    "commit": "079f30ac58f193226fcc552e4d6ba24553027ee1",
+    "licence": "MIT",
+    "folder": "v3",
+    "project": "two_ax_PCB.PrjPcb",
+    "layers": 2,
+    "errors": {
+      "drc.annular_ring": 1,
+      "drc.courtyard_overlap": 5,
+      "drc.edge_clearance": 1,
+      "drc.hole_to_hole": 111
+    },
+    "files": {
+      "two_ax_PCB.PrjPcb": "1ae9c15c5fc5f9cbce403a7c5bdbe0dda1ab99901744cc3525eba00febed2e74",
+      "AuxHalfH.SchDoc": "b95a2ffe542cdecc03c19f931429f4fd2c084ef6efb34cca42fb77ebbbb730ba",
+      "MotorCell.SchDoc": "bc41a4c24e3b255111786a9f40cc6356698c5c1cd5ace293515844b8a3e09b52",
+      "MotorCell_noPow.SchDoc": "7d245ebd415bafe61bbde8a13835a785b02085d00f01f9c796bdc7562f7e675e",
+      "PCB.PcbDoc": "1b48867544751a9cf908056efe6c2180d86b6ebc7f2a715f8c1368a5a239d37f",
+      "Top.SchDoc": "a5aef6f5110d21523598d4dc85a8eeaa620d3b0a157b034ce84bf44c94c8090f",
+      "two_ax_PCB.PrjPcbVariants": "002fc5f61c2c7b175bbb428e999ad0248f82ca09130924d99ed512a60ea0e0c6"
+    }
+  },
+  {
+    "name": "dd2090",
+    "repository": "luxonis/oak-hardware",
+    "commit": "0df22b26389f14305365ea69a5eaf1f9565bb56a",
+    "licence": "MIT",
+    "folder": "DD2090FFC_DepthAI_4-camera_FFC",
+    "project": "PCB/DD2090.PrjPcb",
+    "layers": 6,
+    "copper": [
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GTL",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GP1",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.G1",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.G2",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GP2",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GBL"
+    ],
+    "differs": [
+      3.9,
+      3.7,
+      3.3,
+      3.1,
+      3.7,
+      2.9
+    ],
+    "errors": {
+      "drc.annular_ring": 2,
+      "drc.courtyard_overlap": 4,
+      "drc.hole_clearance": 2,
+      "drc.hole_to_hole": 2,
+      "via.in_pad": 5
+    },
+    "files": {
+      "PCB/DD2090.PrjPcb": "54b1c609e336ce2907ecb73e3e4ce5cb741901b46963cbdf6257dc8a6ec873de",
+      "PCB/DD2090_4CAM_FFC.PcbDoc": "3d7d8a127e8aeef71482f770a9f05329de8715b532cbcd361726a4d311dd8b51",
+      "PCB/DD2090_4CAM_FFC_BOOT_JTAG_SD.Harness": "108491e056e2d7b247599771e078f9c0ccd35f9f3b524f388559f422269ed60b",
+      "PCB/DD2090_4CAM_FFC_BOOT_JTAG_SD.SchDoc": "e01fcb1053a357b14d2ece118fadf99f1123900e664b765a5f5752c5cc8d0725",
+      "PCB/DD2090_4CAM_FFC_Connector_A.Harness": "d81c7e6bc679b90b1f294c87aba2244cbc0c0ba016d053dade7827b112809028",
+      "PCB/DD2090_4CAM_FFC_Connector_A.SchDoc": "33af55d8d9a8f44e112e120553391159a7eca5e1e2944ce8dec1cd02508c3238",
+      "PCB/DD2090_4CAM_FFC_Connector_B.Harness": "cf97a7239ba18215932dc3dad16a7f975a07414feb28aa6b8b102fc501a61761",
+      "PCB/DD2090_4CAM_FFC_Connector_B.SchDoc": "3b4d9a9d8de719f36097c72041c4728677a16010b6a8b50a3bdf93947ecc36cb",
+      "PCB/DD2090_4CAM_FFC_EEPROM.Harness": "45f8c545b30cee0b1dba9acee3291f80dcbce6dd5adae04ad45eb585ca4261d4",
+      "PCB/DD2090_4CAM_FFC_EEPROM.SchDoc": "eacbe010ae3c8312f95a7a50a8543f0bd4f68f86ed363d6749503c19bfbc82c2",
+      "PCB/DD2090_4CAM_FFC_IMU.Harness": "ac0294d6337d4b42e587016991e41807c84553ce2dcf1bcc725c57acbb6e34b2",
+      "PCB/DD2090_4CAM_FFC_IMU.SchDoc": "cb4b94dbf77635124711ef98bda820b5a1cf5f231241e335535f87fb1653f59a",
+      "PCB/DD2090_4CAM_FFC_IR_Dot_Projector_IR_LED.Harness": "83f2c898f633b33201f17dc9d6c9bfefed1dc0696ce941cb2cffd7b033b17534",
+      "PCB/DD2090_4CAM_FFC_IR_Dot_Projector_IR_LED.SchDoc": "0c720ffc1e686ea8f14667a7db500160087b40047da88ff836b7e390b1e972f4",
+      "PCB/DD2090_4CAM_FFC_MIPI_2LANE_CAM.Harness": "fd4e665b79a96f16ae374c6047351f1198c7dfb75e0056a6665fc45b6932ef26",
+      "PCB/DD2090_4CAM_FFC_MIPI_2LANE_CAM.SchDoc": "3aa750fc842c86eb5cd7ff5ef1718ab89d8a2b69971d43ac4ec9e1a2fce9f9b9",
+      "PCB/DD2090_4CAM_FFC_MIPI_4LANE_CAM.Harness": "86470f94868d4c037ba036096beec88e8d8554cf0daf69f8ac1b7fe557c6efe2",
+      "PCB/DD2090_4CAM_FFC_MIPI_4LANE_CAM.SchDoc": "801831105500ddc26456521ba397e24aee07d76572daa42547bda60f6ebf2e21",
+      "PCB/DD2090_4CAM_FFC_Power_Supply.SchDoc": "e799ced7c91ad70e99ca9037ce9413dde431697cdcdc16063c66ac812188197e",
+      "PCB/DD2090_4CAM_FFC_TopLevel.SchDoc": "9726116483f8dd07425439b2c1eac72d9b545ac3b1271449322d4ff22d428e22",
+      "PCB/DD2090_4CAM_FFC_USB.Harness": "8ac8980518d2c9b9364315a19d3953341ec73ea9bf305a93ffe742c25f0d4fc6",
+      "PCB/DD2090_4CAM_FFC_USB.SchDoc": "f2f81a80c4dc7a34ffe6237e3d8b957a48ac400adc12847ffc833cdbf8724cb2",
+      "PCB/Project_Information.SchDoc": "b82137c5aa926320960768796ac625c50ece1683d969a162b8343a60c12df432",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GTL": "cbddfcca7d0049fefccd94d39d10b8ba610dce5a46acbeec5fd91029c9d2a4d2",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GP1": "563825717fad7eabfd5a967b6427fee59820b7c748f033d07e56e78cabe73ef4",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.G1": "000e868705f1cfbf4ab365078a6efd0bc9740af19b334f17d0a43877dfe4f7b8",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.G2": "801c273ce439674e83b3b206b0d02060b5f413f511b086d6fd05cc1c13ac23e9",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GP2": "2de5db9f05616f84269db71417281424625e0f70a25b857141378fb9da1dc321",
+      "Docs/Fabrication Outputs/Gerber/DD2090_4CAM_FFC.GBL": "8dc413d5373b3fe3b1bf2bbce766d10c2a004d3eac592cda4060b2ec203dea56"
+    }
+  },
+  {
+    "name": "dm3390",
+    "repository": "luxonis/oak-hardware",
+    "commit": "0df22b26389f14305365ea69a5eaf1f9565bb56a",
+    "licence": "MIT",
+    "folder": "DM3390_OAK-FFC-6P",
+    "project": "PCB/DM3390_R0M0E0.PrjPcb",
+    "layers": 6,
+    "copper": [
+      "Docs/Fabrication Outputs/Gerber/DM3390.GTL",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G1",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G2",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G3",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G4",
+      "Docs/Fabrication Outputs/Gerber/DM3390.GBL"
+    ],
+    "differs": [
+      1.7,
+      3.8,
+      3.6,
+      4.6,
+      3.8,
+      1.4
+    ],
+    "errors": {
+      "drc.annular_ring": 4,
+      "drc.clearance": 1,
+      "drc.courtyard_overlap": 3,
+      "mech.collision": 2,
+      "via.in_pad": 3
+    },
+    "files": {
+      "PCB/DM3390_R0M0E0.PrjPcb": "c2f9c6725df78520e980f5aac246077dad4583525d0d80ba9818d6b803de9fbb",
+      "PCB/DM3390.PcbDoc": "6e41d852f2dc8bb50eb7038e0edf17198e81e5cb00904534ae8cbb1873439f19",
+      "PCB/DM3390_BOOT_JTAG_SD.Harness": "b43f178d6ae12cb99aaf037de4ebc81d328a6f032420f4e5a980ee166b1304e3",
+      "PCB/DM3390_BOOT_JTAG_SD.SchDoc": "eccc2abead0c1971798f772ff52e250edcce0d39157c0889882103c578250bb1",
+      "PCB/DM3390_CAM_FFC_ESD_AUX.Harness": "f8962b9e1dd590d5dedf8bef678fc7d5be1bb203b95ef87e1f7d4eb3e1247f16",
+      "PCB/DM3390_CAM_FFC_ESD_AUX.SchDoc": "4489007d630ebafa5d4b5f433d68f6f31458ce42319d770f6fbe2104a389e22e",
+      "PCB/DM3390_CAM_FFC_MIPI_2LANE.Harness": "4f02861c04670faad244a18ff65e9a54353578df11c2e10644f1a4d2713fe143",
+      "PCB/DM3390_CAM_FFC_MIPI_2LANE.SchDoc": "7628f4953dc3bfb2da7c64963ddd6a135c66182813ce5d1d35e736ea417ab855",
+      "PCB/DM3390_Connector_A.Harness": "b26e37a6743447239f36a6f3af8cd6098b90874da33fb8f5b39ce19444bde417",
+      "PCB/DM3390_Connector_A.SchDoc": "1ae4a1565b2ef0dbc3e56a336ffc0ff893c6d7e243da2cbe073e0af76f6b9e90",
+      "PCB/DM3390_Connector_B.Harness": "12c2fcaf6c63c699eb8716846d54a4a5fbd038972e0feb2c60271050088c7984",
+      "PCB/DM3390_Connector_B.SchDoc": "00bdc8992e490f7af4e33e09133715b1549995e60dfae569d740f5f28396adf7",
+      "PCB/DM3390_Connector_C.Harness": "0d82af69131941aa29e07fe4043c0149034ca80166d7ce63a9bf25d1e4604b09",
+      "PCB/DM3390_Connector_C.SchDoc": "eb237d6acffec297f8389c9b87f89340bfd4070785f93a42e77bb2f169f59e69",
+      "PCB/DM3390_EEPROM.Harness": "45f8c545b30cee0b1dba9acee3291f80dcbce6dd5adae04ad45eb585ca4261d4",
+      "PCB/DM3390_EEPROM.SchDoc": "adefe102c11f4d9d42552df4950d019a9a7eba23c87da4fc7bd772b66bad2114",
+      "PCB/DM3390_IMU.Harness": "fceedb97dcab448dd8f69413e8a4e0bb7737786f69a2bdc5070bb2bee901422c",
+      "PCB/DM3390_IMU.SchDoc": "44ccd0067eaef8efee539bf112c03ac99fa218c3da4b233e53c82fc437ff202a",
+      "PCB/DM3390_Power_Supply.SchDoc": "2232414ec1a0a5cf0525aa4ac320345d8e886f0d3acc062fa449414dada756bc",
+      "PCB/DM3390_TopLevel.SchDoc": "a71872054c46cd96dd90a079b60e4624d628a8e24b8d5defb5530acdf600804d",
+      "PCB/DM3390_USB.Harness": "3f134eed12d2f636f48ad6f12ce663541d38e73e4574f052f9ffa48d0497305e",
+      "PCB/DM3390_USB.SchDoc": "6450c92de731de9bf4fe06d940710285fd7bb3ef1d44e4813f36e2ea84406d93",
+      "PCB/Project_Information.SchDoc": "369600d4fed92654202f4d0fbb1392b4e58c4665ce35c87313e5c8152a3dba82",
+      "Docs/Fabrication Outputs/Gerber/DM3390.GTL": "e000e1179d6178e9195ee14360077246adb4f6077b1a3b221c5d8b81988ad365",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G1": "f5d0df241867d060ed1d2a7b63e385ac276a8f449a6b288aacebd4b833c066e8",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G2": "e2cfad681b2419f9a571cb5d0686ec86d2914b8089e7d71dcc83a6a9faf4191d",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G3": "b878f8c58560cce1f5bf19e1ef57327d63f6afa460064c19fd24fe9ecc0a7b57",
+      "Docs/Fabrication Outputs/Gerber/DM3390.G4": "a6532d476ea7806cdf782e5e43df31231b34bd2b0add7b8dadca44c0ddf0a316",
+      "Docs/Fabrication Outputs/Gerber/DM3390.GBL": "5614b89298adb45df22aedeb1b2430e6f72d5520f16af875948837b41db19e74"
+    }
+  }
+]

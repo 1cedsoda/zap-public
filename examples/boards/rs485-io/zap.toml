@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "rs485-io"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

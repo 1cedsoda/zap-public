@@ -1,0 +1,27 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["OnBench:fixture", "Tester"]
+inputs = "8bd83855f8c9d730387d1b9c1d560e7d"
+
+[pinned.high]
+"H" = 8
+"J" = 1
+"U" = 8
+
+[pinned.items]
+"foot[0]" = { asked = "H", result = "H1" }
+"foot[1]" = { asked = "H", result = "H2" }
+"foot[2]" = { asked = "H", result = "H3" }
+"foot[3]" = { asked = "H", result = "H4" }
+"guide[0]" = { asked = "U", result = "U5" }
+"guide[1]" = { asked = "U", result = "U6" }
+"guide[2]" = { asked = "U", result = "U7" }
+"guide[3]" = { asked = "U", result = "U8" }
+"header" = { asked = "J", result = "J1" }
+"needle[0]" = { asked = "U", result = "U1" }
+"needle[1]" = { asked = "U", result = "U2" }
+"needle[2]" = { asked = "U", result = "U3" }
+"needle[3]" = { asked = "U", result = "U4" }

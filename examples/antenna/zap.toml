@@ -1,0 +1,5 @@
+[package]
+name = "antenna"
+
+[trust]
+"lib/antenna.wasm" = "48e07538da5ad4da67dc3800ea3460bd9243b8a832de661bb8885136c4176a61"

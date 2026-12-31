@@ -1,0 +1,22 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "facd5f3c86499634e4f20f2b71aa36c0"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"c_bulk" = { asked = "28187b42bf985615", result = { at = "10.16mm, -139.7mm", axis = "upright", pins = ["a", "b"] } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "-45.72mm, -180.34mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "-7.62mm, -180.34mm" } }
+"hole[2]" = { asked = "32aff213dbfa8984", result = { at = "30.48mm, -180.34mm" } }
+"hole[3]" = { asked = "32aff213dbfa8984", result = { at = "68.58mm, -180.34mm" } }
+"j_out" = { asked = "a50477f9f94705c2", result = { at = "68.58mm, -40.64mm" } }
+"pair[0]" = { asked = "b6159cf14ba48e7c", result = { at = "7.62mm, -2.54mm", pins = ["v3", "out[1]", "out[0]", "gnd"] } }
+"pair[1]" = { asked = "b6159cf14ba48e7c", result = { at = "7.62mm, -35.56mm", pins = ["v3", "out[0]", "out[1]", "gnd"] } }
+"pair[2]" = { asked = "b6159cf14ba48e7c", result = { at = "7.62mm, -68.58mm", pins = ["v3", "out[0]", "out[1]", "gnd"] } }
+"pair[3]" = { asked = "b6159cf14ba48e7c", result = { at = "10.16mm, -101.6mm", pins = ["v3", "out[0]", "out[1]", "gnd"] } }

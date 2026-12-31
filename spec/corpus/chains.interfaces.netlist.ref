@@ -1,0 +1,4 @@
+clean.gnd: g.p
+clean.vcc: second.fb.b, t.p
+first.output.vcc: first.fb.b, second.fb.a
+supply.vcc: first.fb.a

@@ -1,0 +1,17 @@
+[package]
+name = "zap-rules"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+
+[lints]
+workspace = true

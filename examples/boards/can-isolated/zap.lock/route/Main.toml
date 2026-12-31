@@ -1,0 +1,25 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "route"
+version = 2
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "961d9f66a3e2473fb35254c9b53295b3"
+
+[pinned.items]
+"c_bulk.a -> c_side.a" = { asked = "48cd30497565d48d", result = ["L1: 0.6 35,27.1 32.3,27.1 30.5,25.3 30.5,25"] }
+"c_bulk.a -> r_led.a" = { asked = "fdae5232f2aa458f", result = ["L1: 0.6 35,27.1 38.9,31 39.5,31"] }
+"c_logic.a -> j_logic.pin[0]" = { asked = "b5f2a9b23d88328b", result = ["L1: 0.25 16.5,25 13.3,21.8 5,21.8"] }
+"c_logic.a -> u.vcc1" = { asked = "87e0f48cc47041b2", result = ["L1: 0.25 16.5,25 16.5,24.5 19.2,21.8"] }
+"c_mid.a -> r_h.b" = { asked = "5c82c92649b90271", result = ["L1: 0.25 35.2,6 38,8.8 38,10"] }
+"c_side.a -> u.vcc2" = { asked = "56cb17bb9fec99ce", result = ["L1: 0.6 30.5,25 28.8,23.3 28.8,21.8"] }
+"j_bus.pin[0] -> j_term.pin[0]" = { asked = "43914844966e14b5", result = ["L2: 0.25 54,9.5 44.2,19.3 41,19.3"] }
+"j_bus.pin[1] -> r_l.b" = { asked = "fe549825f08f3216", result = ["L1: 0.25 54,14.5 46.5,7 42,7"] }
+"j_logic.pin[1] -> u.txd" = { asked = "c4581561342cec74", result = ["L1: 0.25 5,19.3 7.6,16.7 19.2,16.7"] }
+"j_logic.pin[2] -> u.rxd" = { asked = "bdce142ff5320199", result = ["L1: 0.25 5,16.7 3.8,17.9 3.8,19.8 4.5,20.5 18,20.5 19.2,19.3"] }
+"j_power.pin[0] -> r_led.a" = { asked = "06f1431aac232e2e", result = ["L1: 0.6 54,21.5 48.7,21.5 39.5,30.7 39.5,31"] }
+"j_term.pin[0] -> u.canh" = { asked = "0c7c8a67bce25e4d", result = ["L1: 0.25 41,19.3 28.8,19.3"] }
+"j_term.pin[1] -> r_h.a" = { asked = "eedf2105a8240fd8", result = ["L1: 0.25 41,16.7 37.6,13.3 37.6,12 36,10.4 36,10"] }
+"led.anode -> r_led.b" = { asked = "f0f635d950528c14", result = ["L1: 0.25 43.8,31 43,30.2 41.3,30.2 40.5,31"] }
+"r_h.b -> r_l.a" = { asked = "f84591233a35d79f", result = ["L1: 0.25 38,10 40,8 40,7"] }
+"r_l.b -> u.canl" = { asked = "5aa6ebf8f257ece9", result = ["L1: 0.25 42,7 42,7.5 38.4,11.1 37.5,11.1 36.9,10.5 36.9,9.3 36.5,8.9 35.6,8.9 30.7,13.8 30.7,14.8 28.8,16.7"] }

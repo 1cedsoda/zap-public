@@ -1,0 +1,102 @@
+[coil]
+title = "Coil that moves something"
+level = ["unit"]
+roles.start = { level = "terminal", min = 1, max = 1 }
+roles.end = { level = "terminal", min = 1, max = 1 }
+params.voltage = { quantity = "voltage", property = "coil_voltage", ask = ["nominal:nominal"], from = "start", to = "end", words = ["coil voltage"] }
+params.resistance = { quantity = "resistance", property = "coil_resistance", ask = ["nominal:nominal,tolerance"], from = "start", to = "end", words = ["coil resistance"] }
+params.power = { quantity = "power", property = "coil_power", ask = ["nominal:nominal"], words = ["coil power"] }
+params.operate_voltage = { quantity = "voltage", property = "operate_voltage", ask = ["guaranteed:max"], from = "start", to = "end", words = ["pick-up voltage"] }
+params.release_voltage = { quantity = "voltage", property = "release_voltage", ask = ["guaranteed:min"], from = "start", to = "end", words = ["drop-out voltage of coil"] }
+params.polarity = { quantity = "word", words = ["coil polarity"] }
+
+[contact]
+title = "Contact that opens and closes"
+level = ["unit"]
+roles.common = { level = "terminal", min = 1 }
+roles.normally_open = { level = "terminal", min = 0 }
+roles.normally_closed = { level = "terminal", min = 0 }
+params.current = { quantity = "current", property = "contact_current", ask = ["nominal:nominal"], words = ["rated current", "rated switch current", "switching current", "contact current", "rated operation current"] }
+params.voltage = { quantity = "voltage", property = "contact_voltage", ask = ["nominal:nominal"], words = ["rated voltage", "contact voltage", "switching voltage"] }
+params.switching_voltage = { quantity = "voltage", property = "switching_voltage", ask = ["abs_max:max"], words = [] }
+params.switching_current = { quantity = "current", property = "switching_current", ask = ["abs_max:max"], words = [] }
+params.switching_power = { quantity = "apparent_power", property = "switching_power", ask = ["abs_max:max"], words = ["switching power"] }
+params.resistance = { quantity = "resistance", property = "contact_resistance", ask = ["guaranteed:max"], words = ["contact resistance"] }
+params.material = { quantity = "material", property = "contact_material", ask = ["by_design:words"], words = ["material of contact", "material contact", "material of contact surface"] }
+params.kind = { quantity = "word", property = "contact_form", words = ["contact type", "type of switching contact"] }
+
+[life]
+title = "Life in operations"
+level = ["part", "unit"]
+params.mechanical = { quantity = "count", property = "mechanical_life", ask = ["guaranteed:min"], words = ["mechanical life", "mechanical lifetime"] }
+params.electrical = { quantity = "count", property = "electrical_life", ask = ["guaranteed:min"], words = ["electrical life"] }
+
+[time_function]
+title = "Delay"
+level = ["unit", "part"]
+params.operate_time = { quantity = "time", words = ["operate time"] }
+params.release_time = { quantity = "time", words = ["release time"] }
+params.on_delay = { quantity = "time", words = ["delay-on energization time"] }
+params.off_delay = { quantity = "time", words = ["off-delay time"] }
+
+[switching_output]
+title = "Output of a device that switches"
+level = ["unit", "part"]
+params.kind = { quantity = "word", words = ["type of switching output", "type of analogy output"] }
+params.function = { quantity = "word", words = ["type of switch function"] }
+params.current = { quantity = "current", words = ["output current"] }
+params.frequency = { quantity = "frequency", words = ["switching frequency"] }
+
+[connector_positions]
+title = "Positions of a connector"
+level = ["part", "group", "unit"]
+roles.position = { level = "terminal", min = 1 }
+params.positions = { quantity = "count", property = "positions", ask = ["by_design:nominal"], words = ["number of poles", "number of contacts", "number of positions", "number of poles total"] }
+params.rows = { quantity = "count", property = "rows", ask = ["by_design:nominal"], words = ["number of plug-in contact rows", "number of rows"] }
+params.pitch = { quantity = "length", property = "pitch", ask = ["by_design:nominal"], words = ["modular spacing", "contact spacing", "modular spacing contacts", "modular spacing connections"] }
+params.voltage = { quantity = "voltage", property = "rated_voltage", ask = ["recommended:max"], words = ["rated voltage", "nominal voltage"] }
+params.current = { quantity = "current", property = "rated_current", ask = ["recommended:max"], words = ["rated current", "nominal current", "current carrying capacity", "current per contact"] }
+params.contact_resistance = { quantity = "resistance", property = "contact_resistance", ask = ["guaranteed:max"], words = [] }
+params.contact_material = { quantity = "material", property = "contact_material", words = [] }
+params.contact_finish = { quantity = "word", ask = ["by_design:words"], words = ["contact surface", "contact finish"] }
+params.insulator = { quantity = "material", words = ["material insulation body"] }
+params.gender = { quantity = "word", words = ["type of plug-in contact", "connector gender"] }
+params.mating_cycles = { quantity = "count", property = "mating_cycles", ask = ["guaranteed:min"], words = ["insertion cycles", "mating cycles"] }
+params.mating_part = { quantity = "designation", property = "mating_part", words = [] }
+params.locking = { quantity = "word", words = ["type of locking", "locking"] }
+params.connector_type = { quantity = "word", words = ["type of connector", "connector type"] }
+
+[wire_connection]
+title = "Connection of a wire"
+level = ["part", "group", "feature"]
+params.method = { quantity = "word", ask = ["by_design:words"], words = ["type of electric connection", "connection type", "type of electrical connection"] }
+params.area = { quantity = "area", property = "wire_area", ask = ["recommended:min,max"], words = ["connectable conductor cross section", "nominal cross section conductor", "conductor cross section"] }
+params.gauge = { quantity = "designation", property = "wire_gauge", words = ["awg-number", "awg range"] }
+params.stripping_length = { quantity = "length", property = "stripping_length", words = ["strip length", "stripping length"] }
+params.cable_diameter = { quantity = "length", words = ["cable outer diameter", "cable diameter"] }
+params.torque = { quantity = "torque", property = "tightening_torque", words = ["tightening torque"] }
+
+[sound]
+title = "Sound source or receiver"
+level = ["part", "unit"]
+params.level = { quantity = "level", ask = ["typical:typ"], words = ["sound level", "sound pressure level", "loudness"] }
+params.frequency = { quantity = "frequency", ask = ["nominal:nominal"], words = ["sound frequency"] }
+params.impedance = { quantity = "resistance", ask = ["nominal:nominal"], words = [] }
+params.sensitivity = { quantity = "level", ask = ["typical:typ"], words = ["sensitivity"] }
+
+[motor]
+title = "Motor"
+level = ["part", "unit"]
+params.speed = { quantity = "rotational_speed", ask = ["nominal:nominal"], words = ["number of revolutions", "rated speed", "rotational speed"] }
+params.torque = { quantity = "torque", ask = ["nominal:nominal"], words = ["rated torque", "motor torque"] }
+params.power = { quantity = "power", words = ["shaft power"] }
+params.phases = { quantity = "count", words = ["number of phases"] }
+
+[holder]
+title = "Holder of another part"
+level = ["part"]
+params.fits = { quantity = "designation", property = "fits", ask = ["by_design:words"], words = ["suitable for", "suitable for fuse size"] }
+params.places = { quantity = "count", ask = ["by_design:nominal"], words = ["suitable for number of batteries"] }
+params.voltage = { quantity = "voltage", property = "rated_voltage", ask = ["recommended:max"], words = ["rated voltage", "nominal voltage"] }
+params.current = { quantity = "current", property = "rated_current", ask = ["recommended:max"], words = ["rated current", "nominal current"] }
+params.contact_resistance = { quantity = "resistance", property = "contact_resistance", words = [] }

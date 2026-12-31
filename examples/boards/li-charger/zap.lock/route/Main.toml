@@ -1,0 +1,43 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "route"
+version = 2
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "7b10bda6a96b829794fd0aebba8b1598"
+
+[pinned.items]
+"c_bat.a -> charger.bat" = { asked = "9af623f8c2417585", result = ["L1: 0.8 26,11.4 25.3,12.1 23.7,12.1"] }
+"c_bat.a -> r_vcc.a" = { asked = "0fcfa479309af7f3", result = ["L1: 0.8 26,11.4 27.6,13 27.6,20.8 29.8,23 35.5,23"] }
+"c_in.a -> charger.vcc" = { asked = "a8c59246e724ccf1", result = ["L1: 0.8 16,10.6 16.8,10.6 18.3,12.1"] }
+"c_in.a -> j_usb.pin[Vbus]#B4A9" = { asked = "32b0dc7d0e5c8e57", result = ["L1: 0.8 16,10.6 15.3,11.3 10.7,11.3 9.5,12.5 9.2,12.5 8.5,11.8 0.2 8.3,11.6 7.4,11.6"] }
+"c_in.b -> charger.gnd#3" = { asked = "93b2a2ce622f03d4", result = ["L1: 0.2 16,12.4 17,13.4 18.3,13.4"] }
+"c_vcc.a -> guard.vcc" = { asked = "73e769ee9133e7f3", result = ["L1: 0.2 36,20 33.2,20"] }
+"c_vcc.a -> r_vcc.b" = { asked = "7e517868e96ad29a", result = ["L1: 0.2 36,20 36.1,20.1 36.7,20.1", "L2: 0.2 36.7,20.1 36.7,21.9", "L1: 0.2 36.7,21.9 36.5,22.1 36.5,23"] }
+"c_vcc.b -> guard.gnd" = { asked = "f107182d4f42df4d", result = ["L1: 0.8 36,21 35.9,20.9 33.3,20.9 33.2,21"] }
+"c_vcc.b -> j_cell.pin[1]" = { asked = "c39621b2cd43be5f", result = ["L1: 0.8 36,21 42.3,21"] }
+"charger.ce -> charger.vcc" = { asked = "7044a7f93bb5d945", result = ["L1: 0.8 23.7,15.9 23,16.6 22.7,16.6", "L2: 0.8 22.7,16.6 20.5,16.6 19.5,15.6 19.5,11.8", "L1: 0.8 19.5,11.8 19.2,12.1 18.3,12.1"] }
+"charger.ce -> led_done.anode" = { asked = "9336eef858ada24f", result = ["L1: 0.8 23.7,15.9 23.2,16.4 23.2,24.5 23.7,25 24.8,25 25.8,24"] }
+"charger.chrg -> r_charge.b" = { asked = "b02bef9fabbf7ead", result = ["L1: 0.2 23.7,14.6 23.5,14.6 22.5,15.6 22.5,15.8 20.5,17.8 20.5,21"] }
+"charger.gnd#3 -> charger.gnd#9" = { asked = "49234689d27f87af", result = ["L1: 0.2 18.3,13.4 18.9,14 21,14"] }
+"charger.gnd#3 -> charger.temp" = { asked = "35166a397b6287b1", result = ["L1: 0.2 18.3,13.4 18.5,13.4 19.4,14.3 19.4,14.9 18.4,15.9 18.3,15.9"] }
+"charger.prog -> r_prog.a" = { asked = "9927c9fefc324a2d", result = ["L1: 0.2 18.3,14.6 18.2,14.5 16.5,14.5"] }
+"charger.stdby -> r_done.b" = { asked = "11ca030da5f8c379", result = ["L1: 0.2 23.7,13.4 23.9,13.4 25.5,15 25.5,21"] }
+"charger.temp -> r_prog.b" = { asked = "396f17088ed3547f", result = ["L1: 0.2 18.3,15.9 17.9,15.5 16.5,15.5"] }
+"fan r_vm.b" = { asked = "6f74e08a98273381", result = ["L1: 0.2 28.5,17.455 28.5,18.155", "L2: 28.5,18.155"] }
+"guard.gnd -> switch.s1" = { asked = "096849f04ac5c92c", result = ["L1: 0.8 33.2,21 32.8,21.4 32.1,21.4", "L2: 0.8 32.1,21.4 30.8,20.1 30.8,18.2", "L1: 0.8 30.8,18.2 30.8,15"] }
+"guard.oc -> switch.g2" = { asked = "5ed1c97978ddca68", result = ["L1: 0.2 30.8,19.1 31,19.1 31.5,18.6 31.5,15.7 32.1,15.1 32.1,13.7 32.7,13.1 33.2,13.1"] }
+"guard.od -> switch.g1" = { asked = "4378dbb4d347d961", result = ["L1: 0.2 30.8,21 31.2,21 32.1,20.1 32.1,18.2 33.2,17.1 33.2,15"] }
+"guard.vm -> r_vm.a" = { asked = "c6cbe804f6612898", result = ["L1: 0.2 30.8,20 30.4,20 29.6,19.2 29.6,17.6 28.5,16.5"] }
+"j_cell.pin[0] -> j_load.pin[0]" = { asked = "2d1f8b428ba0d73c", result = ["L1: 0.8 42.3,19 42,18.7 42,6.5 44,4.5"] }
+"j_cell.pin[0] -> r_vcc.a" = { asked = "b1038c5046744279", result = ["L1: 0.8 42.3,19 43.3,19 44.6,20.3 44.6,21.7 42.4,23.9 36,23.9 35.5,23.4 35.5,23"] }
+"j_usb.pin[Cc1] -> r_cc[0].a" = { asked = "7e1fefd9c33e3910", result = ["L1: 0.2 7.4,15.3 8.4,15.3 10.3,17.2 10,17.5 10,18"] }
+"j_usb.pin[Cc2] -> r_cc[1].a" = { asked = "c1da3fbfd029830d", result = ["L1: 0.2 7.4,12.3 6.6,12.3 5.4,11.1 5.4,9.4 5.9,8.9 10.8,8.9 11.6,9.7 11.6,10.3 11.3,10.6 10.6,10.6 10,10"] }
+"j_usb.pin[Gnd]#A1B12 -> j_usb.pin[Shield]#S1" = { asked = "6970101a186193c6", result = ["L1: 0.2 7.4,17.2 6.8,17.8 6.8,18.3"] }
+"j_usb.pin[Gnd]#A1B12 -> r_cc[0].b" = { asked = "5573f54ba179be77", result = ["L1: 0.2 7.4,17.2 8.8,18.6 10.4,18.6 11,18"] }
+"j_usb.pin[Gnd]#B1A12 -> j_usb.pin[Shield]#S1:2" = { asked = "5148574efe5d11c6", result = ["L1: 0.2 7.4,10.8 6.8,10.2 6.8,9.7"] }
+"j_usb.pin[Gnd]#B1A12 -> r_cc[1].b" = { asked = "806276a7b65c6a3f", result = ["L1: 0.2 7.4,10.8 8.8,9.4 10.4,9.4 11,10"] }
+"j_usb.pin[Vbus]#A4B9 -> j_usb.pin[Vbus]#B4A9" = { asked = "fa31da0587825c8a", result = ["L1: 0.2 7.4,16.4 8.1,16.4 8.4,16.1", "L2: 0.2 8.4,16.1 8.4,15.3 0.8 8.4,12.7 0.2 8.4,11.8", "L1: 0.2 8.4,11.8 8.2,11.6 7.4,11.6"] }
+"led_charge.anode -> led_done.anode" = { asked = "d54dc80ea9bbacee", result = ["L1: 0.8 20.8,24 21.8,25 24.8,25 25.8,24"] }
+"led_charge.cathode -> r_charge.a" = { asked = "b8d3a3a83fec2054", result = ["L1: 0.2 19.2,24 19.5,23.7 19.5,21"] }
+"led_done.cathode -> r_done.a" = { asked = "5c36a514ba24cfa7", result = ["L1: 0.2 24.3,24 24.5,23.8 24.5,21"] }

@@ -1,0 +1,42 @@
+{
+  "BBox": {
+    "height": 47.5,
+    "width": 60.0,
+    "x": 370.0,
+    "y": 282.5
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~10~1000~1000~line~10~pixel~5~400~300",
+  "colors": {},
+  "head": {
+    "c_para": {
+      "Contributor": "ZapSourcing",
+      "Licence": "share-alike",
+      "Manufacturer": "Diodes Incorporated",
+      "Manufacturer Part": "AP2112K-3.3TRG1",
+      "Supplier": "LCSC",
+      "Supplier Part": "C51118",
+      "link": "https://example.com/AP2112K-3.3TRG1.pdf",
+      "name": "AP2112K-3.3TRG1",
+      "package": "SOT-23-5",
+      "pre": "U?"
+    },
+    "description": "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5",
+    "docType": "2",
+    "editorVersion": "6.5.0",
+    "hasIdFlag": true,
+    "importFlag": 0,
+    "newgId": true,
+    "title": "AP2112K-3.3TRG1",
+    "transformList": "",
+    "x": "400",
+    "y": "300"
+  },
+  "shape": [
+    "R~380~282.5~~~40~37.5~#880000~1~0~none~gge1~0",
+    "P~show~4~1~370~290~180~gge2~0^^370~290^^M 370 290 h 10~#880000^^1~383.7~293~0~VIN~start~~~#0000FF^^1~379.5~289~0~1~end~~~#0000FF^^0~383~290^^0~",
+    "P~show~4~2~400~330~270~gge3~0^^400~330^^M 400 330 v -10~#880000^^1~403~316.3~270~GND~start~~~#0000FF^^1~399~320.5~270~2~end~~~#0000FF^^0~400~317^^0~",
+    "P~show~1~3~370~300~180~gge4~0^^370~300^^M 370 300 h 10~#880000^^1~383.7~303~0~EN~start~~~#0000FF^^1~379.5~299~0~3~end~~~#0000FF^^0~383~300^^0~",
+    "P~show~0~4~420~300~0~gge5~0^^420~300^^M 420 300 h -10~#880000^^1~406.3~303~0~NC~end~~~#0000FF^^1~410.5~299~0~4~start~~~#0000FF^^0~407~300^^0~",
+    "P~show~4~5~430~290~0~gge6~0^^430~290^^M 430 290 h -10~#880000^^1~416.3~293~0~VOUT~end~~~#0000FF^^1~420.5~289~0~5~start~~~#0000FF^^0~417~290^^0~"
+  ]
+}

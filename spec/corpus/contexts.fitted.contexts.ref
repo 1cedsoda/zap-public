@@ -1,0 +1,18 @@
+context Default
+  target JlcpcbStandard2L
+  quantity 1, plan 1
+  language en
+  fab Jlcpcb
+  smt Jlcpcb: y.r, y.s, z
+  hand InHouse
+  root Main
+  not fitted x.r, x.s, x.tp, y.tp
+context Bench
+  target JlcpcbStandard2L
+  quantity 1, plan 1
+  language en
+  fab Jlcpcb
+  smt Jlcpcb: x.s, x.tp, z
+  hand InHouse: x.s, x.tp
+  root Main
+  not fitted x.r, y.r, y.s, y.tp

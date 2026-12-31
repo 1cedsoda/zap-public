@@ -1,0 +1,20 @@
+[package]
+name = "zs-derive"
+description = "The derivation engine: rules, the goal-driven planner, four answers, memo, negative cache, jobs."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+zs-model.workspace = true
+zs-store.workspace = true
+zs-terms.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dev-dependencies]
+tempfile.workspace = true

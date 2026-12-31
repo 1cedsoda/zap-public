@@ -1,0 +1,58 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "5132fd22348a0ee92c5f6023fa48a833"
+
+[pinned.high]
+"C" = 13
+"H" = 4
+"J" = 5
+"R" = 16
+"U" = 4
+
+[pinned.items]
+"c_bulk" = { asked = "C", result = "C1" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_out" = { asked = "J", result = "J1" }
+"pair[0].amp" = { asked = "U", result = "U1" }
+"pair[0].c_amp" = { asked = "C", result = "C2" }
+"pair[0].c_filter[0]" = { asked = "C", result = "C3" }
+"pair[0].c_filter[1]" = { asked = "C", result = "C4" }
+"pair[0].j_in" = { asked = "J", result = "J2" }
+"pair[0].r_high[0]" = { asked = "R", result = "R1" }
+"pair[0].r_high[1]" = { asked = "R", result = "R2" }
+"pair[0].r_low[0]" = { asked = "R", result = "R3" }
+"pair[0].r_low[1]" = { asked = "R", result = "R4" }
+"pair[1].amp" = { asked = "U", result = "U2" }
+"pair[1].c_amp" = { asked = "C", result = "C5" }
+"pair[1].c_filter[0]" = { asked = "C", result = "C6" }
+"pair[1].c_filter[1]" = { asked = "C", result = "C7" }
+"pair[1].j_in" = { asked = "J", result = "J3" }
+"pair[1].r_high[0]" = { asked = "R", result = "R5" }
+"pair[1].r_high[1]" = { asked = "R", result = "R6" }
+"pair[1].r_low[0]" = { asked = "R", result = "R7" }
+"pair[1].r_low[1]" = { asked = "R", result = "R8" }
+"pair[2].amp" = { asked = "U", result = "U3" }
+"pair[2].c_amp" = { asked = "C", result = "C8" }
+"pair[2].c_filter[0]" = { asked = "C", result = "C9" }
+"pair[2].c_filter[1]" = { asked = "C", result = "C10" }
+"pair[2].j_in" = { asked = "J", result = "J4" }
+"pair[2].r_high[0]" = { asked = "R", result = "R9" }
+"pair[2].r_high[1]" = { asked = "R", result = "R10" }
+"pair[2].r_low[0]" = { asked = "R", result = "R11" }
+"pair[2].r_low[1]" = { asked = "R", result = "R12" }
+"pair[3].amp" = { asked = "U", result = "U4" }
+"pair[3].c_amp" = { asked = "C", result = "C11" }
+"pair[3].c_filter[0]" = { asked = "C", result = "C12" }
+"pair[3].c_filter[1]" = { asked = "C", result = "C13" }
+"pair[3].j_in" = { asked = "J", result = "J5" }
+"pair[3].r_high[0]" = { asked = "R", result = "R13" }
+"pair[3].r_high[1]" = { asked = "R", result = "R14" }
+"pair[3].r_low[0]" = { asked = "R", result = "R15" }
+"pair[3].r_low[1]" = { asked = "R", result = "R16" }

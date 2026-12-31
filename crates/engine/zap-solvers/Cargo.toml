@@ -1,0 +1,27 @@
+[package]
+name = "zap-solvers"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base = { workspace = true, features = ["serde"] }
+zap-model.workspace = true
+zap-geom.workspace = true
+inception.workspace = true
+serde.workspace = true
+# The supply snapshot is JSON: diffable, and what distributor adapters already speak.
+# `float_roundtrip`: cached and recorded simulation results are read back exactly.
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+# `zap.lock` is TOML, like `zap.toml` and the format in docs/05-parts.typ.
+toml = { version = "1.2.3", default-features = false, features = ["std", "parse", "display", "serde"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

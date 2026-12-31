@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.395 -0.965 2.79 1.93" style="background:#0b1220" role="img" aria-label="Footprint R_0402_1005Metric">
+<title>Footprint R_0402_1005Metric</title>
+<g transform="scale(1,-1)" stroke-linecap="round">
+<line x1="-0.1536" y1="0.38" x2="0.1536" y2="0.38" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-0.1536" y1="-0.38" x2="0.1536" y2="-0.38" stroke="#f1f5f9" stroke-width="0.12"/>
+<rect x="-0.525" y="-0.27" width="1.05" height="0.54" fill="none" stroke="#60a5fa" stroke-width="0.1"/>
+<rect x="-0.93" y="-0.47" width="1.86" height="0.94" fill="none" stroke="#e879f9" stroke-width="0.05"/>
+<g transform="translate(-0.51 0) rotate(0)"><rect x="-0.27" y="-0.32" width="0.54" height="0.64" rx="0.135" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(0.51 0) rotate(0)"><rect x="-0.27" y="-0.32" width="0.54" height="0.64" rx="0.135" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-0.51 0)"><circle r="0.0223" fill="none" stroke="#f472b6" stroke-width="0.0074"/><circle r="0.0056" fill="#f472b6"/></g>
+</g>
+<text x="-0.51" y="0" font-size="0.27" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">1</text>
+<text x="0.51" y="0" font-size="0.27" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">2</text>
+</svg>

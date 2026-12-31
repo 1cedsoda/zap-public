@@ -1,0 +1,30 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Flat", "Folded"]
+inputs = "3a3c6cd802f7347d2d1ba6e9f85791f1"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"c_core" = { asked = "85979df5d4e76bda", result = { at = "294.64mm, -165.1mm", axis = "upright", pins = ["a", "b"] } }
+"c_in" = { asked = "d8df7bd0b37d7a56", result = { at = "33.02mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_mcu[0]" = { asked = "26a55980483dd76b", result = { at = "243.84mm, -137.16mm", axis = "upright", pins = ["a", "b"] } }
+"c_mcu[1]" = { asked = "e26f29ab72276c78", result = { at = "276.86mm, -137.16mm", axis = "upright", pins = ["a", "b"] } }
+"c_mcu[2]" = { asked = "d6f56fe1881c7ff7", result = { at = "231.14mm, -165.1mm", axis = "upright", pins = ["a", "b"] } }
+"c_mcu[3]" = { asked = "47e16f1145f82274", result = { at = "264.16mm, -165.1mm", axis = "upright", pins = ["a", "b"] } }
+"c_out" = { asked = "185526c12a715841", result = { at = "63.5mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_sensor" = { asked = "9b76b42b3464ab19", result = { at = "424.18mm, -86.36mm", axis = "upright", pins = ["a", "b"] } }
+"c_x1" = { asked = "86e039e03bcd20cd", result = { at = "157.48mm, -30.48mm", axis = "upright", pins = ["a", "b"] } }
+"c_x2" = { asked = "e4444b41c0a7da9d", result = { at = "187.96mm, -33.02mm", axis = "upright", pins = ["a", "b"] } }
+"flash" = { asked = "7e50f1a61c0efc66", result = { at = "121.92mm, -50.8mm" } }
+"j_main" = { asked = "4e49bb07e08fb9e8", result = { at = "436.88mm, -7.62mm", mirror = true } }
+"ldo" = { asked = "4aeafb32f8f06c8f", result = { at = "43.18mm, -2.54mm" } }
+"mcu" = { asked = "39432fd3bf08cf7e", result = { at = "251.46mm, -22.86mm" } }
+"r_scl" = { asked = "11c52b05a11ea78b", result = { at = "370.84mm, -15.24mm", axis = "upright", pins = ["a", "b"] } }
+"r_sda" = { asked = "cb01d610da5d493a", result = { at = "337.82mm, -12.7mm", axis = "upright", pins = ["a", "b"] } }
+"sensor" = { asked = "1b3dc1d6a5e70f71", result = { at = "419.1mm, -40.64mm" } }
+"y1" = { asked = "f64fd6803f725d6a", result = { at = "223.52mm, -193.04mm" } }

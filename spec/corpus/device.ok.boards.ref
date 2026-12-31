@@ -1,0 +1,12 @@
+[main]
+gnd: j_in.pin[1], j_link.contact.pin[1], ldo.gnd
+link.pin[0]: j_link.contact.pin[0], ldo.vout, r_scl.a, r_sda.a
+link.pin[2]: j_link.contact.pin[2], r_sda.b
+link.pin[3]: j_link.contact.pin[3], r_scl.b
+v5: j_in.pin[0], ldo.en, ldo.vin
+[sensor]
+ground: c1.b, j1.contact.pin[1], u1.a0, u1.a1, u1.a2, u1.pwr.gnd
+link.pin[0]: c1.a, j1.contact.pin[0], u1.pwr.vcc
+link.pin[2]: j1.contact.pin[2], u1.i2c.sda
+link.pin[3]: j1.contact.pin[3], u1.i2c.scl
+u1.alert: u1.alert

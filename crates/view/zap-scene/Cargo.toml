@@ -1,0 +1,62 @@
+[package]
+name = "zap-scene"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[features]
+# Serialize scenes for the editor protocol (zap-protocol).
+serde = ["dep:serde", "dep:base64", "serde/rc", "zap-base/serde"]
+# The `wgpu` renderer (`render`): on the host UI's device (`Renderer::new`). Off by default, so what only
+# builds or sends scenes links no graphics stack.
+render = [
+  "dep:inception",
+  "dep:wgpu",
+  "dep:glam",
+  "dep:lyon_tessellation",
+  "dep:futures-channel",
+  "dep:ttf-parser",
+]
+# `Renderer::headless`: an own device without a window. Not usable in a WebGL2-only browser.
+standalone = ["render"]
+
+[dependencies]
+zap-base.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+serde = { workspace = true, optional = true }
+# The corners of meshes on the wire (`mesh::packed`).
+base64 = { version = "0.22.1", optional = true }
+inception = { workspace = true, optional = true }
+# The API changes between major versions; check docs.rs for exactly this version before touching calls.
+wgpu = { version = "31.0.1", optional = true }
+# Camera and transform math in f32. `libm` keeps sin/cos identical across targets.
+glam = { version = "0.34.3", features = ["libm"], optional = true }
+# Pure Rust, builds for wasm32-unknown-unknown.
+lyon_tessellation = { version = "1.0.23", optional = true }
+# Completion of buffer mapping as a future, so readback also works on WebGPU where the device cannot block.
+futures-channel = { version = "0.3.34", optional = true }
+ttf-parser = { version = "0.25.1", default-features = false, features = ["std"], optional = true }
+
+[dev-dependencies]
+serde_json.workspace = true
+pollster = "1.0.3"
+proptest.workspace = true
+
+[[test]]
+name = "render_headless"
+required-features = ["standalone"]
+
+[[test]]
+name = "render_drag_perf"
+required-features = ["standalone"]
+
+[[test]]
+name = "render_quality"
+required-features = ["standalone"]
+[lints]
+workspace = true

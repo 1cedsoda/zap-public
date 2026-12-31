@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.2 -4.2 6.4 8.4" style="background:#0b1220" role="img" aria-label="Symbol R">
+<title>Symbol R</title>
+<g transform="scale(1,-1)">
+<rect x="-0.8" y="-2" width="1.6" height="4" fill="none" stroke="#fb7185" stroke-width="0.2"/>
+<line x1="0" y1="3" x2="0" y2="2" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="0" cy="3" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+<line x1="0" y1="-3" x2="0" y2="-2" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="0" cy="-3" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+</g>
+<text x="-0.25" y="-2.5" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 -0.25 -2.5)">1</text>
+<text x="-0.25" y="2.5" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 -0.25 2.5)">2</text>
+<text x="-0.8" y="-3.6" font-size="0.8" fill="#e2e8f0" text-anchor="start" font-family="ui-sans-serif, system-ui, sans-serif">R? R</text>
+</svg>

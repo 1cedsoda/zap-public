@@ -1,0 +1,17 @@
+[package]
+name = "zs-bom"
+description = "Parts lists: parse pasted text and CSV, match lines to part numbers, price a build and split it across distributors."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+csv.workspace = true
+serde.workspace = true
+zs-connect.workspace = true
+zs-identity.workspace = true
+zs-supply.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

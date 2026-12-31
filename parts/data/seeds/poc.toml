@@ -1,0 +1,33 @@
+# The POC seed: keyword searches per connection (docs/14-poc.typ, "Scope"). About 60 keywords times
+# `per_keyword` give roughly 300 orderables (5 gave 267). Connections without a section here are synced pull-based: they list
+# only the MPNs and packages the store already knows. Compiled into zs-engine (`Seeds::poc`); `ZS_SEEDS`
+# points at another file of the same shape.
+
+[connections.jlcpcb]
+per_keyword = 6
+keywords = [
+  # The curated parts of ZapDesigner's std/parts.zap.
+  "AP2112K-3.3TRG1", "TPS563201DDCR", "RP2040", "W25Q16JVSNIQ", "TMP1075DR", "USBLC6-2SC6", "USB4105-GF-A",
+  "LTST-C191KGKT", "ABM8-12.000MHZ-B2-T", "ZHCS1000TA", "BZX84C3V3LT1G", "ESDA6V1L", "BLM18KG601SN1D",
+  "SDFL2012S100KTF",
+  # Same number, other makers: the clone candidates.
+  "AP2112K-3.3",
+  # Basic passives.
+  "0402 100nF", "0402 1uF", "0402 10k", "0402 1k", "0402 22pF",
+  "0603 100nF", "0603 10uF", "0603 4.7k", "0603 10k", "0603 5.1k", "0603 22pF",
+  "0805 10uF", "0805 22uF", "0805 1k", "0805 0R",
+  # LDOs.
+  "AMS1117-3.3", "XC6206P332MR", "ME6211C33M5G", "RT9013-33GB",
+  # Small transistors and MOSFETs.
+  "BC817-40", "BC807-40", "MMBT3904", "2N7002", "AO3401A", "AO3400A", "BSS138",
+  # Diodes.
+  "1N4148W", "BAS21", "SS34", "M7",
+  # Op amps.
+  "LM358DR", "LMV321",
+  # Logic, interface, memory, microcontrollers.
+  "CH340C", "74HC595D", "AT24C02", "STM32F103C8T6", "CH32V003F4P6", "TP4056",
+  # Crystals.
+  "12MHz crystal 3225", "8MHz crystal 3225", "16MHz crystal 3225", "32.768kHz crystal",
+  # LEDs.
+  "0603 LED red", "0603 LED green", "0805 LED blue", "0603 LED white",
+]

@@ -1,0 +1,26 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "place"
+version = 2
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "967bfec4a56a8524f4ba05da34102db6"
+
+[pinned.items]
+"c_bulk" = { asked = "20ced544b98c24e1", result = "33.9mm, 24.225mm" }
+"c_debounce[0]" = { asked = "4c575b8e25b4aec1", result = "48.28mm, 22.87mm" }
+"c_debounce[1]" = { asked = "6a75bbc8f6ea457c", result = "48.28mm, 20.37mm" }
+"c_debounce[2]" = { asked = "07ca76c341b0ed37", result = "48.28mm, 17.87mm" }
+"c_debounce[3]" = { asked = "ab0ef1fb74717811", result = "48.28mm, 15.37mm" }
+"c_in" = { asked = "b6cb97216a8607cc", result = "15.571116mm, 31.41mm" }
+"c_mcu" = { asked = "9ac24fc29bd6757b", result = "31.115779mm, 20.583914mm" }
+"c_out" = { asked = "81a040a8a9484ed3", result = "18.491119mm, 31.41mm" }
+"c_phy" = { asked = "659791844d2cd197", result = "21.9825mm, 9.845mm" }
+"c_reset" = { asked = "8d82223a3eea14d3", result = "31.2mm, 19.626544mm" }
+"r_de" = { asked = "c90d0a289f3e26e1", result = "29.774464mm, 15.964282mm" }
+"r_in[1]" = { asked = "85a56bec79081fca", result = "46.5mm, 21.25mm" }
+"r_in[2]" = { asked = "3044f6078cb8e1c1", result = "46.5mm, 18.75mm" }
+"r_in[3]" = { asked = "dcc507e77bc4e89b", result = "46.5mm, 16.25mm" }
+"r_up[1]" = { asked = "848a9db9e15eec88", result = "49.5mm, 21.25mm" }
+"r_up[2]" = { asked = "848a9db9e15eec88", result = "49.5mm, 18.75mm" }
+"r_up[3]" = { asked = "848a9db9e15eec88", result = "49.5mm, 16.25mm" }

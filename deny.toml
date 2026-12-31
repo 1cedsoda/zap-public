@@ -1,0 +1,31 @@
+# `cargo deny check bans licenses` (CI). Our own crates may not depend on anyhow or thiserror; that rule is enforced
+# for workspace crates by tools/check_layers.py, since third-party crates (wgpu, naga) use thiserror internally.
+[bans]
+multiple-versions = "allow"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+# What the dependencies are under today. Another licence is looked at before it comes in.
+[licenses]
+allow = [
+  "0BSD",
+  "Apache-2.0",
+  "Apache-2.0 WITH LLVM-exception",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "BSL-1.0",
+  "CC0-1.0",
+  "CDLA-Permissive-2.0",
+  "ISC",
+  "MIT",
+  "MIT-0",
+  # Of single files: only changes to those would have to be published.
+  "MPL-2.0",
+  "Unicode-3.0",
+  "Unlicense",
+  "Zlib",
+]
+# The licence of the reference JPEG code asks only for its notice. For the encoder of the synthetic datasheets
+# (zs-synth), a test tool that is not shipped.
+exceptions = [{ allow = ["IJG"], crate = "jpeg-encoder" }]
+private = { ignore = true }

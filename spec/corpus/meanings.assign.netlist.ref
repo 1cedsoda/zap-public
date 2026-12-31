@@ -1,0 +1,4 @@
+bus.scl: mcu.p3, s.i2c.scl
+bus.sda: mcu.p2, s.i2c.sda
+mcu.p0: mcu.p0
+mcu.p1: mcu.p1

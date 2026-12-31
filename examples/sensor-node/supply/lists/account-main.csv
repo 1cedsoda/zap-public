@@ -1,0 +1,4 @@
+JLCPCB Part #,MFR Part #,Category,Description,Footprint,JLCPCB Parts Qty,Global Sourcing Parts Qty,Consigned Parts Qty,Unit Price($),Total Price($)
+C2040,RP2040,Embedded Processors,"Dual-core microcontroller, 133MHz",LQFN-56(7x7),24,0,0,0.8,19.2
+C23380830,AP2112K-3.3TRG1,Power Management,LDO 3.3V 600mA,SOT-23-5,"1,000",0,0,0.0912,91.2
+C1525,CL05B104KO5NNNC,Capacitors,"100nF ±10% 16V X7R",0402,6,0,0,0.0012,0.0072

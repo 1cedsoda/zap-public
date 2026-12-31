@@ -1,0 +1,132 @@
+# Hosted sessions (docs/hosting-security.md has the setup and what protects it).
+#
+#   deploy/build.sh
+#   docker compose --profile kvm up -d                                   sandboxes; needs /dev/kvm
+#   docker compose --profile kvm run --rm zap-control template build /usr/share/zap-editor
+#   docker compose --profile local up -d                                 child processes, for one trusted person
+#   docker compose --profile kvm --profile hosted up -d                  with TLS and logins, on a host of its own
+name: zap-host
+
+x-control: &control
+  image: zap-control:local
+  restart: unless-stopped
+  network_mode: host
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  # Longer than an editor has to end by itself.
+  stop_grace_period: 20s
+  pids_limit: 512
+
+x-api-environment: &api-environment
+  ZAP_CONTROL_TOKEN_FILE: /run/secrets/control-token
+  ZAP_GIT_TOKEN_FILE: /run/secrets/git-token
+  ZAP_REPOS: ${ZAP_REPOS:-}
+  ZAP_IDLE: ${ZAP_IDLE:-1800}
+  ZAP_RETENTION_DAYS: ${ZAP_RETENTION_DAYS:-14}
+
+services:
+  e2b:
+    profiles: [kvm]
+    image: ${E2B_IMAGE:-e2b-minimal:local}
+    restart: unless-stopped
+    # As e2b-minimal wants it: its orchestrator starts Firecracker in the host's namespaces. This container is root on
+    # the host.
+    network_mode: host
+    # Without a key it would only warn and serve everybody on this machine, as root. Not `:?` in the variable: compose
+    # would then ask for it without this profile as well.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        if [ "$${#E2B_API_KEY}" -lt 16 ]; then
+          echo "E2B_API_KEY is not set or shorter than 16 characters: refusing to start" >&2
+          exit 1
+        fi
+        exec /opt/e2b/entrypoint.sh
+    pid: host
+    cgroup: host
+    privileged: true
+    environment:
+      LISTEN_ADDR: 127.0.0.1:3000
+      E2B_API_KEY: ${E2B_API_KEY:-}
+      DEFAULT_MEMORY_MB: "2048"
+      SANDBOX_ALL_MEMORY_MAX: ${SANDBOX_ALL_MEMORY_MAX:-}
+      PF_MIN_FREE_GIB: ${PF_MIN_FREE_GIB:-20}
+    volumes: ["/:/host"]
+    stop_grace_period: 60s
+
+  zap-control:
+    <<: *control
+    profiles: [kvm]
+    command: [api]
+    # The last line of defence against what a sandbox answers; the others are in the program.
+    mem_limit: ${ZAP_CONTROL_MEMORY:-6g}
+    environment:
+      <<: *api-environment
+      ZAP_BACKEND: e2b
+      ZAP_OUTBOUND: ${ZAP_OUTBOUND:-}
+      E2B_API_URL: http://127.0.0.1:3000
+      E2B_SANDBOX_URL: http://127.0.0.1:3000
+      E2B_API_KEY: ${E2B_API_KEY:-}
+    volumes: ["zap-control:/var/lib/zap-control"]
+    secrets: [control-token, git-token]
+
+  zap-control-local:
+    <<: *control
+    profiles: [local]
+    command: [api]
+    # The editors run in this container.
+    mem_limit: ${ZAP_LOCAL_MEMORY:-12g}
+    environment:
+      <<: *api-environment
+      ZAP_BACKEND: local
+    volumes: ["zap-control:/var/lib/zap-control", "zap-sessions:/var/lib/zap-sessions"]
+    secrets: [control-token, git-token]
+
+  gateway:
+    <<: *control
+    command: [gateway]
+    mem_limit: 1g
+    environment:
+      ZAP_CONTROL_TOKEN_FILE: /run/secrets/control-token
+      ZAP_GATEWAY_ADDR: ${ZAP_GATEWAY_ADDR:-127.0.0.1:8080}
+      ZAP_AUTH: ${ZAP_AUTH:-none}
+      ZAP_PERSON: ${ZAP_PERSON:-}
+      ZAP_USERS_FILE: /run/secrets/users
+      ZAP_PUBLIC_URL: ${ZAP_PUBLIC_URL:-http://127.0.0.1:8080}
+      ZAP_SESSION_DOMAIN: ${ZAP_SESSION_DOMAIN:-}
+    secrets: [control-token, users]
+
+  caddy:
+    profiles: [hosted]
+    image: caddy:2.11.4@sha256:0c994536bddb66445885237f1a5dcc1916bccea922661c76b4e9fc24061f9b52
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    tmpfs: [/config]
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 512
+    mem_limit: 512m
+    environment:
+      ZAP_DOMAIN: ${ZAP_DOMAIN:-localhost}
+      ZAP_TLS: ${ZAP_TLS:-internal}
+      ZAP_GATEWAY_ADDR: ${ZAP_GATEWAY_ADDR:-127.0.0.1:8080}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ${ZAP_CERTS:-./secrets/certs}:/certs:ro
+      - caddy:/data
+
+volumes:
+  zap-control: {}
+  zap-sessions: {}
+  caddy: {}
+
+# Files that user 1000, as whom the services run, can read. A service gets only those it needs.
+secrets:
+  control-token: { file: ./secrets/control-token }
+  git-token: { file: ./secrets/git-token }
+  users: { file: ./secrets/users }

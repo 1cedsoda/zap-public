@@ -1,0 +1,11 @@
+# What editor servers remember about a project is per user and outside of the project (crates/app/zap/src/server/state.rs).
+# Tests and `cargo run` keep it here instead of in the home directory.
+[env]
+ZAP_STATE_DIR = { value = "target/zap-state", relative = true }
+# Compiled into jemalloc: free memory goes back to the system after a second. Its default of ten keeps 250 MiB more of a
+# board of 5,000 parts.
+JEMALLOC_SYS_WITH_MALLOC_CONF = "dirty_decay_ms:1000,muzzy_decay_ms:0"
+
+# Many worktrees share one disk.
+[gc]
+max-size = "60G"

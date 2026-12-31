@@ -1,0 +1,20 @@
+[package]
+name = "zap-fs"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+# The file-system adapter of the World port (`zap_base::world` stays pure and builds for wasm32).
+[dependencies]
+zap-base.workspace = true
+inception.workspace = true
+# Downloads in zip archives.
+flate2 = "1.1.11"
+gix = { version = "0.91.0", default-features = false, features = ["status", "revision", "parallel", "sha1", "blocking-http-transport-reqwest-rust-tls"] }
+
+[lints]
+workspace = true

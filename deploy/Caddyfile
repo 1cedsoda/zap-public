@@ -1,0 +1,11 @@
+# TLS for the gateway. Every session has a host of its own, so the certificate must cover `*.<domain>` too: set ZAP_TLS
+# to `/certs/fullchain.pem /certs/key.pem`. `internal` makes one that only this machine trusts.
+{
+	admin off
+}
+
+{$ZAP_DOMAIN}, *.{$ZAP_DOMAIN} {
+	tls {$ZAP_TLS:internal}
+	header Strict-Transport-Security "max-age=31536000; includeSubDomains"
+	reverse_proxy {$ZAP_GATEWAY_ADDR:127.0.0.1:8080}
+}

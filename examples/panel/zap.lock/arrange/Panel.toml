@@ -1,0 +1,102 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Kit"]
+inputs = "657fcf4954332fd1c61225a48c0725b0"
+
+[pinned.items]
+"bites[0]" = { asked = "32aff213dbfa8984", result = { at = "-2016.76mm, -236.22mm" } }
+"bites[10]" = { asked = "32aff213dbfa8984", result = { at = "-1686.56mm, -236.22mm" } }
+"bites[11]" = { asked = "32aff213dbfa8984", result = { at = "-1653.54mm, -236.22mm" } }
+"bites[12]" = { asked = "32aff213dbfa8984", result = { at = "-1620.52mm, -236.22mm" } }
+"bites[13]" = { asked = "32aff213dbfa8984", result = { at = "-1587.5mm, -236.22mm" } }
+"bites[14]" = { asked = "32aff213dbfa8984", result = { at = "-1554.48mm, -236.22mm" } }
+"bites[15]" = { asked = "32aff213dbfa8984", result = { at = "-1521.46mm, -236.22mm" } }
+"bites[1]" = { asked = "32aff213dbfa8984", result = { at = "-1983.74mm, -236.22mm" } }
+"bites[2]" = { asked = "32aff213dbfa8984", result = { at = "-1950.72mm, -236.22mm" } }
+"bites[3]" = { asked = "32aff213dbfa8984", result = { at = "-1917.7mm, -236.22mm" } }
+"bites[4]" = { asked = "32aff213dbfa8984", result = { at = "-1884.68mm, -236.22mm" } }
+"bites[5]" = { asked = "32aff213dbfa8984", result = { at = "-1851.66mm, -236.22mm" } }
+"bites[6]" = { asked = "32aff213dbfa8984", result = { at = "-1818.64mm, -236.22mm" } }
+"bites[7]" = { asked = "32aff213dbfa8984", result = { at = "-1785.62mm, -236.22mm" } }
+"bites[8]" = { asked = "32aff213dbfa8984", result = { at = "-1752.6mm, -236.22mm" } }
+"bites[9]" = { asked = "32aff213dbfa8984", result = { at = "-1719.58mm, -236.22mm" } }
+"board[(0, 0)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -2.54mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 1)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -58.42mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(1, 0)]" = { asked = "e9bd63e76607c377", result = { at = "154.94mm, -58.42mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(1, 1)]" = { asked = "e9bd63e76607c377", result = { at = "154.94mm, -114.3mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"fiducial_bottom[0]" = { asked = "32aff213dbfa8984", result = { at = "-35.56mm, -236.22mm" } }
+"fiducial_bottom[1]" = { asked = "32aff213dbfa8984", result = { at = "7.62mm, -236.22mm" } }
+"fiducial_bottom[2]" = { asked = "32aff213dbfa8984", result = { at = "50.8mm, -236.22mm" } }
+"fiducial_top[0]" = { asked = "32aff213dbfa8984", result = { at = "93.98mm, -236.22mm" } }
+"fiducial_top[1]" = { asked = "32aff213dbfa8984", result = { at = "132.08mm, -236.22mm" } }
+"fiducial_top[2]" = { asked = "32aff213dbfa8984", result = { at = "170.18mm, -236.22mm" } }
+"tooling[0]" = { asked = "32aff213dbfa8984", result = { at = "208.28mm, -236.22mm" } }
+"tooling[1]" = { asked = "32aff213dbfa8984", result = { at = "241.3mm, -236.22mm" } }
+"tooling[2]" = { asked = "32aff213dbfa8984", result = { at = "274.32mm, -236.22mm" } }
+"tooling[3]" = { asked = "32aff213dbfa8984", result = { at = "307.34mm, -236.22mm" } }
+
+[[pinned]]
+used_by = ["Scored"]
+inputs = "2142fb07e876d5df9cea3f723a5936c9"
+
+[pinned.items]
+"board[(0, 0)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -2.54mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 1)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -58.42mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 2)]" = { asked = "928c3de8e60261bd", result = { at = "459.74mm, -2.54mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(1, 0)]" = { asked = "928c3de8e60261bd", result = { at = "154.94mm, -58.42mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(1, 1)]" = { asked = "928c3de8e60261bd", result = { at = "154.94mm, -114.3mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(1, 2)]" = { asked = "928c3de8e60261bd", result = { at = "459.74mm, -58.42mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"fiducial_bottom[0]" = { asked = "32aff213dbfa8984", result = { at = "-35.56mm, -236.22mm" } }
+"fiducial_bottom[1]" = { asked = "32aff213dbfa8984", result = { at = "7.62mm, -236.22mm" } }
+"fiducial_bottom[2]" = { asked = "32aff213dbfa8984", result = { at = "50.8mm, -236.22mm" } }
+"fiducial_top[0]" = { asked = "32aff213dbfa8984", result = { at = "93.98mm, -236.22mm" } }
+"fiducial_top[1]" = { asked = "32aff213dbfa8984", result = { at = "132.08mm, -236.22mm" } }
+"fiducial_top[2]" = { asked = "32aff213dbfa8984", result = { at = "170.18mm, -236.22mm" } }
+"tooling[0]" = { asked = "32aff213dbfa8984", result = { at = "208.28mm, -236.22mm" } }
+"tooling[1]" = { asked = "32aff213dbfa8984", result = { at = "241.3mm, -236.22mm" } }
+"tooling[2]" = { asked = "32aff213dbfa8984", result = { at = "274.32mm, -236.22mm" } }
+"tooling[3]" = { asked = "32aff213dbfa8984", result = { at = "307.34mm, -236.22mm" } }
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "76bfcf870116f9874786b7cae77b87d1"
+
+[pinned.items]
+"bites[0]" = { asked = "32aff213dbfa8984", result = { at = "-2016.76mm, -236.22mm" } }
+"bites[10]" = { asked = "32aff213dbfa8984", result = { at = "-1686.56mm, -236.22mm" } }
+"bites[11]" = { asked = "32aff213dbfa8984", result = { at = "-1653.54mm, -236.22mm" } }
+"bites[12]" = { asked = "32aff213dbfa8984", result = { at = "-1620.52mm, -236.22mm" } }
+"bites[13]" = { asked = "32aff213dbfa8984", result = { at = "-1587.5mm, -236.22mm" } }
+"bites[14]" = { asked = "32aff213dbfa8984", result = { at = "-1554.48mm, -236.22mm" } }
+"bites[15]" = { asked = "32aff213dbfa8984", result = { at = "-1521.46mm, -236.22mm" } }
+"bites[16]" = { asked = "32aff213dbfa8984", result = { at = "-1488.44mm, -236.22mm" } }
+"bites[17]" = { asked = "32aff213dbfa8984", result = { at = "-1455.42mm, -236.22mm" } }
+"bites[18]" = { asked = "32aff213dbfa8984", result = { at = "-1422.4mm, -236.22mm" } }
+"bites[19]" = { asked = "32aff213dbfa8984", result = { at = "-1389.38mm, -236.22mm" } }
+"bites[1]" = { asked = "32aff213dbfa8984", result = { at = "-1983.74mm, -236.22mm" } }
+"bites[2]" = { asked = "32aff213dbfa8984", result = { at = "-1950.72mm, -236.22mm" } }
+"bites[3]" = { asked = "32aff213dbfa8984", result = { at = "-1917.7mm, -236.22mm" } }
+"bites[4]" = { asked = "32aff213dbfa8984", result = { at = "-1884.68mm, -236.22mm" } }
+"bites[5]" = { asked = "32aff213dbfa8984", result = { at = "-1851.66mm, -236.22mm" } }
+"bites[6]" = { asked = "32aff213dbfa8984", result = { at = "-1818.64mm, -236.22mm" } }
+"bites[7]" = { asked = "32aff213dbfa8984", result = { at = "-1785.62mm, -236.22mm" } }
+"bites[8]" = { asked = "32aff213dbfa8984", result = { at = "-1752.6mm, -236.22mm" } }
+"bites[9]" = { asked = "32aff213dbfa8984", result = { at = "-1719.58mm, -236.22mm" } }
+"board[(0, 0)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -2.54mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 1)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -58.42mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 2)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -114.3mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 3)]" = { asked = "928c3de8e60261bd", result = { at = "68.58mm, -170.18mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"board[(0, 4)]" = { asked = "928c3de8e60261bd", result = { at = "154.94mm, -2.54mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }
+"fiducial_bottom[0]" = { asked = "32aff213dbfa8984", result = { at = "-35.56mm, -236.22mm" } }
+"fiducial_bottom[1]" = { asked = "32aff213dbfa8984", result = { at = "7.62mm, -236.22mm" } }
+"fiducial_bottom[2]" = { asked = "32aff213dbfa8984", result = { at = "50.8mm, -236.22mm" } }
+"fiducial_top[0]" = { asked = "32aff213dbfa8984", result = { at = "93.98mm, -236.22mm" } }
+"fiducial_top[1]" = { asked = "32aff213dbfa8984", result = { at = "132.08mm, -236.22mm" } }
+"fiducial_top[2]" = { asked = "32aff213dbfa8984", result = { at = "170.18mm, -236.22mm" } }
+"tooling[0]" = { asked = "32aff213dbfa8984", result = { at = "208.28mm, -236.22mm" } }
+"tooling[1]" = { asked = "32aff213dbfa8984", result = { at = "241.3mm, -236.22mm" } }
+"tooling[2]" = { asked = "32aff213dbfa8984", result = { at = "274.32mm, -236.22mm" } }
+"tooling[3]" = { asked = "32aff213dbfa8984", result = { at = "307.34mm, -236.22mm" } }

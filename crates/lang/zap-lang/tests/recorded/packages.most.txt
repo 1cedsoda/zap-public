@@ -1,0 +1,130 @@
+AluminumCan { diameter: 6.3mm, height: 7.7mm, base: 6.6mm, gap: 2.2mm ± 0.2mm, terminal: 2.4mm ± 0.2mm, lead: 0.5mm .. 0.8mm }: 2 pads, 2 bodies, d9deab592ff98668
+Chip(I01005): 2 pads, 3 bodies, 2935003626bc6a77
+Chip(I0201): 2 pads, 3 bodies, 918577a71038112a
+Chip(I0402): 2 pads, 3 bodies, 4f9cec5186d12dcb
+Chip(I0603): 2 pads, 3 bodies, cb90529cf7618cea
+Chip(I0805): 2 pads, 3 bodies, 8138c20065cdac9e
+Chip(I1206): 2 pads, 3 bodies, 175b434bc87a13e8
+Chip(I1210): 2 pads, 3 bodies, 128ecf90db1bcb6f
+Chip(I1812): 2 pads, 3 bodies, 13bca96ba185cfa9
+Chip(I2010): 2 pads, 3 bodies, 39133bbc2c07918a
+Chip(I2512): 2 pads, 3 bodies, cc5d35b5a56f7bbd
+ChipCap(I01005): 2 pads, 3 bodies, 339fd6837a24f3dd
+ChipCap(I0201): 2 pads, 3 bodies, 814a6d9b1163bfb8
+ChipCap(I0402): 2 pads, 3 bodies, bb50d9e5d48f7ce2
+ChipCap(I0603): 2 pads, 3 bodies, 7f143775d3920709
+ChipCap(I0805): 2 pads, 3 bodies, 950b042973730332
+ChipCap(I1206): 2 pads, 3 bodies, 5c93d292dd1e4b07
+ChipCap(I1210): 2 pads, 3 bodies, 2a9b93c95e4ba2f7
+ChipCap(I1812): 2 pads, 3 bodies, b9df726917a13ca7
+ChipCap(I2010): 2 pads, 3 bodies, a3774a32b4cfb1f6
+ChipCap(I2512): 2 pads, 3 bodies, 58e01703a425cc5d
+Crystal { pins: 2, length: 3.2mm, width: 1.5mm, height: 0.9mm, land_length: 1mm, land_width: 1.8mm, x: 1.25mm }: 2 pads, 1 bodies, f9209f1cbd907070
+Crystal { pins: 4, length: 5mm, width: 3.2mm, height: 1.1mm, land_length: 1.6mm, land_width: 1.3mm, x: 1.65mm, y: 1mm }: 4 pads, 1 bodies, ae26f245028130f0
+Crystal3225: 4 pads, 2 bodies, 91f3bfc7bd99aea9
+Dfn { pins: 10, width: 3mm, length: 3mm, pitch: 0.5mm, ep_width: 1.65mm, ep_length: 2.38mm }: 11 pads, 11 bodies, 86fcb206da4cdf14
+Dfn { pins: 2, width: 1mm, length: 0.6mm, pitch: 0.4mm, ep_width: 0mm, ep_length: 0mm }: 2 pads, 3 bodies, 668e5e96cdc7769e
+Dfn { pins: 6, width: 2mm, length: 2mm, pitch: 0.65mm, ep_width: 0.86mm, ep_length: 1.55mm }: 7 pads, 7 bodies, 172357081602edac
+Dfn { pins: 8, width: 2mm, length: 3mm, pitch: 0.5mm, ep_width: 1.5mm, ep_length: 1.75mm }: 9 pads, 9 bodies, e321a814f4b1069d
+Dfn { pins: 8, width: 3mm, length: 3mm, pitch: 0.5mm, ep_width: 0mm, ep_length: 0mm }: 8 pads, 9 bodies, 41766cc601367f06
+GullWing { pins: 10, width: 3mm, length: 3mm, pitch: 0.5mm, span: 4.9mm, foot: 0.55mm, lead: 0.22mm, height: 1.1mm, ep_width: 1.68mm, ep_length: 1.88mm }: 11 pads, 11 bodies, 2cf1ec7a8a218aa0
+GullWing { pins: 16, width: 7.5mm, length: 10.3mm, pitch: 1.27mm, span: 10.3mm, foot: 0.835mm, lead: 0.41mm, height: 2.65mm }: 16 pads, 17 bodies, 99986b902f3b5fe3
+GullWing { pins: 3, width: 1.25mm, length: 2mm, pitch: 0.65mm, span: 2.1mm, foot: 0.3mm, lead: 0.3mm, height: 0.95mm }: 3 pads, 4 bodies, e951aec8a5d75009
+GullWing { pins: 5, width: 1.25mm, length: 2mm, pitch: 0.65mm, span: 2.1mm, foot: 0.3mm, lead: 0.25mm, height: 0.95mm }: 5 pads, 6 bodies, 2f6816e4203ae51d
+JstPhSide(2): 4 pads, 1 bodies, 506655bf851d5146
+JstPhSide(6): 8 pads, 1 bodies, c1e61932d3732a62
+MountingHole { drill: 2.15mm, pad: 0mm }: 1 pads, 0 bodies, 2486a952314ddd0d
+MountingHole { drill: 2.7mm, pad: 5.45mm }: 1 pads, 0 bodies, dce177f7ff759ff0
+MountingHole { drill: 3.2mm, pad: 0mm }: 1 pads, 0 bodies, 87527aea65b6a596
+MountingHole { drill: 3.2mm, pad: 6mm }: 1 pads, 0 bodies, ac5ef29be7ff39da
+PinHeader { rows: 1, n: 1, pitch: 1.27mm }: 1 pads, 2 bodies, 0005619d35270127
+PinHeader { rows: 1, n: 1, pitch: 2.54mm }: 1 pads, 2 bodies, 80728378e28eca08
+PinHeader { rows: 1, n: 1, pitch: 2mm }: 1 pads, 2 bodies, d2a5c7a6b8964726
+PinHeader { rows: 1, n: 10, pitch: 1.27mm }: 10 pads, 11 bodies, dfa641185ab26c2f
+PinHeader { rows: 1, n: 10, pitch: 2.54mm }: 10 pads, 11 bodies, a681113a0c638fba
+PinHeader { rows: 1, n: 10, pitch: 2mm }: 10 pads, 11 bodies, d2dfdaf973a666aa
+PinHeader { rows: 1, n: 2, pitch: 1.27mm }: 2 pads, 3 bodies, 4751ec0bc0f1ee19
+PinHeader { rows: 1, n: 2, pitch: 2.54mm }: 2 pads, 3 bodies, 557b1d0972d30c8c
+PinHeader { rows: 1, n: 2, pitch: 2mm }: 2 pads, 3 bodies, a36a2fafca79085a
+PinHeader { rows: 2, n: 20, pitch: 1.27mm }: 40 pads, 41 bodies, b00b381e17c74eb5
+PinHeader { rows: 2, n: 20, pitch: 2.54mm }: 40 pads, 41 bodies, 24c7853827083fa8
+PinHeader { rows: 2, n: 20, pitch: 2mm }: 40 pads, 41 bodies, 5281e734c9bd4a1a
+PinHeader { rows: 2, n: 5, pitch: 1.27mm }: 10 pads, 11 bodies, a32c0d6e25ecb7e1
+PinHeader { rows: 2, n: 5, pitch: 2.54mm }: 10 pads, 11 bodies, 670e5812a5365f02
+PinHeader { rows: 2, n: 5, pitch: 2mm }: 10 pads, 11 bodies, 87c50fd5d74e151a
+PowerInductor { side: 6mm, height: 4.5mm, gap: 2.8mm, length: 1.7mm, width: 5.7mm }: 2 pads, 1 bodies, dc0ab38f6ae354a9
+Qfn { pins: 12, body: 3mm, pitch: 0.5mm, ep: 4mm }: 13 pads, 14 bodies, 39a52c3b386f02c7
+Qfn { pins: 16, body: 3mm, pitch: 0.5mm, ep: 0mm }: 17 pads, 18 bodies, 41074d4d28b49131
+Qfn { pins: 16, body: 4mm, pitch: 0.65mm, ep: 2.6mm }: 17 pads, 18 bodies, 7d7582dbf42d0662
+Qfn { pins: 20, body: 4mm, pitch: 0.5mm, ep: 0mm }: 21 pads, 22 bodies, f58eb8d55d060791
+Qfn { pins: 24, body: 4mm, pitch: 0.5mm, ep: 2.1mm }: 25 pads, 26 bodies, 8348d585a53ec1af
+Qfn { pins: 32, body: 5mm, pitch: 0.5mm, ep: 0mm }: 33 pads, 34 bodies, 58df4e57d046eab8
+Qfn { pins: 48, body: 7mm, pitch: 0.5mm, ep: 0mm }: 49 pads, 50 bodies, e33d7e4f2a26c1ce
+Qfn { pins: 56, body: 7mm, pitch: 0.4mm, ep: 3.2mm }: 57 pads, 58 bodies, fec35b26dfc8e487
+Qfn { pins: 8, body: 1.5mm, pitch: 0.4mm, ep: 0.2mm }: 9 pads, 10 bodies, e5d8b90ec14480dd
+Qfp { pins: 128, width: 14mm, length: 20mm, span: 16mm, lead: 0.17mm .. 0.27mm }: 128 pads, 129 bodies, fcd72fd5e3c42961
+Qfp { pins: 48, width: 7mm, span: 9mm, lead: 0.17mm .. 0.27mm }: 48 pads, 49 bodies, 99d71545351926b6
+Qfp { pins: 64, width: 10mm, span: 12mm, lead: 0.17mm .. 0.27mm, ep_width: 5mm, ep_length: 5mm }: 65 pads, 65 bodies, eb86abc322086ea4
+QuadNoLead { pins: 10, width: 1.4mm, length: 1.8mm, pitch: 0.4mm }: 10 pads, 11 bodies, 6deb4939e12dd03c
+QuadNoLead { pins: 28, width: 3.5mm, length: 5.5mm, ep_width: 2.05mm, ep_length: 4.05mm }: 29 pads, 30 bodies, 7d34dd2193e5c9d3
+ScrewTerminal(2): 2 pads, 3 bodies, fbfb546079e73d0e
+ScrewTerminal(5): 5 pads, 6 bodies, f41e91a4c97b2fdb
+Sma: 2 pads, 3 bodies, 01a48adf99a272c1
+Smaf: 2 pads, 3 bodies, e0916e6a6e6ee54d
+Smb: 2 pads, 3 bodies, a6228581f5ba53b8
+Smbf: 2 pads, 3 bodies, 6d5308f27f5af3bf
+Smc: 2 pads, 3 bodies, 6aceabae43867c40
+Sod123: 2 pads, 3 bodies, 07d7da58b8ef040d
+Sod123F: 2 pads, 3 bodies, e346e3c954f98eca
+Sod323: 2 pads, 3 bodies, fed9a9fb5d4997c4
+Sod523: 2 pads, 3 bodies, e3ed21f69d61667d
+Soic(10): 10 pads, 11 bodies, 1e0416de23e702b3
+Soic(12): 12 pads, 13 bodies, 31d35dccce821381
+Soic(14): 14 pads, 15 bodies, b1d82cdfb7e8ee1b
+Soic(16): 16 pads, 17 bodies, 0bb2ebf888fdb724
+Soic(18): 18 pads, 19 bodies, 3a9dc39fdc25f43b
+Soic(20): 20 pads, 21 bodies, 0abead3daa58b370
+Soic(22): 22 pads, 23 bodies, 1f8368e95c693c92
+Soic(24): 24 pads, 25 bodies, 50950b5717e802bd
+Soic(26): 26 pads, 27 bodies, 90aa5b688547750d
+Soic(28): 28 pads, 29 bodies, 03b811d56e9db74e
+Soic(30): 30 pads, 31 bodies, f0f1392ac854ffed
+Soic(32): 32 pads, 33 bodies, 99d3104510b6bc45
+Soic(34): 34 pads, 35 bodies, ef651daa31541f48
+Soic(36): 36 pads, 37 bodies, e5bfc9394b4a6d7b
+Soic(38): 38 pads, 39 bodies, 8596bf1a85356440
+Soic(4): 4 pads, 5 bodies, 3ccd8a612a3cccde
+Soic(40): 40 pads, 41 bodies, d06d637851eafa5b
+Soic(42): 42 pads, 43 bodies, d534cb3f7489e035
+Soic(44): 44 pads, 45 bodies, a3b6a2a58385efb3
+Soic(46): 46 pads, 47 bodies, 71af5c6857cb5fce
+Soic(48): 48 pads, 49 bodies, 32fdd2a8c4ebb822
+Soic(50): 50 pads, 51 bodies, 0ce04befa170e3f7
+Soic(52): 52 pads, 53 bodies, bc0a357e8498ce60
+Soic(54): 54 pads, 55 bodies, 6e84e3fe6f2e0481
+Soic(56): 56 pads, 57 bodies, fa8af54e0f22f0ff
+Soic(58): 58 pads, 59 bodies, 2b2044cd8b223f1b
+Soic(6): 6 pads, 7 bodies, 470c0642280c1fba
+Soic(60): 60 pads, 61 bodies, a50d8fa0ac11eac9
+Soic(62): 62 pads, 63 bodies, 8c2398ba92fcf7e5
+Soic(64): 64 pads, 65 bodies, 0d144e00ca0d78ac
+Soic(8): 8 pads, 9 bodies, 1d4f0c5f1422eed4
+SoicEp8 { ep_width: 2.4mm, ep_length: 3.3mm }: 9 pads, 9 bodies, 4064e4c061ec5f47
+SoicEp8 {}: 9 pads, 9 bodies, efffea5423659986
+Sot223: 4 pads, 5 bodies, 6136fd73cdd7e376
+Sot223Tab2: 4 pads, 5 bodies, ced7264f26298b86
+Sot23(3): 3 pads, 4 bodies, cf9cbbd5c6ad3c66
+Sot23(5): 5 pads, 6 bodies, ae2cfbcea4316685
+Sot23(6): 6 pads, 7 bodies, beb62093d582f55d
+Sot89(3): 3 pads, 4 bodies, 407fd37c086f2a92
+Sot89(5): 5 pads, 6 bodies, 5a95081e8f7d5b25
+To252: 3 pads, 5 bodies, b7dde90c4ffb7fc6
+To252Tab4: 4 pads, 5 bodies, b008ab1ef70e5da4
+To263 { tab: 4 }: 4 pads, 5 bodies, c81a4e1465fb14f3
+To263 {}: 3 pads, 4 bodies, 32da8ead930bc760
+Tssop(14): 14 pads, 15 bodies, 4bb779e6ed8ae3c6
+Tssop(16): 16 pads, 17 bodies, b5fcc2628732eb06
+Tssop(20): 20 pads, 21 bodies, 30522019bfd16a45
+Tssop(24): 24 pads, 25 bodies, 678ca1859446e0d9
+Tssop(8): 8 pads, 9 bodies, f5bf80d87b20e36f
+UsbC16: 18 pads, 1 bodies, 3ebdb53ae4938cc5

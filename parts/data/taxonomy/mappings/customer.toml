@@ -1,0 +1,77 @@
+schema = "customer"
+version = "2026"
+
+[[class]]
+id = ["SPANNUNGSREGLER"]
+needs = ["regulator"]
+[[class]]
+id = ["NORMTEILE"]
+needs = ["thread", "material"]
+[[class]]
+id = ["STECKVERBINDER"]
+needs = ["connector_positions"]
+
+[[feature]]
+feature = "VAUS"
+to = "regulator.output_voltage"
+relation = "exact"
+basis = "nominal"
+why = "a fixed output voltage is how the customer's parts are told apart"
+[[feature]]
+feature = "IAUS"
+to = "regulator.output_current"
+relation = "exact"
+basis = "recommended"
+position = "max"
+why = "asked the customer (example)"
+[[feature]]
+feature = "VEIN"
+to = "regulator.input_voltage"
+relation = "broader"
+position = "max"
+why = "does not say whether operation or absolute maximum"
+[[feature]]
+feature = "VDO"
+to = "linear_regulator.dropout"
+relation = "broader"
+position = "typ"
+why = "names neither basis nor load"
+[[feature]]
+feature = "BAUF"
+to = "outline.package"
+relation = "exact"
+why = "name of the package"
+[[feature]]
+feature = "GEW"
+to = "thread.designation"
+relation = "exact"
+why = "printed designation"
+[[feature]]
+feature = "LAE"
+to = "outline.length"
+relation = "exact"
+why = "length of the part"
+[[feature]]
+feature = "WST"
+to = "material.material"
+relation = "exact"
+why = "material"
+[[feature]]
+feature = "OBF"
+to = "material.finish"
+relation = "exact"
+why = "finish"
+[[feature]]
+feature = "POL"
+to = "connector_positions.positions"
+relation = "exact"
+why = "number of positions"
+[[feature]]
+feature = "RAST"
+to = "connector_positions.pitch"
+relation = "exact"
+why = "pitch"
+[[feature]]
+feature = "LAGER"
+relation = "unmapped"
+why = "where the customer keeps it says nothing about the part"

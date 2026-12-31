@@ -1,0 +1,14 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["OnBench"]
+inputs = "5b58c0b2605466aa5b39ddfcbcf0ca44"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"fixture" = { asked = "1402c29f5c473679", result = { at = "38.1mm, -60.96mm" } }
+"node" = { asked = "928c3de8e60261bd", result = { at = "53.34mm, -2.54mm", mirror = true, pins = ["usb.vcc", "sense", "uart.rx", "uart.tx", "usb_d.n", "usb_d.p", "usb.gnd"] } }

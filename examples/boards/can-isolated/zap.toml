@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "can-isolated"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

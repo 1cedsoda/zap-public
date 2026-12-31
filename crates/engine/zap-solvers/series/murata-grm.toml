@@ -1,0 +1,70 @@
+# Murata GRM, general-purpose MLCCs. The upper ends are the largest values commonly stocked per size, dielectric and voltage,
+# at or below the largest the catalog lists; the lower ends are the smallest value the catalog lists (in production, NRND or to
+# be discontinued), checked against Murata's product search (`pimapi.murata.com`, 21 034 GRM parts, 2026-12-16).
+format = 1
+kind = "mlcc"
+manufacturer = "Murata"
+series = "GRM"
+datasheet = "https://www.murata.com/en-global/products/capacitor/ceramiccapacitor"
+source = "datasheet"
+# `GRM`, size with thickness, dielectric, voltage, capacitance, tolerance, then design and packaging codes (`A01D`) that a series
+# cannot decide. The thickness is the size's usual one up to 0603; larger sizes come in several.
+number = "GRM{size}{dielectric}{voltage}{value}{tolerance}*"
+rating = [
+  { size = "I0201", dielectric = "C0G", v_rated = "50", min = "1p", max = "100p" },
+  { size = "I0402", dielectric = "C0G", v_rated = "50", min = "1p", max = "1n" },
+  { size = "I0603", dielectric = "C0G", v_rated = "50", min = "1p", max = "10n" },
+  { size = "I0805", dielectric = "C0G", v_rated = "50", min = "100p", max = "22n" },
+  { size = "I1206", dielectric = "C0G", v_rated = "50", min = "1n", max = "100n" },
+  { size = "I0201", dielectric = "X7R", v_rated = "16", min = "100p", max = "10n" },
+  { size = "I0402", dielectric = "X7R", v_rated = "50", min = "220p", max = "10n" },
+  { size = "I0402", dielectric = "X7R", v_rated = "25", min = "2.2n", max = "100n" },
+  { size = "I0402", dielectric = "X7R", v_rated = "16", min = "1n", max = "100n" },
+  { size = "I0603", dielectric = "X7R", v_rated = "50", min = "220p", max = "100n" },
+  { size = "I0603", dielectric = "X7R", v_rated = "25", min = "1n", max = "1µ" },
+  { size = "I0603", dielectric = "X7R", v_rated = "16", min = "1n", max = "1µ" },
+  { size = "I0805", dielectric = "X7R", v_rated = "50", min = "220p", max = "1µ" },
+  { size = "I0805", dielectric = "X7R", v_rated = "25", min = "470p", max = "2.2µ" },
+  { size = "I0805", dielectric = "X7R", v_rated = "16", min = "10n", max = "4.7µ" },
+  { size = "I1206", dielectric = "X7R", v_rated = "50", min = "220p", max = "2.2µ" },
+  # GRM31CR71H475KA12L, beyond the values stocked from many series.
+  { size = "I1206", dielectric = "X7R", v_rated = "50", min = "4.7µ", max = "4.7µ" },
+  { size = "I1206", dielectric = "X7R", v_rated = "25", min = "47n", max = "10µ" },
+  { size = "I1206", dielectric = "X7R", v_rated = "16", min = "68n", max = "10µ" },
+  { size = "I0201", dielectric = "X5R", v_rated = "6.3", min = "2.2n", max = "1µ" },
+  { size = "I0402", dielectric = "X5R", v_rated = "25", min = "1n", max = "100n" },
+  { size = "I0402", dielectric = "X5R", v_rated = "16", min = "1n", max = "1µ" },
+  { size = "I0402", dielectric = "X5R", v_rated = "10", min = "1n", max = "2.2µ" },
+  { size = "I0402", dielectric = "X5R", v_rated = "6.3", min = "1n", max = "4.7µ" },
+  { size = "I0603", dielectric = "X5R", v_rated = "25", min = "100n", max = "1µ" },
+  { size = "I0603", dielectric = "X5R", v_rated = "16", min = "100n", max = "2.2µ" },
+  { size = "I0603", dielectric = "X5R", v_rated = "10", min = "120n", max = "10µ" },
+  { size = "I0603", dielectric = "X5R", v_rated = "6.3", min = "330n", max = "22µ" },
+  { size = "I0805", dielectric = "X5R", v_rated = "25", min = "470n", max = "4.7µ" },
+  { size = "I0805", dielectric = "X5R", v_rated = "16", min = "330n", max = "10µ" },
+  { size = "I0805", dielectric = "X5R", v_rated = "10", min = "330n", max = "22µ" },
+  { size = "I0805", dielectric = "X5R", v_rated = "6.3", min = "1.5µ", max = "47µ" },
+  { size = "I1206", dielectric = "X5R", v_rated = "25", min = "1µ", max = "22µ" },
+  { size = "I1206", dielectric = "X5R", v_rated = "16", min = "560n", max = "22µ" },
+  { size = "I1206", dielectric = "X5R", v_rated = "10", min = "1µ", max = "47µ" },
+  { size = "I1206", dielectric = "X5R", v_rated = "6.3", min = "4.7µ", max = "100µ" },
+]
+
+[size_codes]
+I0201 = "033"
+I0402 = "155"
+I0603 = "188"
+I0805 = "21?"
+I1206 = "31?"
+
+[dielectric_codes]
+C0G = "5C"
+X7R = "R7"
+X5R = "R6"
+
+[voltage_codes]
+"6.3" = "0J"
+10 = "1A"
+16 = "1C"
+25 = "1E"
+50 = "1H"

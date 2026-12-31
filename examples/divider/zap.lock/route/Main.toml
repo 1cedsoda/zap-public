@@ -1,0 +1,10 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "route"
+version = 2
+
+[[pinned]]
+used_by = ["Default"]
+inputs = "f7be6c52841ddbe8ca94c497b79e45fc"
+
+[pinned.items]
+"r_bottom.a -> r_top.b" = { asked = "cbd7281a0f0e3ffb", result = ["L1: 0.25 9.2,0 0.8,0"] }

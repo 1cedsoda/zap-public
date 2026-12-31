@@ -1,0 +1,38 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["AllPcbway:bar", "BoardsJlcpcb:bar", "BoardsPcbway:bar", "Default:bar", "Pilot:bar", "Proto:bar", "UsbOnly:bar"]
+inputs = "335a7919ee7109d663cbd070ce1d9f2b"
+
+[pinned.from]
+anew = "yes"
+tab = "104.14mm, -63.5mm"
+
+[pinned.items]
+"bar.led[0]" = { asked = "d22814d8db928905", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"bar.led[1]" = { asked = "fb80b5e32192fda0", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"bar.led[2]" = { asked = "03792a642e2e1a90", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"bar.led[3]" = { asked = "1a87c42811a0cbc7", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"bar.r[0]" = { asked = "b216b543f4dbdf37", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"bar.r[1]" = { asked = "4c8650782f0ef967", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"bar.r[2]" = { asked = "57f029cb549e7a26", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"bar.r[3]" = { asked = "6e2891c534235820", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["OnBench:node.bar"]
+inputs = "3decf30974bd2c69f0cdd9bd3af1cd59"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"node.bar.led[0]" = { asked = "646b682f07db5b0a", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"node.bar.led[1]" = { asked = "e48bbc29aa76370a", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"node.bar.led[2]" = { asked = "9ccc20400aac7e9f", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"node.bar.led[3]" = { asked = "8386a2efc2538685", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"node.bar.r[0]" = { asked = "0fd7bb0b26329996", result = { at = "48.26mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"node.bar.r[1]" = { asked = "8f636b59fb207cd0", result = { at = "48.26mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"node.bar.r[2]" = { asked = "5b89cc9b33242ef3", result = { at = "48.26mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"node.bar.r[3]" = { asked = "64b0b83217fb1dc2", result = { at = "48.26mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }

@@ -1,0 +1,37 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "0eed35d1ad7093857e3c063b21fbf9f7"
+
+[pinned.high]
+"C" = 3
+"D" = 2
+"H" = 2
+"J" = 3
+"R" = 7
+"U" = 3
+
+[pinned.items]
+"c_bat" = { asked = "C", result = "C1" }
+"c_in" = { asked = "C", result = "C2" }
+"c_vcc" = { asked = "C", result = "C3" }
+"charger" = { asked = "U", result = "U1" }
+"guard" = { asked = "U", result = "U2" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"j_cell" = { asked = "J", result = "J1" }
+"j_load" = { asked = "J", result = "J2" }
+"j_usb" = { asked = "J", result = "J3" }
+"led_charge" = { asked = "D", result = "D1" }
+"led_done" = { asked = "D", result = "D2" }
+"r_cc[0]" = { asked = "R", result = "R1" }
+"r_cc[1]" = { asked = "R", result = "R2" }
+"r_charge" = { asked = "R", result = "R3" }
+"r_done" = { asked = "R", result = "R4" }
+"r_prog" = { asked = "R", result = "R5" }
+"r_vcc" = { asked = "R", result = "R6" }
+"r_vm" = { asked = "R", result = "R7" }
+"switch" = { asked = "U", result = "U3" }

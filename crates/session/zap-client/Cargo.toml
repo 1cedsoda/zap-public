@@ -1,0 +1,28 @@
+[package]
+name = "zap-client"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base.workspace = true
+# Layout statements travel as text; changing a length in one reads its syntax.
+zap-syntax.workspace = true
+zap-scene.workspace = true
+zap-protocol.workspace = true
+inception.workspace = true
+serde_json.workspace = true
+# Data files as forms and trees: TOML is edited in place (comments and layout stay), YAML is only read.
+toml_edit.workspace = true
+saphyr = { version = "0.4", default-features = false }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# The replica against a model under random deltas; the text sync against a simulated editor server.
+proptest.workspace = true

@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "li-charger"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

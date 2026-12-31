@@ -1,0 +1,52 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "4ad3844ce580c6c148d7d2f2d98d7f1c"
+
+[pinned.high]
+"C" = 10
+"D" = 1
+"H" = 4
+"J" = 5
+"R" = 11
+"U" = 4
+
+[pinned.items]
+"c_bulk" = { asked = "C", result = "C1" }
+"c_debounce[0]" = { asked = "C", result = "C2" }
+"c_debounce[1]" = { asked = "C", result = "C3" }
+"c_debounce[2]" = { asked = "C", result = "C4" }
+"c_debounce[3]" = { asked = "C", result = "C5" }
+"c_in" = { asked = "C", result = "C6" }
+"c_mcu" = { asked = "C", result = "C7" }
+"c_out" = { asked = "C", result = "C8" }
+"c_phy" = { asked = "C", result = "C9" }
+"c_reset" = { asked = "C", result = "C10" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_bus" = { asked = "J", result = "J1" }
+"j_debug" = { asked = "J", result = "J2" }
+"j_in" = { asked = "J", result = "J3" }
+"j_power" = { asked = "J", result = "J4" }
+"j_term" = { asked = "J", result = "J5" }
+"ldo" = { asked = "U", result = "U1" }
+"led" = { asked = "D", result = "D1" }
+"mcu" = { asked = "U", result = "U2" }
+"phy" = { asked = "U", result = "U3" }
+"r_de" = { asked = "R", result = "R1" }
+"r_in[0]" = { asked = "R", result = "R2" }
+"r_in[1]" = { asked = "R", result = "R3" }
+"r_in[2]" = { asked = "R", result = "R4" }
+"r_in[3]" = { asked = "R", result = "R5" }
+"r_led" = { asked = "R", result = "R6" }
+"r_term" = { asked = "R", result = "R7" }
+"r_up[0]" = { asked = "R", result = "R8" }
+"r_up[1]" = { asked = "R", result = "R9" }
+"r_up[2]" = { asked = "R", result = "R10" }
+"r_up[3]" = { asked = "R", result = "R11" }
+"tvs" = { asked = "U", result = "U4" }

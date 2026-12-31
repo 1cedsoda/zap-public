@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "sources": [
+    "csv"
+  ],
+  "parts": {
+    "TMP1075DR": [
+      {
+        "distributor": "shelf",
+        "sku": "Texas Instruments",
+        "manufacturer": "Texas Instruments",
+        "mpn": "TMP1075DR",
+        "stock": 12,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [],
+        "lifecycle": "unknown"
+      }
+    ],
+    "USB4105-GF-A-120": [
+      {
+        "distributor": "shelf",
+        "sku": "GCT",
+        "manufacturer": "GCT",
+        "mpn": "USB4105-GF-A-120",
+        "stock": 25,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [],
+        "lifecycle": "unknown"
+      }
+    ]
+  }
+}

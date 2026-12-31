@@ -1,0 +1,9 @@
+# Pieces of a part that schemas name inside a feature ("Material inlay", "Comb thickness"). A piece is a node of its
+# own (trait `component`), so these are the material and the thickness of another node and not new parameters.
+pieces = [
+  "cable sheath", "outer sheath", "comb", "contact body", "contact insert", "contact surface", "countersliding ring", "centring ring",
+  "envelope", "filling", "front ring", "graphite", "guide ring", "housing", "housing cover", "inlay", "inner ring", "insulation material", "insulation body",
+  "mounting profile", "optical surface", "optics core", "outer ring", "pressure ring", "retaining ring",
+  "rotor", "seating", "secondary seal", "sleeve", "sliding ring", "spiral", "spring", "top layer",
+  "washer", "cap", "cover", "lens", "button", "handle", "core", "cable", "anchor plug", "flange", "rope", "wheel", "pin",
+]

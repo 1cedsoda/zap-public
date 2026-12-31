@@ -1,0 +1,87 @@
+# What the ten categories of set_aside.toml needed beyond the traits written before them.
+
+[fluid_port]
+title = "Port a fluid goes through"
+level = ["feature"]
+params.nominal_size = { quantity = "designation", ask = ["nominal:words"], words = [] }
+params.nominal_diameter = { quantity = "length", words = ["nominal duct diameter"] }
+params.connection = { quantity = "word", ask = ["by_design:words"], words = ["connection"] }
+params.pipe_diameter = { quantity = "length", words = ["outer pipe diameter"] }
+params.length = { quantity = "length", words = ["length of connection"] }
+
+[fluid_path]
+title = "Way for a fluid"
+level = ["part", "unit"]
+roles.port = { level = "feature", trait = "fluid_port", min = 1 }
+params.flow = { quantity = "volume_flow", ask = ["guaranteed:max"], words = ["air volume", "volume flow"] }
+params.pressure = { quantity = "pressure", ask = ["recommended:max"], words = ["max. operating pressure"] }
+params.pressure_rating = { quantity = "designation", ask = ["nominal:words"], words = ["article pressure rating"] }
+params.medium_temperature = { quantity = "temperature", ask = ["recommended:min,max"], words = ["medium temperature continuous"] }
+
+[actuator]
+title = "What a hand or a machine moves"
+level = ["part", "feature"]
+params.kind = { quantity = "word", ask = ["by_design:words"], words = ["operation"] }
+params.force = { quantity = "force", property = "operating_force", ask = ["typical:typ"], words = ["operating force"] }
+params.travel = { quantity = "length", property = "travel", words = ["actuator travel"] }
+params.action = { quantity = "word", ask = ["by_design:words"], words = ["momentary or latching"] }
+
+[switch_position]
+title = "Position of a switch and what it joins"
+level = ["unit"]
+roles.joined = { level = "terminal", min = 0 }
+
+[encoder]
+title = "Rotary encoder"
+level = ["unit", "part"]
+roles.channel = { level = "terminal", min = 1 }
+roles.common = { level = "terminal", min = 0 }
+params.pulses_per_turn = { quantity = "count", property = "pulses_per_turn", ask = ["by_design:nominal"], words = ["pulses per turn"] }
+params.detents = { quantity = "count", property = "detents", ask = ["by_design:nominal"], words = ["number of detents"] }
+
+[resonator]
+title = "Quartz or ceramic resonator"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+params.frequency = { quantity = "frequency", property = "frequency", ask = ["nominal:nominal,tolerance"], words = ["resonance frequency"] }
+params.load_capacitance = { quantity = "capacitance", property = "load_capacitance", ask = ["nominal:nominal"], words = ["load capacitance"] }
+params.series_resistance = { quantity = "resistance", property = "equivalent_series_resistance", ask = ["guaranteed:max"], words = [] }
+params.stability = { quantity = "ratio", ask = ["guaranteed:min,max"], conditions = ["operating_conditions.ambient_temperature"], words = ["frequency stability"] }
+params.drive_level = { quantity = "power", ask = ["abs_max:max"], words = ["drive level"] }
+
+[thermistor]
+title = "Resistor that measures heat"
+level = ["unit", "part"]
+is_a = ["resistor"]
+params.b_constant = { quantity = "temperature_difference", ask = ["nominal:nominal,tolerance"], words = ["b constant"] }
+
+[insulated_gate_transistor]
+title = "Insulated gate bipolar transistor"
+level = ["unit", "part"]
+is_a = ["transistor"]
+excludes = ["field_effect_transistor", "bipolar_transistor"]
+roles.gate = { level = "terminal", min = 1 }
+roles.collector = { level = "terminal", min = 1 }
+roles.emitter = { level = "terminal", min = 1 }
+params.collector_emitter_voltage = { quantity = "voltage", property = "collector_emitter_voltage", ask = ["abs_max:max"], from = "collector", to = "emitter", words = [] }
+params.collector_current = { quantity = "current", property = "collector_current", ask = ["abs_max:max"], words = [] }
+params.saturation_voltage = { quantity = "voltage", ask = ["typical:typ", "guaranteed:max"], from = "collector", to = "emitter", conditions = ["collector_current"], words = [] }
+
+[thyristor]
+title = "Thyristor"
+level = ["unit", "part"]
+is_a = ["diode"]
+roles.gate = { level = "terminal", min = 1 }
+params.trigger_current = { quantity = "current", ask = ["guaranteed:max"], from = "gate", to = "cathode", words = ["gate trigger current"] }
+params.holding_current = { quantity = "current", ask = ["guaranteed:max"], words = ["holding current"] }
+
+[triac]
+title = "Triac"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+roles.terminal_1 = { level = "terminal", min = 1, max = 1, is = "end_a" }
+roles.terminal_2 = { level = "terminal", min = 1, max = 1, is = "end_b" }
+roles.gate = { level = "terminal", min = 1 }
+params.off_state_voltage = { quantity = "voltage", ask = ["abs_max:max"], from = "terminal_1", to = "terminal_2", words = [] }
+params.trigger_current = { quantity = "current", ask = ["guaranteed:max"], words = [] }
+params.holding_current = { quantity = "current", ask = ["guaranteed:max"], words = [] }

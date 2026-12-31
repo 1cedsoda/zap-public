@@ -1,0 +1,13 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "place"
+version = 2
+
+[[pinned]]
+used_by = ["Kit", "Scored", "Series"]
+inputs = "fd0119c896194148c0dba6ca511e0d22"
+
+[pinned.items]
+"c_mcu" = { asked = "8d3d02fef7de3e40", result = "34.51mm, 14.98mm" }
+"c_x1" = { asked = "2d2f9adc20011695", result = "34.345884mm, 9.980564mm" }
+"c_x2" = { asked = "db281f7157b022bc", result = "39.654116mm, 14.019436mm" }
+"r_scl" = { asked = "937090a54f7be6aa", result = "46mm, 24.5mm" }

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="48mm" height="24mm" viewBox="0 0 192 96">
+  <title>ZapWaves test logo</title>
+  <style>
+    .mark { fill: #123456; }
+    .wave { fill: none; stroke: black; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round }
+    #frame { fill: none }
+  </style>
+  <defs>
+    <path id="tick" d="M0 0h8l-4 6z"/>
+    <symbol id="dot" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5"/></symbol>
+  </defs>
+  <rect id="frame" x="2" y="2" width="188" height="92" rx="12" stroke="#000" stroke-width="2"/>
+  <g id="badge" inkscape:label="Badge" transform="translate(48 48)">
+    <!-- A ring by even-odd, with a bolt in the middle. -->
+    <path class="mark" fill-rule="evenodd" d="M36 0A36 36 0 1 1-36 0 36 36 0 1 1 36 0ZM30 0a30 30 0 1 0-60 0 30 30 0 1 0 60 0z"/>
+    <path class="mark" d="M6-24-14 4H-1L-6 24 14-4H1Z"/>
+  </g>
+  <g id="waves" transform="translate(96,30) scale(1 .8)">
+    <path class="wave" d="m0 0c10-20 20-20 30 0s20 20 30 0 20-20 24-6"/>
+    <path class="wave" d="M0 24Q15 4 30 24T60 24 84 20"/>
+    <g transform="rotate(-10) skewX(12)"><path class="wave" d="M0 60 A40 20 30 0 1 70 58"/></g>
+  </g>
+  <use xlink:href="#tick" x="100" y="80" class="mark"/>
+  <use href="#tick" transform="translate(120 80) rotate(45) scale(-1 1)"/>
+  <use href="#dot" x="150" y="76" width="10" height="10"/>
+  <polygon points="170,80 180,80 175,88"/>
+  <g id="hidden" display="none"><rect id="box" width="10" height="10"/></g>
+  <text x="0" y="0">left out</text>
+</svg>

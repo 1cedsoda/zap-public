@@ -1,0 +1,15 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "route"
+version = 2
+
+[[pinned]]
+used_by = ["Kit"]
+inputs = "5cbbee94108b5b362831c2fd41ff571a"
+
+[pinned.items]
+"c.a -> j.pin[1]" = { asked = "8e6123bc475504bd", result = ["L1: 0.25 13.5,11 5.7,11 4,9.3"] }
+"c.a -> sensor.pwr.vcc" = { asked = "19f906a7b927ae90", result = ["L1: 0.25 13.5,11 20.6,11 21.7,9.9"] }
+"j.pin[2] -> sensor.i2c.sda" = { asked = "808afdf67e6ca484", result = ["L1: 0.25 4,6.7 7.2,9.9 16.3,9.9"] }
+"j.pin[3] -> sensor.i2c.scl" = { asked = "7d5df0cf323095e5", result = ["L1: 0.25 4,4.2 8.4,8.6 16.3,8.6"] }
+"sensor.a0 -> sensor.pwr.vcc" = { asked = "061abf040b696f5a", result = ["L1: 0.25 21.7,8.6 21.7,9.9"] }
+"sensor.a1 -> sensor.a2" = { asked = "a327cd33a77bf668", result = ["L1: 0.25 21.7,7.4 21.7,6.1"] }

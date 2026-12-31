@@ -1,0 +1,54 @@
+# How much each checked fact of an answer is worth, in log odds; the confidence is the logistic function of
+# the bias and the facts' sum. Below the threshold an answer is a proposal for review. Written by
+# `zs-eval calibrate --write` from the dev set; what the facts mean: crates/parts/zs-extract/src/pins.rs (`facts`)
+# and package.rs. How well it holds: data/eval/CALIBRATION.md.
+
+[package]
+threshold = 0.8
+bias = 1.48
+
+[package.weights]
+alone = 1.34
+bare_family = -1.43
+by_count = -0.3
+confirmed = 0.83
+fits = 0.67
+legend = 0.83
+misfits = -0.8
+most_named = -0.65
+offered = -0.89
+ordering_row = 0.56
+own_row = 0.12
+share = -0.54
+
+[pins]
+threshold = 0.78
+bias = -2.3
+
+[pins.weights]
+both = 1.28
+columns = -0.64
+complete = 1.22
+counted = 1.39
+cut = -1.52
+drawing = 0.84
+names = 0.54
+ocr = -0.32
+rival = -1.05
+siblings = -0.51
+supply = 0.85
+terminals = 1.23
+wordy = -0.4
+
+[pitch]
+threshold = 0.0
+bias = 1.26
+
+[pitch.weights]
+drawing = 1.06
+drawing_agrees = 0.6
+drawing_differs = 0.27
+line = -1.07
+name_agrees = 0.43
+named_line = 0.13
+package = 1.42

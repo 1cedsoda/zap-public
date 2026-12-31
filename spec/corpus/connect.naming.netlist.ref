@@ -1,0 +1,6 @@
+gnd: q.r2.b, s.b, tp.p
+p.mid: p.r1.b, p.r2.a
+q.mid: q.r1.b, q.r2.a
+s.a: s.a, t.p
+vin: p.r1.a
+x: p.r2.b, q.r1.a

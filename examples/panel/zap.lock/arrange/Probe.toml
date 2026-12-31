@@ -1,0 +1,27 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Kit:board[(1, 0)]"]
+inputs = "495fb9733c4e727324b39e23625a7ff3"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 0)].c" = { asked = "dbb34ec2c57380a5", result = { at = "86.36mm, -78.74mm", axis = "upright", pins = ["a", "b"] } }
+"board[(1, 0)].j" = { asked = "4e49bb07e08fb9e8", result = { at = "10.16mm, -2.54mm" } }
+"board[(1, 0)].sensor" = { asked = "a7f002ca5b3ce859", result = { at = "73.66mm, -22.86mm" } }
+
+[[pinned]]
+used_by = ["Kit:board[(1, 1)]"]
+inputs = "25d70e3652307279eacf6f4d5d217230"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 1)].c" = { asked = "79bcc5bcec469342", result = { at = "86.36mm, -78.74mm", axis = "upright", pins = ["a", "b"] } }
+"board[(1, 1)].j" = { asked = "4e49bb07e08fb9e8", result = { at = "10.16mm, -2.54mm" } }
+"board[(1, 1)].sensor" = { asked = "a7f002ca5b3ce859", result = { at = "73.66mm, -22.86mm" } }

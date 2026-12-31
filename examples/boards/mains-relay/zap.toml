@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "mains-relay"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

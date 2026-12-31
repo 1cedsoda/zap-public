@@ -1,0 +1,21 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(symbol "AP2112K-3.3"
+		(property "Reference" "U")
+		(property "Value" "AP2112K-3.3")
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5")
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf")
+		(property "Description" "Regulator, written for the tests")
+		(property "ki_keywords" "ldo")
+		(property "ki_fp_filters" "SOT?23?5*")
+		(property "ki_locked" "")
+		(property "Sim.Device" "SUBCKT")
+		(symbol "AP2112K-3.3_1_1"
+			(pin power_in line (name "VIN") (number "1"))
+			(pin power_in line (name "GND") (number "2"))
+			(pin input line (name "EN") (number "3"))
+			(pin no_connect line (name "NC") (number "4"))
+			(pin power_out line (name "VOUT") (number "5"))
+		)
+	)
+)

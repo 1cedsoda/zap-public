@@ -1,0 +1,67 @@
+[package]
+name = "web"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+# Keep `app` as the library name when renaming the package.
+[lib]
+name = "app"
+
+# Its own workspace: the skeleton pins edition, rust-version and framework version (docs/15-web.typ).
+[workspace]
+
+[dependencies]
+laravel-rust = { version = "0.5", features = ["database-sqlite"] }
+mimalloc = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["fs", "io-util", "macros"] }
+tracing = "0.1"
+zip = { version = "9.10.1", default-features = false, features = ["deflate"] }
+zs-alternates = { path = "../../crates/parts/zs-alternates" }
+zs-bom = { path = "../../crates/parts/zs-bom" }
+zs-check = { path = "../../crates/parts/zs-check" }
+zs-connect = { path = "../../crates/parts/zs-connect" }
+zs-derive = { path = "../../crates/parts/zs-derive" }
+zs-engine = { path = "../../crates/parts/zs-engine" }
+zs-identity = { path = "../../crates/parts/zs-identity" }
+zs-ir = { path = "../../crates/parts/zs-ir" }
+zs-model = { path = "../../crates/parts/zs-model" }
+zs-overlap = { path = "../../crates/parts/zs-overlap" }
+zs-schema = { path = "../../crates/parts/zs-schema" }
+zs-store = { path = "../../crates/parts/zs-store" }
+zs-supply = { path = "../../crates/parts/zs-supply" }
+zs-target = { path = "../../crates/parts/zs-target" }
+zs-terms = { path = "../../crates/parts/zs-terms" }
+
+[dev-dependencies]
+tempfile = "3"
+zs-extract = { path = "../../crates/parts/zs-extract" }
+
+# Line tables keep panic and backtrace locations while making builds faster and binaries smaller.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+# Every list reduces the claims of all parts; unoptimised that takes seconds per request.
+[profile.dev.package.zs-engine]
+opt-level = 2
+[profile.dev.package.zs-overlap]
+opt-level = 2
+[profile.dev.package.zs-store]
+opt-level = 2
+[profile.dev.package.zs-schema]
+opt-level = 2
+[profile.dev.package.zs-identity]
+opt-level = 2
+[profile.dev.package.zs-model]
+opt-level = 2
+[profile.dev.package.zs-terms]
+opt-level = 2
+[profile.dev.package.serde_json]
+opt-level = 2

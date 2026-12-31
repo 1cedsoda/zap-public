@@ -1,0 +1,77 @@
+corpus assembly.board: assembly.board, assembly.fiducials, fab.not_assembled
+corpus assembly.break_line: fab.not_assembled
+corpus assembly.chip: assembly.chip, fab.not_assembled
+corpus assembly.edge: fab.not_assembled
+corpus assembly.fiducials: assembly.fiducials, fab.not_assembled
+corpus assembly.in_panel: fab.not_assembled
+corpus assembly.layers: assembly.board, fab.not_assembled
+corpus assembly.ok: fab.not_assembled
+corpus assembly.other_service: assembly.board, fab.not_assembled
+corpus assembly.pitch: assembly.pitch, fab.not_assembled
+corpus assembly.service_limits: assembly.board, fab.not_assembled
+corpus assembly.sides: assembly.sides, fab.not_assembled
+corpus assembly.spacing: fab.not_assembled
+corpus assembly.stage_service: stage.service
+corpus assembly.stencil: fab.not_assembled
+corpus assembly.thermal: made
+corpus assembly.thickness: assembly.board, fab.not_assembled
+corpus assembly.tombstone: fab.not_assembled
+corpus assembly.via_in_pad: fab.not_assembled
+corpus assembly.wrong_side: assembly.sides, fab.not_assembled
+corpus bodies.collision: mech.collision
+corpus checks.pairs: drc.unrouted
+corpus contexts.ok: drc.unrouted, fab.not_assembled
+corpus currents.long_rail: footprint.unspecified; warns: pdn.drop
+corpus currents.one_via: footprint.unspecified; warns: pdn.current, pdn.drop
+corpus device.collision: fab.device
+corpus drc.below_target: drc.below_target
+corpus drc.connections: drc.unrouted, drc.via; warns: drc.dangling
+corpus drc.copper_only: drc.unrouted
+corpus drc.copper_width: drc.track_width
+corpus drc.courtyards: drc.courtyard_overlap
+corpus drc.edge: drc.edge_clearance
+corpus drc.gaps_of_one_net: made; warns: drc.copper_gap, drc.mask_sliver, drc.silk_gap
+corpus drc.hole_clearance: drc.hole_clearance
+corpus drc.holes: drc.annular_ring, drc.drill, drc.hole_to_hole
+corpus drc.mask_and_silk: made; warns: drc.mask_sliver, drc.silk_over_pad, drc.silk_width
+corpus drc.outside: drc.outside
+corpus drc.pour_in_pieces: drc.unrouted; warns: drc.island
+corpus drc.rail_through_a_part: drc.unrouted
+corpus drc.spacing: drc.clearance, drc.short
+corpus drc.waived: made
+corpus layout.board_checks: fab.stackup, layout.keepout, layout.layer, layout.region_overlap
+corpus panels.own: assembly.board, fab.not_assembled
+corpus panels.pours_at_tabs: designator.duplicate
+corpus production.stage_target: stage.target
+corpus production.stage_target_in_house: stage.target
+corpus production.stage_target_own: made
+corpus production.stage_target_twice: stage.target
+corpus signals.delays: si.skew
+corpus signals.lengths: si.delay, si.length, si.skew, si.vias; warns: si.parallel, si.return_via
+corpus signals.planes: footprint.unspecified; warns: pdn.cover, pdn.neck, pdn.vias, si.impedance, si.return_gap
+corpus spacing.altitude: spacing.clearance; warns: drc.island
+corpus spacing.barrier: spacing.clearance, spacing.creepage; warns: drc.island
+corpus spacing.border: spacing.clearance, spacing.creepage; warns: drc.island
+corpus spacing.function: footprint.unspecified; warns: drc.island
+corpus spacing.revision_b: footprint.unspecified; warns: drc.island
+corpus spacing.unknown: footprint.unspecified
+corpus spacing.unstated: drc.unrouted, spacing.unstated
+corpus stackups.flex_limits: bend.keepout, bend.radius, fab.stiffener
+corpus stackups.rigid_flex: footprint.unspecified
+corpus stackups.vias: via.aspect, via.backdrill, via.drill, via.in_pad, via.kind, via.ring, via.spacing, via.span, via.stacking
+examples/antenna Default: made
+examples/divider Default: made
+examples/hdi-flex Flat: made
+examples/hdi-flex Folded: made
+examples/panel Kit: made
+examples/panel Scored: made
+examples/panel Series: made
+examples/sensor-node AllPcbway: made; warns: drc.mask_sliver
+examples/sensor-node BoardsJlcpcb: made
+examples/sensor-node BoardsPcbway: made; warns: drc.mask_sliver
+examples/sensor-node Default: made
+examples/sensor-node OnBench: fab.device
+examples/sensor-node Pilot: made; warns: drc.mask_sliver
+examples/sensor-node Proto: made
+examples/sensor-node Tester: made
+examples/sensor-node UsbOnly: made

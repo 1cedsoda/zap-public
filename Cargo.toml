@@ -1,0 +1,153 @@
+[workspace]
+members = ["crates/*/*", "examples/antenna/gen"]
+exclude = ["spikes", "parts/web"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+version = "0.0.0"
+publish = false
+license = "FSL-1.1-ALv2"
+
+[workspace.dependencies]
+flate2 = "1.1.11"
+# Every error type is an `#[inception::error]` enum (AGENTS.md "Errors"); thiserror and anyhow are banned.
+inception = { git = "https://github.com/traumventures/inception", rev = "19919ab6cdce84d78126f7b10831d1613027b7a8" }
+# Platform-identical elementary functions (determinism across native and WebAssembly).
+libm = "0.2"
+# Plain-data serialization (editor protocol, CLI JSON); derive only, formats are chosen by the user crate.
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+# TOML edited in place, comments and layout kept.
+toml_edit = "0.25.21"
+# JSON Schemas of the plain data interfaces hand out; the version rmcp uses.
+schemars = "1.2.3"
+# Property tests. Without `fork`/`timeout` (default features) so the tests also build and run on
+# wasm32-wasip1 (`tools/wasm_determinism.sh`).
+proptest = { version = "1.12", default-features = false, features = ["std", "bit-set"] }
+# The allocator of the server and the desktop program: it gives freed memory back, which the C library's keeps
+#. How fast is in `.cargo/config.toml`.
+tikv-jemallocator = { version = "0.8.0", features = ["background_threads"] }
+
+zap-base = { path = "crates/foundation/zap-base" }
+zap-test = { path = "crates/foundation/zap-test" }
+zap-guest = { path = "crates/foundation/zap-guest" }
+zap-model = { path = "crates/core/zap-model" }
+zap-syntax = { path = "crates/lang/zap-syntax" }
+zap-lang = { path = "crates/lang/zap-lang" }
+zap-geom = { path = "crates/geom/zap-geom" }
+zap-rules = { path = "crates/engine/zap-rules" }
+zap-solvers = { path = "crates/engine/zap-solvers" }
+zap-build = { path = "crates/engine/zap-build" }
+zap-io = { path = "crates/io/zap-io" }
+zap-distributors = { path = "crates/io/zap-distributors" }
+zap-scene = { path = "crates/view/zap-scene" }
+zap-protocol = { path = "crates/session/zap-protocol" }
+zap-session = { path = "crates/session/zap-session" }
+zap-client = { path = "crates/session/zap-client" }
+zap-ui = { path = "crates/ui/zap-ui" }
+zap = { path = "crates/app/zap" }
+zap-fs = { path = "crates/app/zap-fs" }
+zap-wasm = { path = "crates/app/zap-wasm" }
+zap-typst = { path = "crates/app/zap-typst" }
+
+# The parts side (ZapSourcing).
+base64 = "0.23"
+chrono = { version = "0.4", default-features = false, features = ["serde", "clock", "std"] }
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+hex = "0.4"
+regex = "1"
+sha2 = "0.10"
+tempfile = "3"
+thiserror = "2"
+toml = "0.9"
+ureq = { version = "3", features = ["json"] }
+zs-alternates = { path = "crates/parts/zs-alternates" }
+zs-bom = { path = "crates/parts/zs-bom" }
+zs-check = { path = "crates/parts/zs-check" }
+zs-connect = { path = "crates/parts/zs-connect" }
+zs-derive = { path = "crates/parts/zs-derive" }
+zs-engine = { path = "crates/parts/zs-engine" }
+zs-extract = { path = "crates/parts/zs-extract" }
+zs-gen = { path = "crates/parts/zs-gen" }
+zs-identity = { path = "crates/parts/zs-identity" }
+zs-ir = { path = "crates/parts/zs-ir" }
+zs-loop = { path = "crates/parts/zs-loop" }
+zs-model = { path = "crates/parts/zs-model" }
+zs-overlap = { path = "crates/parts/zs-overlap" }
+zs-schema = { path = "crates/parts/zs-schema" }
+zs-sexpr = { path = "crates/parts/zs-sexpr" }
+zs-store = { path = "crates/parts/zs-store" }
+zs-supply = { path = "crates/parts/zs-supply" }
+zs-target = { path = "crates/parts/zs-target" }
+zs-terms = { path = "crates/parts/zs-terms" }
+# GPUI: the fork 1cedsoda/gpui, branch zap-wgpu-desktop (upstream zed-industries/gpui 50f2c28 plus the embedder hook
+# on every platform), then branch zap-json-order: without the feature `preserve_order` of
+# serde_json, which Cargo would switch on for the whole workspace and so change the bytes of all JSON we write and hash.
+# Only the ui layer and the app depend on it.
+gpui = { git = "https://github.com/1cedsoda/gpui", rev = "b567f5927f0dc85559e567fbaa5d14716770fb9b", default-features = false }
+# Without `multithreaded` the web backend needs no cross-origin isolation and builds on stable. `wgpu` draws the
+# windows of macOS (Metal) and Windows (Direct3D 12) with the renderer Linux and the web use, for its device.
+gpui_platform = { git = "https://github.com/1cedsoda/gpui", rev = "b567f5927f0dc85559e567fbaa5d14716770fb9b", default-features = false, features = [
+  "image",
+  "font-kit",
+  "wgpu",
+  "x11",
+  "wayland",
+] }
+# The wgpu renderer of the fork: the window's device for `zap_scene::render` (`WgpuEmbedding`, `external_texture`).
+gpui_renderer_wgpu = { git = "https://github.com/1cedsoda/gpui", rev = "b567f5927f0dc85559e567fbaa5d14716770fb9b" }
+# GPUI Kit's unstyled behaviour layer (Longbridge, Apache-2.0); the styled layer is `zap_ui::kit`.
+gpui-base = { version = "=1.0.0", default-features = false, features = ["gpui-pre"] }
+
+# gpui-base names GPUI by its crates.io version (=0.3.0); the fork is that version plus upstream fixes and the hook.
+[patch.crates-io]
+gpui = { git = "https://github.com/1cedsoda/gpui", rev = "b567f5927f0dc85559e567fbaa5d14716770fb9b" }
+gpui_platform = { git = "https://github.com/1cedsoda/gpui", rev = "b567f5927f0dc85559e567fbaa5d14716770fb9b" }
+gpui_sum_tree = { git = "https://github.com/1cedsoda/gpui", rev = "b567f5927f0dc85559e567fbaa5d14716770fb9b" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "warn"
+dbg_macro = "deny"
+print_stdout = "deny"
+print_stderr = "deny"
+# Floats compared with == are a determinism and correctness hazard; `zap_base::num` owns float comparison.
+float_cmp = "deny"
+# Diagnostics are data and are returned as the error of a few builder methods (`zap_geom::sketch`); boxing them
+# everywhere would only move the allocation.
+result_large_err = "allow"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+opt-level = 1
+
+# The router's search loops run on every board build (tests and debug runs included); unoptimized they
+# take tens of seconds on the sensor-node example.
+[profile.dev.package.zap-solvers]
+opt-level = 3
+
+# The solver of the sketch runs on every board whose places are not pinned yet: 15 s unoptimized for a board that
+# takes one second in release.
+[profile.dev.package.zap-geom]
+opt-level = 3
+
+# What the gate runs the loop of the parts side with: a debug build takes five times as long on the same work, and a plain
+# release build compiles every changed crate from the start.
+[profile.loop]
+inherits = "release"
+incremental = true
+codegen-units = 256
+[profile.debugging]
+inherits = "dev"
+debug = "full"

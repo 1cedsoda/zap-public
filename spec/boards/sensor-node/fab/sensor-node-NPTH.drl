@@ -1,0 +1,22 @@
+M48
+; #@! TF.GenerationSoftware,ZapDesigner,zap,0.0.0
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+; #@! TF.FilePolarity,Positive
+FMAT,2
+METRIC
+; #@! TA.AperFunction,NonPlated,NPTH,MechanicalDrill
+T1C0.65
+; #@! TA.AperFunction,NonPlated,NPTH,MechanicalDrill
+T2C3.2
+G90
+%
+G05
+T1
+X7.605Y22.89
+X7.605Y17.11
+T2
+X1.0Y4.0
+X58.0Y4.0
+X1.0Y37.0
+X58.0Y37.0
+M30

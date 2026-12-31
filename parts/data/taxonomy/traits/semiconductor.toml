@@ -1,0 +1,98 @@
+[diode]
+title = "Diode"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+excludes = ["resistor", "capacitor", "inductor"]
+roles.anode = { level = "terminal", min = 1, is = "end_a" }
+roles.cathode = { level = "terminal", min = 1, is = "end_b" }
+params.reverse_voltage = { quantity = "voltage", property = "reverse_voltage", ask = ["abs_max:max"], from = "cathode", to = "anode", words = ["reverse voltage"] }
+params.forward_current = { quantity = "current", property = "forward_current", ask = ["abs_max:max"], from = "anode", to = "cathode", words = ["forward current"] }
+params.surge_current = { quantity = "current", property = "surge_current", ask = ["abs_max:max"], words = ["forward surge current"] }
+params.forward_voltage = { quantity = "voltage", property = "forward_voltage", ask = ["guaranteed:max", "typical:typ"], from = "anode", to = "cathode", conditions = ["forward_current"], words = ["forward voltage"] }
+params.reverse_current = { quantity = "current", property = "reverse_current", ask = ["guaranteed:max"], conditions = ["reverse_voltage"], words = ["reverse current"] }
+params.recovery_time = { quantity = "time", words = ["reverse recovery time"] }
+params.capacitance = { quantity = "capacitance", words = ["junction capacitance"] }
+
+[zener_diode]
+title = "Zener diode"
+level = ["unit", "part"]
+is_a = ["diode"]
+params.zener_voltage = { quantity = "voltage", property = "zener_voltage", ask = ["nominal:nominal", "guaranteed:min,max"], from = "cathode", to = "anode", conditions = ["reverse_current"], words = ["zener voltage"] }
+params.zener_impedance = { quantity = "resistance", words = ["zener impedance"] }
+
+[light_emitter]
+title = "Light source"
+level = ["unit", "part"]
+params.intensity = { quantity = "luminous_intensity", ask = ["typical:typ", "guaranteed:min"], conditions = ["diode.forward_current"], words = ["luminous intensity"] }
+params.flux = { quantity = "luminous_flux", words = ["luminous flux"] }
+params.wavelength = { quantity = "length", ask = ["typical:typ"], words = ["wavelength", "wavelength of sensor"] }
+params.colour = { quantity = "word", ask = ["by_design:words"], words = ["light colour", "colour of light"] }
+params.viewing_angle = { quantity = "angle", ask = ["typical:typ"], words = ["viewing angle", "beam angle"] }
+params.colour_temperature = { quantity = "temperature_difference", words = ["colour temperature"] }
+
+[led]
+title = "Light emitting diode"
+level = ["unit", "part"]
+is_a = ["diode", "light_emitter"]
+
+[display]
+title = "Display"
+level = ["part", "unit"]
+params.digits = { quantity = "count", ask = ["by_design:nominal"], words = ["number of digits"] }
+params.digit_height = { quantity = "length", ask = ["by_design:nominal"], words = ["digit height", "character height"] }
+params.resolution = { quantity = "word", words = ["resolution", "display resolution"] }
+params.diagonal = { quantity = "length", words = ["screen diagonal"] }
+
+[photodetector]
+title = "Light detector"
+level = ["unit", "part"]
+params.wavelength = { quantity = "length", ask = ["typical:typ"], words = ["peak sensitivity wavelength"] }
+params.dark_current = { quantity = "current", words = ["dark current"] }
+params.photo_current = { quantity = "current", ask = ["typical:typ"], words = ["photocurrent"] }
+
+[optical_coupling]
+title = "Emitter coupled to a detector"
+level = ["part", "unit"]
+roles.emitter = { level = "unit", trait = "light_emitter", min = 1 }
+roles.detector = { level = "unit", min = 1 }
+params.transfer_ratio = { quantity = "ratio", ask = ["guaranteed:min,max"], from = "emitter", to = "detector", conditions = ["diode.forward_current"], words = ["current transfer ratio"] }
+
+[transistor]
+title = "Transistor"
+level = ["unit", "part"]
+params.power = { quantity = "power", property = "power_dissipation", ask = ["abs_max:max"], words = [] }
+params.polarity = { quantity = "word", ask = ["by_design:words"], words = ["transistor polarity"] }
+
+[bipolar_transistor]
+title = "Bipolar transistor"
+level = ["unit", "part"]
+is_a = ["transistor"]
+excludes = ["field_effect_transistor"]
+roles.base = { level = "terminal", min = 1 }
+roles.collector = { level = "terminal", min = 1 }
+roles.emitter = { level = "terminal", min = 1 }
+params.collector_emitter_voltage = { quantity = "voltage", property = "collector_emitter_voltage", ask = ["abs_max:max"], from = "collector", to = "emitter", words = ["collector-emitter voltage"] }
+params.emitter_base_voltage = { quantity = "voltage", property = "emitter_base_voltage", ask = ["abs_max:max"], from = "emitter", to = "base", words = ["emitter-base voltage"] }
+params.collector_current = { quantity = "current", property = "collector_current", ask = ["abs_max:max"], words = ["collector current"] }
+params.current_gain = { quantity = "number", ask = ["guaranteed:min,max"], conditions = ["collector_current"], words = ["dc current gain"] }
+
+[field_effect_transistor]
+title = "Field effect transistor"
+level = ["unit", "part"]
+is_a = ["transistor"]
+excludes = ["bipolar_transistor"]
+roles.gate = { level = "terminal", min = 1 }
+roles.drain = { level = "terminal", min = 1 }
+roles.source = { level = "terminal", min = 1 }
+params.drain_source_voltage = { quantity = "voltage", property = "drain_source_voltage", ask = ["abs_max:max"], from = "drain", to = "source", words = ["drain-source voltage"] }
+params.gate_source_voltage = { quantity = "voltage", property = "gate_source_voltage", ask = ["abs_max:min,max"], from = "gate", to = "source", words = ["gate-source voltage"] }
+params.drain_current = { quantity = "current", property = "drain_current", ask = ["abs_max:max"], words = ["drain current"] }
+params.on_resistance = { quantity = "resistance", property = "on_resistance", ask = ["guaranteed:max"], from = "drain", to = "source", conditions = ["gate_source_voltage"], words = ["on-state resistance"] }
+params.threshold_voltage = { quantity = "voltage", ask = ["guaranteed:min,max"], from = "gate", to = "source", words = ["gate threshold voltage"] }
+params.gate_charge = { quantity = "charge", ask = ["typical:typ"], words = ["gate charge"] }
+
+[power_stage]
+title = "Bridge of switches"
+level = ["part"]
+roles.switch = { level = "unit", trait = "transistor", min = 1 }
+params.topology = { quantity = "word", ask = ["by_design:words"], words = ["bridge circuit"] }

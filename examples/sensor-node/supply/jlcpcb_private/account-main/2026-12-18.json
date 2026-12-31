@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "sources": [
+    "jlcpcb-account-csv"
+  ],
+  "parts": {
+    "AP2112K-3.3TRG1": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C23380830",
+        "manufacturer": "",
+        "mpn": "AP2112K-3.3TRG1",
+        "stock": 1000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0912"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-5",
+        "attributes": {
+          "jlcpcb.library": "private"
+        }
+      }
+    ],
+    "CL05B104KO5NNNC": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C1525",
+        "manufacturer": "",
+        "mpn": "CL05B104KO5NNNC",
+        "stock": 6,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "private"
+        }
+      }
+    ],
+    "RP2040": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2040",
+        "manufacturer": "",
+        "mpn": "RP2040",
+        "stock": 24,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.8"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "LQFN-56(7x7)",
+        "attributes": {
+          "jlcpcb.library": "private"
+        }
+      }
+    ]
+  }
+}

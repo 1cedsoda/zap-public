@@ -1,0 +1,15 @@
+[package]
+name = "zs-alternates"
+description = "Alternates: which parts can stand in for another, and in what each differs."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+zs-schema = { workspace = true }
+serde.workspace = true
+zs-model.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

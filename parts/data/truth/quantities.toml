@@ -1,0 +1,181 @@
+# Names and units that labels use besides the ratings of `zs-schema` (crates/parts/zs-schema/src/registry.rs) and the meanings of
+# dimensions (FORMAT.md). Data, so that a new kind of part needs a line here and no code. GUIDELINE.md says what the names mean.
+
+# Quantity = unit of `zs-model` that a labelled unit must convert to. `one` is a count: its unit is "".
+[quantity]
+length = "metre"
+width = "metre"
+height = "metre"
+thickness = "metre"
+diameter = "metre"
+inner_diameter = "metre"
+spacing = "metre"
+hole_diameter = "metre"
+cutout_length = "metre"
+cutout_width = "metre"
+panel_thickness = "metre"
+board_thickness = "metre"
+thread_length = "metre"
+thread_pitch = "metre"
+wire_diameter = "metre"
+stripping_length = "metre"
+travel = "metre"
+pretravel = "metre"
+operating_force = "newton"
+insertion_force = "newton"
+withdrawal_force = "newton"
+retention_force = "newton"
+contact_force = "newton"
+load = "newton"
+tightening_torque = "newton_metre"
+operating_torque = "newton_metre"
+holding_torque = "newton_metre"
+mass = "kilogram"
+wire_area = "square_metre"
+rotation_angle = "degree"
+mechanical_life = "one"
+electrical_life = "one"
+mating_cycles = "one"
+positions = "one"
+rows = "one"
+poles = "one"
+throws = "one"
+detents = "one"
+pulses_per_turn = "one"
+
+# Said in words, as printed.
+[words]
+names = [
+  "thread", "material", "contact_material", "finish", "colour", "flammability", "drive", "head", "contact_form", "mating_part",
+  "fits", "wire_gauge", "mounting", "hardness", "ingress_protection",
+]
+
+# Meanings of the positions of a part-number code.
+[code]
+meanings = [
+  "series", "size", "value", "tolerance", "voltage", "packing", "plating", "version", "temperature", "positions", "colour", "other",
+]
+
+# What the rows of a table are chosen by.
+[table]
+keys = ["order_code", "size", "value", "variant", "positions", "coil"]
+
+# Spelling (without spaces; `·`, `²`, `Ω`, `µ` in any glyph) = factor and unit. V, A, Ω, F, H, Hz, W, °C, dB, %, s, m with their
+# prefixes, mil and inch are known without a line here.
+[unit]
+VAC = [1, "volt"]
+Vac = [1, "volt"]
+VDC = [1, "volt"]
+VACrms = [1, "volt"]
+kVAC = [1000, "volt"]
+kVac = [1000, "volt"]
+kVDC = [1000, "volt"]
+kVdc = [1000, "volt"]
+AAC = [1, "ampere"]
+ADC = [1, "ampere"]
+Arms = [1, "ampere"]
+kgf = [9.80665, "newton"]
+gf = [0.00980665, "newton"]
+cN = [0.01, "newton"]
+mN = [0.001, "newton"]
+N = [1, "newton"]
+kN = [1000, "newton"]
+lbf = [4.4482216153, "newton"]
+ozf = [0.27801385095, "newton"]
+"N·m" = [1, "newton_metre"]
+Nm = [1, "newton_metre"]
+"N·cm" = [0.01, "newton_metre"]
+Ncm = [0.01, "newton_metre"]
+"N·mm" = [0.001, "newton_metre"]
+"mN·m" = [0.001, "newton_metre"]
+mNm = [0.001, "newton_metre"]
+"cN·m" = [0.01, "newton_metre"]
+cNm = [0.01, "newton_metre"]
+"kgf·cm" = [0.0980665, "newton_metre"]
+"kg·cm" = [0.0980665, "newton_metre"]
+"gf·cm" = [0.0000980665, "newton_metre"]
+"g·cm" = [0.0000980665, "newton_metre"]
+"lbf·in" = [0.11298482903, "newton_metre"]
+"lb·in" = [0.11298482903, "newton_metre"]
+"in·lb" = [0.11298482903, "newton_metre"]
+"in-lb" = [0.11298482903, "newton_metre"]
+"lb-in" = [0.11298482903, "newton_metre"]
+"lbf·ft" = [1.3558179483, "newton_metre"]
+"ft-lb" = [1.3558179483, "newton_metre"]
+"oz-in" = [0.0070615518, "newton_metre"]
+"ozf·in" = [0.0070615518, "newton_metre"]
+kg = [1, "kilogram"]
+g = [0.001, "kilogram"]
+mg = [0.000001, "kilogram"]
+lb = [0.45359237, "kilogram"]
+oz = [0.028349523125, "kilogram"]
+mm2 = [0.000001, "square_metre"]
+cm2 = [0.0001, "square_metre"]
+in2 = [0.00064516, "square_metre"]
+"K/W" = [1, "kelvin_per_watt"]
+"°C/W" = [1, "kelvin_per_watt"]
+"°K/W" = [1, "kelvin_per_watt"]
+"K/mW" = [1000, "kelvin_per_watt"]
+"°C/mW" = [1000, "kelvin_per_watt"]
+K = [1, "kelvin"]
+"ppm/°C" = [0.000001, "per_kelvin"]
+"ppm/K" = [0.000001, "per_kelvin"]
+"%/°C" = [0.01, "per_kelvin"]
+"%/K" = [0.01, "per_kelvin"]
+ppm = [0.000001, "one"]
+ppb = [0.000000001, "one"]
+cd = [1, "candela"]
+mcd = [0.001, "candela"]
+ucd = [0.000001, "candela"]
+lm = [1, "lumen"]
+mlm = [0.001, "lumen"]
+"lm/W" = [1, "lumen_per_watt"]
+lx = [1, "lux"]
+deg = [1, "degree"]
+"°" = [1, "degree"]
+VA = [1, "volt_ampere"]
+mVA = [0.001, "volt_ampere"]
+kVA = [1000, "volt_ampere"]
+A2s = [1, "ampere_squared_second"]
+"A2·s" = [1, "ampere_squared_second"]
+J = [1, "joule"]
+mJ = [0.001, "joule"]
+uJ = [0.000001, "joule"]
+Ah = [3600, "coulomb"]
+mAh = [3.6, "coulomb"]
+C = [1, "coulomb"]
+mC = [0.001, "coulomb"]
+uC = [0.000001, "coulomb"]
+nC = [0.000000001, "coulomb"]
+pC = [0.000000000001, "coulomb"]
+Pa = [1, "pascal"]
+kPa = [1000, "pascal"]
+MPa = [1000000, "pascal"]
+bar = [100000, "pascal"]
+psi = [6894.757293, "pascal"]
+rpm = [0.0166666666667, "hertz"]
+"r/min" = [0.0166666666667, "hertz"]
+"min-1" = [0.0166666666667, "hertz"]
+"TΩ" = [1000000000000, "ohm"]
+dBi = [1, "decibel"]
+dBm = [1, "decibel"]
+dBA = [1, "decibel"]
+"dB(A)" = [1, "decibel"]
+dBV = [1, "decibel"]
+dBFS = [1, "decibel"]
+min = [60, "second"]
+h = [3600, "second"]
+hours = [3600, "second"]
+years = [31557600, "second"]
+bit = [1, "bit"]
+Kbit = [1024, "bit"]
+Kb = [1024, "bit"]
+Mbit = [1048576, "bit"]
+Mb = [1048576, "bit"]
+Gbit = [1073741824, "bit"]
+Gb = [1073741824, "bit"]
+KB = [8192, "bit"]
+MB = [8388608, "bit"]
+GB = [8589934592, "bit"]
+cycles = [1, "one"]
+operations = [1, "one"]

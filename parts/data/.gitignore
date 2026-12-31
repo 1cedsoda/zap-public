@@ -1,0 +1,27 @@
+# Collected, labelled or measured: not public. `tools/data.py pull` brings it here, or the programs named in parts/README.md make it.
+/gold/
+/quotes/
+/eval/*.jsonl
+/eval/downloads.json
+/eval/judgements.toml
+/eval/functional.toml
+/eval/RESULTS.md
+/eval/CALIBRATION.md
+/eval/READERS.md
+/loop/baseline.json
+/loop/replay.json
+/loop/accepted.toml
+/taxonomy/review/
+/taxonomy/mappings/etim-proposed.toml
+/truth/*.jsonl
+/truth/pilot/
+/truth/pilot.toml
+/truth/changed/
+/truth/synthetic*/
+/truth/train-synthetic/
+/truth/seen.toml
+/truth/rejected.toml
+/truth/corrected.toml
+/truth/strata-check.toml
+/truth/trial.toml
+/truth/COLLECTION.md

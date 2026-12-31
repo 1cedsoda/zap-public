@@ -1,0 +1,30 @@
+%TF.GenerationSoftware,ZapDesigner,zap,0.0.0*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%TF.Part,Single*%
+%FSLAX46Y46*%
+G04 Layer mask_bottom*
+%MOMM*%
+%LPD*%
+G01*
+G04 Aperture list*
+%TA.AperFunction,ComponentPad*%
+%ADD10R,1.8X1.8*%
+%ADD11C,1.8*%
+%ADD12O,2.2X1.1*%
+%ADD13O,1.9X1.1*%
+%TD.AperFunction*%
+D10*
+X46190000Y33000000D03*
+D11*
+X48730000Y33000000D03*
+X51270000Y33000000D03*
+X53810000Y33000000D03*
+D12*
+X8105000Y24320000D03*
+X8105000Y15680000D03*
+D13*
+X3925000Y24320000D03*
+X3925000Y15680000D03*
+M02*

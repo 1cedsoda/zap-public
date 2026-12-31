@@ -1,0 +1,28 @@
+(kicad_sch (version 20231120) (generator "eeschema") (uuid "child-uuid") (paper "A4")
+  (lib_symbols
+    (symbol "Device:R" (property "Reference" "R") (property "Value" "R")
+      (symbol "R_1_1"
+        (pin passive line (at 0 3.81 270) (length 1.27) (name "~") (number "1"))
+        (pin passive line (at 0 -3.81 90) (length 1.27) (name "~") (number "2"))))
+    (symbol "Amp:Buf" (property "Reference" "U") (property "Value" "Buf")
+      (symbol "Buf_1_1"
+        (pin input line (at -5.08 0 0) (length 2.54) (name "IN") (number "1"))
+        (pin output line (at 5.08 0 180) (length 2.54) (name "OUT") (number "2"))
+        (pin power_in line (at 0 5.08 270) (length 2.54) hide (name "VCC") (number "3"))
+        (pin power_in line (at 0 -5.08 90) (length 2.54) (name "GND") (number "4")))))
+  (symbol (lib_id "Device:R") (at 30.48 30.48 90) (unit 1) (uuid "rc")
+    (property "Reference" "R?") (property "Value" "1k")
+    (instances (project "demo"
+      (path "/root-uuid/sheet-a" (reference "R2") (unit 1))
+      (path "/root-uuid/sheet-b" (reference "R3") (unit 1)))))
+  (symbol (lib_id "Amp:Buf") (at 50.8 30.48 0) (unit 1) (uuid "uc")
+    (property "Reference" "U?") (property "Value" "Buf")
+    (instances (project "demo"
+      (path "/root-uuid/sheet-a" (reference "U1") (unit 1))
+      (path "/root-uuid/sheet-b" (reference "U2") (unit 1)))))
+  (hierarchical_label "IN" (shape input) (at 20 30.48 180))
+  (wire (pts (xy 20 30.48) (xy 26.67 30.48)))
+  (wire (pts (xy 34.29 30.48) (xy 45.72 30.48)))
+  (global_label "OUT" (shape output) (at 60 30.48 0))
+  (wire (pts (xy 55.88 30.48) (xy 60 30.48)))
+  (no_connect (at 50.8 35.56)))

@@ -1,0 +1,27 @@
+{
+  "manufacturerPartNumberSearchReturn": {
+    "numberOfResults": 1,
+    "products": [
+      {
+        "sku": "1234567",
+        "displayName": "ACME - ZX100-3.3 - LDO, 3.3V",
+        "productStatus": "STOCKED",
+        "releaseStatusCode": 4,
+        "brandName": "Acme Semi",
+        "translatedManufacturerPartNumber": "ZX100-3.3",
+        "translatedMinimumOrderQuality": 5,
+        "orderMultiples": "5",
+        "packageName": "Cut Tape",
+        "productURL": "https://uk.farnell.com/1234567",
+        "datasheets": [ { "type": "T", "description": "Data Sheet", "url": "https://example.com/zx100.pdf" } ],
+        "prices": [ { "from": 5, "to": 99, "cost": 0.4 }, { "from": 100, "to": 1000000000, "cost": 0.3 } ],
+        "attributes": [ { "attributeLabel": " Operating Temperature Max", "attributeUnit": "°C", "attributeValue": "125" }, { "attributeLabel": " Series", "attributeValue": "ZX100" } ],
+        "stock": {
+          "level": 518, "leastLeadTime": 63, "status": 1,
+          "regionalBreakdown": [ { "level": 40, "warehouse": "Liege" }, { "level": 478, "warehouse": "UK" } ],
+          "nominatedWarehouseDetails": null
+        }
+      }
+    ]
+  }
+}

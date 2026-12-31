@@ -1,0 +1,76 @@
+# `[ratchet]`: the accepted numbers in per cent (set, what the extractors were told, metric). `zs-eval check`
+# fails below them. Raise them when a change makes them better; lowering one needs a reason in the commit.
+# Precision is held apart from coverage: reading more must not be paid for with wrong answers.
+# `[goal]`: what held_out should reach. The check reports the distance and does not fail.
+# Sets and metrics: README.md.
+#
+# Gold is held at what was measured. The other numbers have half a point of slack, since up to 2 % of their
+# documents may be missing (a dead link) without the gate being skipped, and precision one point, where one
+# document can be that much.
+#
+# 2026-12-26, after the merge of V2 (outlines): `package` compares outlines, the old rule is `package_family`.
+# Later that day the pin and package rules were tuned on dev (README.md, last section) and the numbers raised.
+# `pitch` went from 56.6 to 45.9 % (dev_raw) and 46.5 to 35.8 % (held_out) because a name that means outlines of
+# several pitches (TSSOP, QFN, LQFP) no longer yields its usual one.
+
+[ratchet.gold.count]
+pins = 98.7
+package = 100.0
+pitch = 100.0
+values = 100.0
+
+[ratchet.gold.package]
+pins = 92.2
+package = 90.0
+pitch = 93.5
+values = 100.0
+
+[ratchet.dev_raw.count]
+pins = 74.9
+pinouts = 53.1
+package = 78.6
+package_family = 83.8
+pitch = 71.6
+"pins.precision" = 90.6
+"pinouts.precision" = 66.6
+"package.precision" = 83.7
+"pitch.precision" = 94.3
+"class:pins" = 71.2
+"class:pinouts" = 49.9
+"pinouts.standing" = 83.8
+"pinouts.standing.precision" = 71.1
+[ratchet.dev_raw.package]
+pins = 71.1
+
+[ratchet.held_out.count]
+pins = 48.0
+pinouts = 45.9
+package = 69.8
+package_family = 74.6
+pitch = 69.9
+"pins.precision" = 87.0
+"pinouts.precision" = 59.3
+"package.precision" = 79.1
+"pitch.precision" = 93.1
+"class:pins" = 51.4
+"class:pinouts" = 41.6
+"pinouts.standing" = 81.1
+"pinouts.standing.precision" = 65.8
+[ratchet.held_out.package]
+pins = 42.3
+
+[ratchet.values_dev_raw.package]
+values = 57.6
+"values.precision" = 94.1
+
+# Coverage per class of part, so that no class can be left behind; precision over all answers. The label
+# noise bounds what can be reached: about one pinout label in six is unusable.
+[goal.held_out.count]
+"class:pins" = 80.0
+"class:pinouts" = 65.0
+"class:package" = 85.0
+"class:pitch" = 80.0
+"pins.precision" = 97.0
+"pinouts.precision" = 90.0
+"package.precision" = 95.0
+"pitch.precision" = 95.0

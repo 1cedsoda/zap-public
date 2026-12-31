@@ -1,0 +1,32 @@
+[package]
+name = "zs-eval"
+description = "Extraction measured against the gold and the silver set: document cache, split, scores, thresholds."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64.workspace = true
+chrono.workspace = true
+clap.workspace = true
+encoding_rs = "0.8.44"
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+ureq.workspace = true
+url = "2.5.9"
+zs-connect.workspace = true
+zs-extract.workspace = true
+zs-identity.workspace = true
+zs-model.workspace = true
+zs-overlap.workspace = true
+zs-schema.workspace = true
+zs-sexpr.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

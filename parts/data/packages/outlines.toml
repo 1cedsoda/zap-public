@@ -1,0 +1,1116 @@
+# Known package outlines and the names that mean them. Compiled into `zs-identity` (`outline.rs`) and
+# validated by its tests.
+#
+# An `[[outline]]` block is one drawing with its members (terminal counts, sizes). Dimensions are millimetres:
+#   body       [across, along]: across the lead rows (or between the two end terminals), then along them
+#   lead_span  lead tip to lead tip across the body; the body itself for no-lead packages
+#   ep         nominal exposed pad [across, along]. Its size differs by maker and is not part of the identity
+#   count      the number names carry after the word, where that is not `n` (`SOT-223-3` has four lands)
+#   n          lands: leads plus a tab, without an exposed pad
+#   label      the readable name, where the generated one (word, count, then body, pitch) would mislead
+# Members are listed in the order a plain name prefers them.
+#
+# `source` says where each number comes from:
+#   kicad      kicad-footprints, the dimensions in the names of the footprint files (checkout of 2026-12)
+#   librepcb   LibrePCB_Base.lplib, the dimensions its package descriptions quote from the standard
+#   nominal    the value this repository's generator was calibrated with; the standard itself not re-read
+#
+# An `[[alias]]` maps a name word to outlines, one to many. `outlines` are what the plain word can mean, the
+# default first; `stated` are drawings of that word only a stated dimension or an exposed pad selects. Chips and
+# two-lead diodes need no alias: their names are the labels.
+
+# --- Two terminals -----------------------------------------------------------------------------------
+
+[[outline]]
+id = "chip"
+family = "chip"
+standard = "EIA chip sizes (IEC 60115-8, IEC 60384)"
+numbering = "row"
+source = { body = "kicad (metric code of R_*, C_*)", lead_span = "equal to the body length" }
+members = [
+  { n = 2, label = "01005", body = [0.4, 0.2] },
+  { n = 2, label = "0201", body = [0.6, 0.3] },
+  { n = 2, label = "0402", body = [1.0, 0.5] },
+  { n = 2, label = "0603", body = [1.6, 0.8] },
+  { n = 2, label = "0805", body = [2.0, 1.25] },
+  { n = 2, label = "1206", body = [3.2, 1.6] },
+  { n = 2, label = "1210", body = [3.2, 2.5] },
+  { n = 2, label = "1812", body = [4.5, 3.2] },
+  { n = 2, label = "2010", body = [5.0, 2.5] },
+  { n = 2, label = "2512", body = [6.3, 3.2] },
+]
+
+[[outline]]
+id = "crystal"
+family = "crystal"
+word = "XTAL"
+standard = "SMD ceramic crystals by body size code"
+numbering = "ccw"
+source = { body = "kicad", lead_span = "equal to the body length" }
+members = [
+  { n = 2, body = [2.0, 1.2], numbering = "row" },
+  { n = 2, body = [3.2, 1.5], numbering = "row" },
+  { n = 2, body = [5.0, 3.2], numbering = "row" },
+  { n = 2, body = [7.0, 5.0], numbering = "row" },
+  { n = 4, body = [3.2, 2.5] },
+  { n = 4, body = [2.0, 1.6] },
+  { n = 4, body = [2.5, 2.0] },
+  { n = 4, body = [5.0, 3.2] },
+  { n = 4, body = [7.0, 5.0] },
+]
+
+[[outline]]
+id = "sod"
+family = "sod"
+numbering = "cathode1"
+source = { body = "librepcb (SOD-123, SOD-323), nominal", lead_span = "librepcb (3.65, 2.5), nominal (3.5, 1.6)" }
+members = [
+  { n = 2, label = "SOD-123", body = [2.7, 1.6], lead_span = 3.7 },
+  { n = 2, label = "SOD-123F", body = [2.6, 1.6], lead_span = 3.5 },
+  { n = 2, label = "SOD-323", body = [1.7, 1.25], lead_span = 2.5 },
+  { n = 2, label = "SOD-523", body = [1.2, 0.8], lead_span = 1.6 },
+]
+
+[[outline]]
+id = "do-214"
+family = "molded-diode"
+standard = "JEDEC DO-214"
+numbering = "cathode1"
+source = { body = "nominal; width librepcb", lead_span = "librepcb" }
+members = [
+  { n = 2, label = "SMA", standard = "JEDEC DO-214AC", body = [4.3, 2.6], lead_span = 5.2 },
+  { n = 2, label = "SMB", standard = "JEDEC DO-214AA", body = [4.3, 3.6], lead_span = 5.4 },
+  { n = 2, label = "SMC", standard = "JEDEC DO-214AB", body = [6.9, 5.9], lead_span = 7.95 },
+]
+
+# Diodes with flat leads beside the body, not bent under it. The middle of the drawing's limits.
+[[outline]]
+id = "do-221"
+family = "sod"
+numbering = "cathode1"
+source = { body = "MDD datasheets M1F-M7F and SS32BF-SS320BF, Rev:2024A2, page 1 (LCSC C64872, C64883)", lead_span = "the same drawings: 4.40-4.90 and 5.10-5.50 mm" }
+members = [
+  { n = 2, label = "SMAF", standard = "JEDEC DO-221AC", body = [3.5, 2.55], lead_span = 4.65 },
+  { n = 2, label = "SMBF", body = [4.3, 3.6], lead_span = 5.3 },
+]
+
+# --- Small transistor outlines -----------------------------------------------------------------------
+
+[[outline]]
+id = "to-236"
+family = "sot"
+word = "SOT-23"
+standard = "JEDEC TO-236"
+numbering = "ccw"
+source = { body = "librepcb", pitch = "librepcb", lead_span = "nominal (librepcb rounds to 2.3)" }
+members = [{ n = 3, body = [1.3, 2.9], pitch = 0.95, lead_span = 2.37 }]
+
+[[outline]]
+id = "mo-178"
+family = "sot"
+word = "SOT-23"
+standard = "JEDEC MO-178"
+numbering = "ccw"
+source = { body = "librepcb", pitch = "librepcb; eight leads kicad", lead_span = "librepcb" }
+members = [
+  { n = 3, label = "SOT-23-3_MO-178", body = [1.6, 2.9], pitch = 0.95, lead_span = 2.8 },
+  { n = 5, body = [1.6, 2.9], pitch = 0.95, lead_span = 2.8 },
+  { n = 6, body = [1.6, 2.9], pitch = 0.95, lead_span = 2.8 },
+  { n = 8, body = [1.6, 2.9], pitch = 0.65, lead_span = 2.8 },
+]
+
+[[outline]]
+id = "sc-70"
+family = "sot"
+word = "SC-70"
+standard = "JEITA SC-70, SC-88A, SC-88 (JEDEC MO-203)"
+numbering = "ccw"
+source = { body = "librepcb", pitch = "librepcb", lead_span = "librepcb" }
+members = [
+  { n = 3, body = [1.25, 2.0], pitch = 0.65, lead_span = 2.1 },
+  { n = 5, body = [1.25, 2.0], pitch = 0.65, lead_span = 2.1 },
+  { n = 6, body = [1.25, 2.0], pitch = 0.65, lead_span = 2.1 },
+]
+
+[[outline]]
+id = "sot-523"
+family = "sot-flat"
+word = "SOT-523"
+numbering = "ccw"
+source = { body = "nominal", pitch = "kicad (pads)", lead_span = "nominal" }
+members = [{ n = 3, body = [0.8, 1.6], pitch = 0.5, lead_span = 1.6 }]
+
+[[outline]]
+id = "sot-723"
+family = "sot-flat"
+word = "SOT-723"
+numbering = "ccw"
+source = { body = "nominal", pitch = "kicad (pads)", lead_span = "nominal" }
+members = [{ n = 3, body = [0.8, 1.2], pitch = 0.4, lead_span = 1.2 }]
+
+[[outline]]
+id = "sot-563"
+family = "sot-flat"
+word = "SOT-563"
+standard = "JEDEC MO-293"
+numbering = "ccw"
+source = { body = "nominal", pitch = "kicad (pads)", lead_span = "nominal" }
+members = [
+  { n = 6, body = [1.2, 1.6], pitch = 0.5, lead_span = 1.6 },
+  { n = 5, label = "SOT-553-5", body = [1.2, 1.6], pitch = 0.5, lead_span = 1.6 },
+]
+
+[[outline]]
+id = "to-261"
+family = "sot-tab"
+word = "SOT-223"
+standard = "JEDEC TO-261AA"
+source = { body = "librepcb", pitch = "librepcb", lead_span = "librepcb", numbering = "kicad (SOT-223, SOT-223-3_TabPin2)" }
+members = [
+  { n = 4, body = [3.5, 6.5], pitch = 2.3, lead_span = 7.0, numbering = "tab4" },
+  { n = 4, count = 3, body = [3.5, 6.5], pitch = 2.3, lead_span = 7.0, numbering = "tab2" },
+]
+
+[[outline]]
+id = "to-243"
+family = "sot-89"
+word = "SOT-89"
+standard = "JEDEC TO-243AA"
+numbering = "tab2"
+source = { body = "librepcb (2.45 rounded)", pitch = "librepcb", lead_span = "librepcb; five leads nominal" }
+members = [
+  { n = 3, body = [2.5, 4.5], pitch = 1.5, lead_span = 4.1 },
+  { n = 5, body = [2.5, 4.5], pitch = 1.5, lead_span = 4.35 },
+]
+
+[[outline]]
+id = "to-252"
+family = "power-tab"
+word = "TO-252"
+standard = "JEDEC TO-252 (DPAK)"
+source = { body = "nominal", pitch = "kicad (pads)", lead_span = "nominal", numbering = "kicad (_TabPin2, _TabPin4)" }
+members = [
+  { n = 4, count = 3, body = [6.1, 6.5], pitch = 2.28, lead_span = 9.9, numbering = "tab2" },
+  { n = 4, count = 3, label = "TO-252-3_TabPin4", body = [6.1, 6.5], pitch = 2.28, lead_span = 9.9, numbering = "tab4" },
+  { n = 3, count = 2, body = [6.1, 6.5], pitch = 2.28, lead_span = 9.9, numbering = "tab2" },
+]
+
+[[outline]]
+id = "to-263"
+family = "power-tab"
+word = "TO-263"
+standard = "JEDEC TO-263 (D2PAK)"
+source = { body = "nominal", pitch = "kicad (pads)", lead_span = "nominal", numbering = "kicad (_TabPin2, _TabPin4)" }
+members = [
+  { n = 4, count = 3, body = [9.25, 10.0], pitch = 2.54, lead_span = 14.95, numbering = "tab2" },
+  { n = 4, count = 3, label = "TO-263-3_TabPin4", body = [9.25, 10.0], pitch = 2.54, lead_span = 14.95, numbering = "tab4" },
+  { n = 3, count = 2, body = [9.25, 10.0], pitch = 2.54, lead_span = 14.95, numbering = "tab2" },
+]
+
+# --- Small outline, two rows of gull-wing leads ------------------------------------------------------
+
+[[outline]]
+id = "ms-012"
+family = "so"
+word = "SOIC"
+standard = "JEDEC MS-012"
+numbering = "ccw"
+pitch = 1.27
+lead_span = 6.0
+source = { body = "librepcb", pitch = "librepcb", lead_span = "librepcb" }
+members = [
+  { n = 8, body = [3.9, 4.9] },
+  { n = 14, body = [3.9, 8.65] },
+  { n = 16, body = [3.9, 9.9] },
+]
+
+[[outline]]
+id = "ms-012-ep"
+family = "so"
+word = "SOIC"
+standard = "JEDEC MS-012 BA"
+numbering = "ccw"
+pitch = 1.27
+lead_span = 6.0
+source = { body = "librepcb", pitch = "librepcb", lead_span = "librepcb", ep = "nominal; kicad lists 2.29 x 3 to 2.41 x 3.81" }
+members = [{ n = 8, body = [3.9, 4.9], ep = [2.4, 3.1] }]
+
+[[outline]]
+id = "ms-013"
+family = "so"
+word = "SOIC"
+standard = "JEDEC MS-013"
+numbering = "ccw"
+pitch = 1.27
+lead_span = 10.3
+source = { body = "kicad (SOIC-*W)", pitch = "kicad", lead_span = "nominal" }
+members = [
+  { n = 8, body = [7.5, 5.85] },
+  { n = 14, body = [7.5, 9.0] },
+  { n = 16, body = [7.5, 10.3] },
+  { n = 18, body = [7.5, 11.6] },
+  { n = 20, body = [7.5, 12.8] },
+  { n = 24, body = [7.5, 15.4] },
+  { n = 28, body = [7.5, 17.9] },
+]
+
+[[outline]]
+id = "ed-7311"
+family = "so"
+word = "SOIC"
+standard = "JEITA ED-7311-19 (208 mil)"
+numbering = "ccw"
+pitch = 1.27
+lead_span = 7.9
+source = { body = "kicad", pitch = "kicad", lead_span = "nominal" }
+members = [
+  { n = 8, body = [5.3, 5.3] },
+  { n = 14, body = [5.3, 10.2] },
+  { n = 16, body = [5.3, 10.2] },
+  { n = 20, body = [5.3, 12.6] },
+  { n = 24, body = [5.3, 15.0] },
+]
+
+[[outline]]
+id = "so-p1"
+family = "so"
+word = "SOIC"
+numbering = "ccw"
+pitch = 1.0
+lead_span = 6.0
+source = { body = "kicad (SOIC-10)", pitch = "kicad", lead_span = "nominal, as MS-012" }
+members = [{ n = 10, body = [3.9, 4.9] }]
+
+[[outline]]
+id = "mo-153"
+family = "so"
+word = "TSSOP"
+standard = "JEDEC MO-153 (4.4 mm body)"
+numbering = "ccw"
+lead_span = 6.4
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb" }
+members = [
+  { n = 8, body = [4.4, 3], pitch = 0.65 },
+  { n = 14, body = [4.4, 5], pitch = 0.65 },
+  { n = 14, body = [4.4, 3.6], pitch = 0.4 },
+  { n = 16, body = [4.4, 5], pitch = 0.65 },
+  { n = 16, body = [4.4, 3.6], pitch = 0.4 },
+  { n = 20, body = [4.4, 6.5], pitch = 0.65 },
+  { n = 20, body = [4.4, 5], pitch = 0.5 },
+  { n = 20, body = [4.4, 5], pitch = 0.4 },
+  { n = 24, body = [4.4, 7.8], pitch = 0.65 },
+  { n = 24, body = [4.4, 6.5], pitch = 0.5 },
+  { n = 24, body = [4.4, 5], pitch = 0.4 },
+  { n = 28, body = [4.4, 9.7], pitch = 0.65 },
+  { n = 28, body = [4.4, 7.8], pitch = 0.5 },
+  { n = 30, body = [4.4, 7.8], pitch = 0.5 },
+  { n = 32, body = [4.4, 6.5], pitch = 0.4 },
+  { n = 36, body = [4.4, 9.7], pitch = 0.5 },
+  { n = 36, body = [4.4, 7.8], pitch = 0.4 },
+  { n = 38, body = [4.4, 9.7], pitch = 0.5 },
+  { n = 44, body = [4.4, 11], pitch = 0.5 },
+  { n = 44, body = [4.4, 11.2], pitch = 0.5 },
+  { n = 48, body = [4.4, 9.7], pitch = 0.4 },
+  { n = 50, body = [4.4, 12.5], pitch = 0.5 },
+  { n = 56, body = [4.4, 11.3], pitch = 0.4 },
+]
+
+[[outline]]
+id = "mo-153-6.1"
+family = "so"
+word = "TSSOP"
+standard = "JEDEC MO-153 (6.1 mm body)"
+numbering = "ccw"
+lead_span = 8.1
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb" }
+members = [
+  { n = 24, body = [6.1, 7.8], pitch = 0.65 },
+  { n = 28, body = [6.1, 9.7], pitch = 0.65 },
+  { n = 28, body = [6.1, 7.8], pitch = 0.5 },
+  { n = 30, body = [6.1, 9.7], pitch = 0.65 },
+  { n = 32, body = [6.1, 11], pitch = 0.65 },
+  { n = 36, body = [6.1, 12.5], pitch = 0.65 },
+  { n = 36, body = [6.1, 9.7], pitch = 0.5 },
+  { n = 36, body = [6.1, 7.8], pitch = 0.4 },
+  { n = 38, body = [6.1, 12.5], pitch = 0.65 },
+  { n = 40, body = [6.1, 14], pitch = 0.65 },
+  { n = 40, body = [6.1, 11], pitch = 0.5 },
+  { n = 44, body = [6.1, 11], pitch = 0.5 },
+  { n = 48, body = [6.1, 12.5], pitch = 0.5 },
+  { n = 48, body = [6.1, 9.7], pitch = 0.4 },
+  { n = 52, body = [6.1, 11], pitch = 0.4 },
+  { n = 56, body = [6.1, 14], pitch = 0.5 },
+  { n = 56, body = [6.1, 12.5], pitch = 0.4 },
+  { n = 64, body = [6.1, 17], pitch = 0.5 },
+  { n = 64, body = [6.1, 14], pitch = 0.4 },
+  { n = 80, body = [6.1, 17], pitch = 0.4 },
+  { n = 100, body = [6.1, 20.8], pitch = 0.4 },
+]
+
+[[outline]]
+id = "mo-153-8"
+family = "so"
+word = "TSSOP"
+standard = "JEDEC MO-153 (8 mm body)"
+numbering = "ccw"
+lead_span = 10.0
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb" }
+members = [
+  { n = 28, body = [8, 9.7], pitch = 0.65 },
+  { n = 32, body = [8, 11], pitch = 0.65 },
+  { n = 36, body = [8, 12.5], pitch = 0.65 },
+  { n = 36, body = [8, 9.7], pitch = 0.5 },
+  { n = 40, body = [8, 14], pitch = 0.65 },
+  { n = 40, body = [8, 11], pitch = 0.5 },
+  { n = 48, body = [8, 12.5], pitch = 0.5 },
+  { n = 48, body = [8, 9.7], pitch = 0.4 },
+  { n = 52, body = [8, 11], pitch = 0.4 },
+  { n = 56, body = [8, 14], pitch = 0.5 },
+  { n = 56, body = [8, 12.5], pitch = 0.4 },
+  { n = 60, body = [8, 12.5], pitch = 0.4 },
+  { n = 64, body = [8, 14], pitch = 0.4 },
+  { n = 68, body = [8, 14], pitch = 0.4 },
+]
+
+[[outline]]
+id = "mo-153-ep"
+family = "so"
+word = "HTSSOP"
+standard = "JEDEC MO-153 with exposed pad"
+numbering = "ccw"
+lead_span = 6.4
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb", ep = "kicad (median)" }
+members = [
+  { n = 16, body = [4.4, 5], pitch = 0.65, ep = [3.4, 5] },
+  { n = 20, body = [4.4, 6.5], pitch = 0.65, ep = [3.4, 6.5] },
+  { n = 24, body = [4.4, 7.8], pitch = 0.65, ep = [3.4, 7.8] },
+  { n = 28, body = [4.4, 9.7], pitch = 0.65, ep = [3.05, 7.56] },
+  { n = 38, body = [4.4, 9.7], pitch = 0.5, ep = [2.74, 4.75] },
+]
+
+[[outline]]
+id = "mo-153-6.1-ep"
+family = "so"
+word = "HTSSOP"
+standard = "JEDEC MO-153 (6.1 mm body) with exposed pad"
+numbering = "ccw"
+lead_span = 8.1
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb", ep = "kicad (median)" }
+members = [
+  { n = 32, body = [6.1, 11], pitch = 0.65, ep = [5.2, 11] },
+  { n = 38, body = [6.1, 12.5], pitch = 0.65, ep = [5.2, 12.5] },
+  { n = 44, body = [6.1, 14], pitch = 0.635, ep = [5.2, 14] },
+  { n = 56, body = [6.1, 14], pitch = 0.5, ep = [3.61, 6.35] },
+]
+
+[[outline]]
+id = "mo-187"
+family = "so"
+word = "MSOP"
+standard = "JEDEC MO-187"
+numbering = "ccw"
+lead_span = 4.9
+source = { body = "kicad", pitch = "kicad", lead_span = "nominal" }
+members = [
+  { n = 8, body = [3.0, 3.0], pitch = 0.65 },
+  { n = 10, body = [3.0, 3.0], pitch = 0.5 },
+  { n = 12, body = [3.0, 4.04], pitch = 0.65 },
+  { n = 16, body = [3.0, 4.04], pitch = 0.5 },
+]
+
+[[outline]]
+id = "mo-187-ep"
+family = "so"
+word = "MSOP"
+standard = "JEDEC MO-187 with exposed pad"
+numbering = "ccw"
+lead_span = 4.9
+source = { body = "kicad", pitch = "kicad", lead_span = "nominal", ep = "nominal (8, 10); kicad" }
+members = [
+  { n = 8, body = [3.0, 3.0], pitch = 0.65, ep = [1.7, 1.87] },
+  { n = 10, body = [3.0, 3.0], pitch = 0.5, ep = [1.7, 1.87] },
+  { n = 12, body = [3.0, 4.04], pitch = 0.65, ep = [1.65, 2.85] },
+  { n = 16, body = [3.0, 4.04], pitch = 0.5, ep = [1.65, 2.85] },
+]
+
+[[outline]]
+id = "mo-187-ca"
+family = "so"
+word = "VSSOP"
+standard = "JEDEC MO-187 (2.3 mm body)"
+numbering = "ccw"
+lead_span = 3.1
+source = { body = "kicad", pitch = "kicad", lead_span = "nominal" }
+members = [{ n = 8, label = "VSSOP-8_2.3x2mm", body = [2.3, 2.0], pitch = 0.5 }]
+
+[[outline]]
+id = "mo-150"
+family = "so"
+word = "SSOP"
+standard = "JEDEC MO-150 (5.3 mm body)"
+numbering = "ccw"
+lead_span = 7.8
+pitch = 0.65
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb" }
+members = [
+  { n = 8, body = [5.3, 3.0] },
+  { n = 14, body = [5.3, 6.2] },
+  { n = 16, body = [5.3, 6.2] },
+  { n = 20, body = [5.3, 7.2] },
+  { n = 24, body = [5.3, 8.2] },
+  { n = 28, body = [5.3, 10.2] },
+  { n = 44, body = [5.3, 12.8], pitch = 0.5 },
+  { n = 48, body = [5.3, 12.8], pitch = 0.5 },
+]
+
+[[outline]]
+id = "ssop-4.4"
+family = "so"
+word = "SSOP"
+standard = "SSOP with 4.4 mm body"
+numbering = "ccw"
+lead_span = 6.4
+pitch = 0.65
+source = { body = "kicad", pitch = "kicad", lead_span = "librepcb (MO-152)" }
+members = [
+  { n = 16, body = [4.4, 5.2] },
+  { n = 18, body = [4.4, 6.5] },
+]
+
+[[outline]]
+id = "mo-137"
+family = "so"
+word = "SSOP"
+standard = "JEDEC MO-137 (150 mil, QSOP)"
+numbering = "ccw"
+lead_span = 6.0
+pitch = 0.635
+source = { body = "kicad", pitch = "kicad", lead_span = "nominal" }
+members = [
+  { n = 16, body = [3.9, 4.9] },
+  { n = 20, body = [3.9, 8.7] },
+  { n = 24, body = [3.9, 8.7] },
+  { n = 28, body = [3.9, 9.9] },
+]
+
+[[outline]]
+id = "mo-118"
+family = "so"
+word = "SSOP"
+standard = "JEDEC MO-118 (300 mil)"
+numbering = "ccw"
+lead_span = 10.3
+pitch = 0.635
+source = { body = "kicad", pitch = "kicad", lead_span = "nominal" }
+members = [
+  { n = 48, body = [7.5, 15.9] },
+  { n = 56, body = [7.5, 18.5] },
+]
+
+# --- No-lead and quad flat ---------------------------------------------------------------------------
+
+[[outline]]
+id = "son-ep"
+family = "son"
+word = "DFN"
+standard = "JEDEC MO-229"
+numbering = "ccw"
+source = { body = "kicad", pitch = "kicad", lead_span = "equal to the body width", ep = "kicad (median)" }
+members = [
+  { n = 4, body = [1, 1], pitch = 0.65, ep = [0.48, 0.48] },
+  { n = 6, body = [2, 2], pitch = 0.65, ep = [1, 1.6] },
+  { n = 6, body = [2, 2], pitch = 0.5, ep = [0.61, 1.42] },
+  { n = 6, body = [1.2, 1.2], pitch = 0.4, ep = [0.3, 0.94] },
+  { n = 6, body = [2, 1.6], pitch = 0.5, ep = [1.15, 1.3] },
+  { n = 6, body = [2, 1.8], pitch = 0.5, ep = [1.2, 1.6] },
+  { n = 6, body = [2.5, 2.5], pitch = 0.65, ep = [1.3, 2] },
+  { n = 6, body = [3, 2], pitch = 0.5, ep = [1.65, 1.35] },
+  { n = 6, body = [3, 3], pitch = 1, ep = [1.5, 2.4] },
+  { n = 6, body = [3, 3], pitch = 0.95, ep = [1.7, 2.6] },
+  { n = 8, body = [3, 3], pitch = 0.65, ep = [1.55, 2.25] },
+  { n = 8, body = [2, 2], pitch = 0.5, ep = [0.9, 1.55] },
+  { n = 8, body = [3, 2], pitch = 0.5, ep = [1.4, 1.45] },
+  { n = 8, body = [3, 3], pitch = 0.5, ep = [1.66, 2.38] },
+  { n = 8, body = [4, 4], pitch = 0.8, ep = [2.39, 3.24] },
+  { n = 8, body = [6, 5], pitch = 1.27, ep = [3.4, 4] },
+  { n = 8, body = [1.5, 1.5], pitch = 0.4, ep = [0.7, 1.2] },
+  { n = 8, body = [2, 2], pitch = 0.45, ep = [0.64, 1.37] },
+  { n = 8, body = [2, 2.2], pitch = 0.5, ep = [0.8, 0.54] },
+  { n = 8, body = [2, 3], pitch = 0.5, ep = [0.61, 2.2] },
+  { n = 8, body = [3, 2], pitch = 0.45, ep = [1.66, 1.36] },
+  { n = 8, body = [4, 3], pitch = 0.65, ep = [2.4, 1.8] },
+  { n = 8, body = [8, 6], pitch = 1.27, ep = [6, 4.8] },
+  { n = 10, body = [3, 3], pitch = 0.5, ep = [1.65, 2.5] },
+  { n = 10, body = [2, 3], pitch = 0.5, ep = [0.64, 2] },
+  { n = 10, body = [2.6, 2.6], pitch = 0.5, ep = [1.3, 2.2] },
+  { n = 12, body = [3, 3], pitch = 0.5, ep = [1.6, 2.5] },
+  { n = 12, body = [3, 3], pitch = 0.45, ep = [1.65, 2.38] },
+  { n = 12, body = [2, 3], pitch = 0.45, ep = [0.64, 2.4] },
+  { n = 12, body = [3, 3], pitch = 0.4, ep = [1.7, 2.45] },
+  { n = 12, body = [3, 4], pitch = 0.5, ep = [1.7, 3.3] },
+  { n = 12, body = [4, 4], pitch = 0.65, ep = [2.64, 3.54] },
+  { n = 12, body = [4, 4], pitch = 0.5, ep = [2.66, 3.38] },
+  { n = 14, body = [3, 3], pitch = 0.4, ep = [1.78, 2.35] },
+  { n = 14, body = [3, 4], pitch = 0.5, ep = [1.7, 3.3] },
+  { n = 14, body = [3, 4.5], pitch = 0.65, ep = [1.65, 4.25] },
+  { n = 16, body = [3, 4], pitch = 0.45, ep = [1.7, 3.3] },
+  { n = 16, body = [3, 5], pitch = 0.5, ep = [1.66, 4.4] },
+  { n = 16, body = [4, 5], pitch = 0.5, ep = [2.44, 4.34] },
+  { n = 16, body = [5, 5], pitch = 0.5, ep = [3.46, 4] },
+  { n = 18, body = [3, 5], pitch = 0.5, ep = [1.66, 4.4] },
+  { n = 18, body = [4, 5], pitch = 0.5, ep = [2.44, 4.34] },
+  { n = 20, body = [5, 6], pitch = 0.5, ep = [3.24, 4.24] },
+  { n = 22, body = [5, 6], pitch = 0.5, ep = [3.14, 4.3] },
+  { n = 24, body = [4, 7], pitch = 0.5, ep = [2.64, 6.44] },
+  { n = 32, body = [4, 7], pitch = 0.4, ep = [2.64, 6.44] },
+  { n = 44, body = [5, 8.9], pitch = 0.4, ep = [3.7, 8.4] },
+]
+
+[[outline]]
+id = "son"
+family = "son"
+word = "DFN"
+standard = "JEDEC MO-229"
+numbering = "ccw"
+source = { body = "kicad", pitch = "kicad", lead_span = "equal to the body width" }
+members = [
+  { n = 4, body = [5, 7], pitch = 5.08 },
+  { n = 6, body = [1.3, 1.2], pitch = 0.4 },
+  { n = 6, body = [1.6, 1.3], pitch = 0.4 },
+  { n = 8, body = [1.4, 1.6], pitch = 0.4 },
+  { n = 8, body = [2, 2], pitch = 0.5 },
+  { n = 9, body = [1, 3.8], pitch = 0.5 },
+  { n = 10, body = [1.35, 2.6], pitch = 0.5 },
+  { n = 10, body = [2, 2], pitch = 0.4 },
+  { n = 12, body = [2, 3], pitch = 0.5 },
+  { n = 14, body = [1.35, 3.5], pitch = 0.5 },
+]
+
+[[outline]]
+id = "qfn-ep"
+family = "qfn"
+word = "QFN"
+standard = "JEDEC MO-220"
+numbering = "ccw"
+source = { body = "kicad", pitch = "kicad", lead_span = "equal to the body width", ep = "kicad (median)" }
+members = [
+  { n = 8, body = [6, 5], pitch = 1.27, ep = [3.4, 4.2] },
+  { n = 12, body = [3, 3], pitch = 0.5, ep = [1.6, 1.6] },
+  { n = 12, body = [2, 2], pitch = 0.4, ep = [1.1, 1.1] },
+  { n = 12, body = [4, 4], pitch = 0.8, ep = [2.1, 2.1] },
+  { n = 14, body = [2.5, 2.5], pitch = 0.5, ep = [1.45, 1.45] },
+  { n = 16, body = [3, 3], pitch = 0.5, ep = [1.675, 1.675] },
+  { n = 16, body = [4, 4], pitch = 0.65, ep = [2.5, 2.5] },
+  { n = 16, body = [4, 4], pitch = 0.5, ep = [2.45, 2.45] },
+  { n = 16, body = [1.8, 2.6], pitch = 0.4, ep = [0.7, 1.5] },
+  { n = 16, body = [3.5, 3.5], pitch = 0.5, ep = [2.14, 2.14] },
+  { n = 16, body = [5, 5], pitch = 0.8, ep = [2.7, 2.7] },
+  { n = 20, body = [4, 4], pitch = 0.5, ep = [2.7, 2.7] },
+  { n = 20, body = [3, 3], pitch = 0.4, ep = [1.7, 1.7] },
+  { n = 20, body = [3, 3], pitch = 0.45, ep = [1.55, 1.55] },
+  { n = 20, body = [3, 4], pitch = 0.5, ep = [1.6, 2.6] },
+  { n = 20, body = [5, 5], pitch = 0.65, ep = [3.15, 3.15] },
+  { n = 20, body = [2.5, 4.5], pitch = 0.5, ep = [1, 2.9] },
+  { n = 20, body = [3.5, 3.5], pitch = 0.5, ep = [2, 2] },
+  { n = 20, body = [4, 5], pitch = 0.5, ep = [2.65, 3.65] },
+  { n = 24, body = [4, 4], pitch = 0.5, ep = [2.6, 2.6] },
+  { n = 24, body = [5, 5], pitch = 0.65, ep = [3.25, 3.25] },
+  { n = 24, body = [3, 3], pitch = 0.4, ep = [1.9, 1.9] },
+  { n = 24, body = [4, 5], pitch = 0.5, ep = [2.65, 3.65] },
+  { n = 24, body = [3, 4], pitch = 0.4, ep = [1.65, 2.65] },
+  { n = 28, body = [4, 4], pitch = 0.4, ep = [2.35, 2.35] },
+  { n = 28, body = [5, 5], pitch = 0.5, ep = [3.25, 3.25] },
+  { n = 28, body = [4, 4], pitch = 0.45, ep = [2.4, 2.4] },
+  { n = 28, body = [4, 5], pitch = 0.5, ep = [2.55, 3.55] },
+  { n = 28, body = [6, 6], pitch = 0.65, ep = [4.25, 4.25] },
+  { n = 28, body = [3, 6], pitch = 0.5, ep = [1.7, 4.75] },
+  { n = 28, body = [3.5, 4.5], pitch = 0.4, ep = [2.1, 3.1] },
+  { n = 28, body = [3.5, 5.5], pitch = 0.5, ep = [2.05, 4.05] },
+  { n = 28, body = [5, 6], pitch = 0.5, ep = [3.65, 4.65] },
+  { n = 30, body = [2.5, 4.5], pitch = 0.4, ep = [1.2, 3.2] },
+  { n = 30, body = [4, 6], pitch = 0.5, ep = [1.8, 4.5] },
+  { n = 32, body = [5, 5], pitch = 0.5, ep = [3.3, 3.3] },
+  { n = 32, body = [4, 4], pitch = 0.4, ep = [2.8, 2.8] },
+  { n = 32, body = [7, 7], pitch = 0.65, ep = [4.7, 4.7] },
+  { n = 36, body = [6, 6], pitch = 0.5, ep = [3.9, 3.9] },
+  { n = 36, body = [5, 6], pitch = 0.5, ep = [3.6, 4.1] },
+  { n = 36, body = [4, 5], pitch = 0.4, ep = [2.7, 3.7] },
+  { n = 38, body = [5, 7], pitch = 0.5, ep = [3.15, 5.15] },
+  { n = 38, body = [4, 6], pitch = 0.4, ep = [2.65, 4.65] },
+  { n = 40, body = [5, 5], pitch = 0.4, ep = [3.6, 3.6] },
+  { n = 40, body = [6, 6], pitch = 0.5, ep = [4.1, 4.1] },
+  { n = 40, body = [6, 4], pitch = 0.4, ep = [4.7, 2.7] },
+  { n = 42, body = [3.5, 9], pitch = 0.5, ep = [2.05, 7.55] },
+  { n = 42, body = [5, 6], pitch = 0.4, ep = [3.7, 4.7] },
+  { n = 44, body = [7, 7], pitch = 0.5, ep = [5.15, 5.15] },
+  { n = 44, body = [8, 8], pitch = 0.65, ep = [6.45, 6.45] },
+  { n = 44, body = [9, 9], pitch = 0.65, ep = [7.5, 7.5] },
+  { n = 46, body = [5, 6], pitch = 0.4, ep = [2.8, 3.8] },
+  { n = 48, body = [7, 7], pitch = 0.5, ep = [5.15, 5.15] },
+  { n = 48, body = [6, 6], pitch = 0.4, ep = [4.4, 4.4] },
+  { n = 48, body = [5, 5], pitch = 0.35, ep = [3.7, 3.7] },
+  { n = 48, body = [8, 8], pitch = 0.5, ep = [6.2, 6.2] },
+  { n = 52, body = [6, 6], pitch = 0.4, ep = [4.7, 4.7] },
+  { n = 52, body = [7, 8], pitch = 0.5, ep = [5.41, 6.45] },
+  { n = 56, body = [7, 7], pitch = 0.4, ep = [4, 4] },
+  { n = 56, body = [8, 8], pitch = 0.5, ep = [5.5, 5.2] },
+  { n = 60, body = [7, 7], pitch = 0.4, ep = [3.4, 3.4] },
+  { n = 64, body = [9, 9], pitch = 0.5, ep = [5.45, 5.45] },
+  { n = 64, body = [8, 8], pitch = 0.4, ep = [6.5, 6.5] },
+  { n = 68, body = [8, 8], pitch = 0.4, ep = [5.2, 5.2] },
+  { n = 72, body = [10, 10], pitch = 0.5, ep = [6, 6] },
+  { n = 76, body = [9, 9], pitch = 0.4, ep = [3.8, 3.8] },
+  { n = 80, body = [10, 10], pitch = 0.4, ep = [3.4, 3.4] },
+  { n = 100, body = [12, 12], pitch = 0.4, ep = [8, 8] },
+]
+
+[[outline]]
+id = "qfn"
+family = "qfn"
+word = "QFN"
+numbering = "ccw"
+source = { body = "kicad", pitch = "kicad", lead_span = "equal to the body width" }
+members = [
+  { n = 7, body = [2, 2], pitch = 0.5 },
+  { n = 10, body = [1.4, 1.8], pitch = 0.4 },
+  { n = 10, body = [1.3, 1.8], pitch = 0.4 },
+  { n = 10, body = [1.6, 2.1], pitch = 0.5 },
+  { n = 10, body = [2, 2], pitch = 0.5 },
+  { n = 12, body = [1.8, 1.8], pitch = 0.4 },
+  { n = 16, body = [1.8, 2.6], pitch = 0.4 },
+  { n = 20, body = [3, 3], pitch = 0.4 },
+  { n = 28, body = [4, 4], pitch = 0.5 },
+  { n = 29, body = [4, 4], pitch = 0.4 },
+  { n = 32, body = [5, 5], pitch = 0.5 },
+]
+
+[[outline]]
+id = "ms-026"
+family = "qfp"
+word = "LQFP"
+standard = "JEDEC MS-026"
+numbering = "ccw"
+source = { body = "kicad", pitch = "kicad", lead_span = "body plus 2.0 (librepcb)" }
+members = [
+  { n = 32, body = [7, 7], pitch = 0.8 },
+  { n = 32, body = [5, 5], pitch = 0.5 },
+  { n = 36, body = [7, 7], pitch = 0.65 },
+  { n = 44, body = [10, 10], pitch = 0.8 },
+  { n = 48, body = [7, 7], pitch = 0.5 },
+  { n = 52, body = [10, 10], pitch = 0.65 },
+  { n = 52, body = [14, 14], pitch = 1 },
+  { n = 64, body = [10, 10], pitch = 0.5 },
+  { n = 64, body = [7, 7], pitch = 0.4 },
+  { n = 64, body = [14, 14], pitch = 0.8 },
+  { n = 80, body = [12, 12], pitch = 0.5 },
+  { n = 80, body = [14, 14], pitch = 0.65 },
+  { n = 80, body = [10, 10], pitch = 0.4 },
+  { n = 100, body = [14, 14], pitch = 0.5 },
+  { n = 100, body = [12, 12], pitch = 0.4 },
+  { n = 120, body = [14, 14], pitch = 0.4 },
+  { n = 128, body = [14, 14], pitch = 0.4 },
+  { n = 128, body = [14, 20], pitch = 0.5 },
+  { n = 144, body = [20, 20], pitch = 0.5 },
+  { n = 144, body = [16, 16], pitch = 0.4 },
+  { n = 160, body = [24, 24], pitch = 0.5 },
+  { n = 176, body = [20, 20], pitch = 0.4 },
+  { n = 176, body = [24, 24], pitch = 0.5 },
+  { n = 208, body = [28, 28], pitch = 0.5 },
+  { n = 216, body = [24, 24], pitch = 0.4 },
+]
+
+[[outline]]
+id = "ms-026-ep"
+family = "qfp"
+word = "LQFP"
+standard = "JEDEC MS-026 with exposed pad"
+numbering = "ccw"
+source = { body = "kicad", pitch = "kicad", lead_span = "body plus 2.0 (librepcb)", ep = "kicad (median)" }
+members = [
+  { n = 44, body = [10, 10], pitch = 0.8, ep = [4.5, 4.5] },
+  { n = 48, body = [7, 7], pitch = 0.5, ep = [3.6, 3.6] },
+  { n = 52, body = [10, 10], pitch = 0.65, ep = [4.8, 4.8] },
+  { n = 64, body = [10, 10], pitch = 0.5, ep = [5.305, 5.305] },
+  { n = 80, body = [14, 14], pitch = 0.65, ep = [9.5, 9.5] },
+  { n = 100, body = [14, 14], pitch = 0.5, ep = [5, 5] },
+  { n = 144, body = [20, 20], pitch = 0.5, ep = [6.5, 6.5] },
+  { n = 176, body = [24, 24], pitch = 0.5, ep = [6.6, 6.6] },
+]
+
+# --- Names -------------------------------------------------------------------------------------------
+
+
+[[alias]]
+word = "XTAL"
+outlines = ["crystal"]
+why = "the name gives no body size"
+
+
+[[alias]]
+word = "SOT-23"
+count = 3
+outlines = ["to-236", "mo-178"]
+why = "a three-lead SOT-23 is JEDEC TO-236 for most makers and distributors; KiCad's SOT-23-3 is MO-178"
+
+[[alias]]
+word = "SC-70"
+count = 3
+outlines = ["sc-70"]
+
+[[alias]]
+word = "SOT-523"
+count = 3
+outlines = ["sot-523"]
+
+[[alias]]
+word = "SOT-723"
+count = 3
+outlines = ["sot-723"]
+
+[[alias]]
+word = "SOT-563"
+count = 6
+outlines = ["sot-563"]
+
+[[alias]]
+word = "SOT-223"
+outlines = ["to-261"]
+why = "SOT-223 without a count numbers the tab 4 in the JEDEC drawing; regulators tie it to pin 2"
+
+[[alias]]
+word = "SOT-89"
+count = 3
+outlines = ["to-243"]
+
+[[alias]]
+word = "TO-252"
+outlines = ["to-252"]
+why = "the tab is numbered as the middle lead it is tied to; some makers number it 4"
+
+[[alias]]
+word = "TO-263"
+outlines = ["to-263"]
+why = "the tab is numbered as the middle lead it is tied to; some makers number it 4"
+
+[[alias]]
+word = "SOIC"
+outlines = ["ms-012", "so-p1"]
+stated = ["ms-012-ep", "ed-7311", "ms-013"]
+
+# From 18 leads on there is no narrow body: the plain name is the 300 mil one.
+[[alias]]
+word = "SOIC"
+from = 18
+outlines = ["ms-013"]
+stated = ["ed-7311"]
+
+[[alias]]
+word = "SOICW"
+outlines = ["ms-013", "ed-7311"]
+why = "wide means the 300 mil body of MS-013; some sources also call the 208 mil body wide"
+
+[[alias]]
+word = "TSSOP"
+outlines = ["mo-153", "mo-153-6.1", "mo-153-8"]
+stated = ["mo-187", "mo-153-ep", "mo-153-6.1-ep", "mo-187-ep"]
+why = "the widest pitch on the 4.4 mm body is the common one"
+
+[[alias]]
+word = "HTSSOP"
+outlines = ["mo-153-ep", "mo-153-6.1-ep"]
+why = "the 4.4 mm body is the common one"
+
+[[alias]]
+word = "MSOP"
+outlines = ["mo-187"]
+stated = ["mo-187-ep", "mo-187-ca"]
+
+[[alias]]
+word = "SSOP"
+outlines = ["mo-150", "ssop-4.4", "mo-137", "mo-118"]
+stated = ["mo-153"]
+why = "the 5.3 mm body of MO-150 (TI DB); 4.4 mm and 150 mil bodies carry the same name"
+
+[[alias]]
+word = "DFN"
+outlines = ["son-ep", "son"]
+why = "the name gives no complete body, pitch and pad"
+
+[[alias]]
+word = "QFN"
+outlines = ["qfn-ep", "qfn"]
+why = "the name gives no complete body, pitch and pad; an exposed pad is the rule"
+
+[[alias]]
+word = "LQFP"
+outlines = ["ms-026"]
+stated = ["ms-026-ep"]
+why = "the most common body and pitch of this count"
+
+# Other spellings of a word above, with what the spelling itself states.
+
+[[synonym]]
+names = ["SOP", "SO", "SOICN"]
+word = "SOIC"
+
+[[synonym]]
+names = ["ESOP", "HSOP", "HTSOP"]
+word = "SOIC"
+ep = true
+
+[[synonym]]
+names = ["VSSOP", "USOP"]
+word = "MSOP"
+
+[[synonym]]
+names = ["HVSSOP"]
+word = "MSOP"
+ep = true
+
+[[synonym]]
+names = ["QSOP"]
+word = "SSOP"
+across = 3.9
+
+[[synonym]]
+names = ["SSOPW"]
+word = "SSOP"
+across = 7.5
+
+[[synonym]]
+names = ["VQFN", "WQFN", "UQFN", "XQFN", "HVQFN", "LQFN"]
+word = "QFN"
+
+[[synonym]]
+names = ["WSON", "SON", "USON", "VSON", "UDFN", "VDFN", "WDFN", "XDFN", "TDFN"]
+word = "DFN"
+
+[[synonym]]
+names = ["TQFP", "QFP"]
+word = "LQFP"
+
+[[synonym]]
+names = ["SOT-25"]
+word = "SOT-23"
+count = 5
+
+[[synonym]]
+names = ["SOT-26"]
+word = "SOT-23"
+count = 6
+
+[[synonym]]
+names = ["TO-236"]
+word = "SOT-23"
+count = 3
+lead_span = 2.37
+
+# The JEITA three-lead outline: 1.6 mm body, 2.8 mm over the leads, as MO-178.
+[[synonym]]
+names = ["SC-59"]
+word = "SOT-23"
+count = 3
+lead_span = 2.8
+
+[[synonym]]
+names = ["TSOT-23"]
+word = "SOT-23"
+lead_span = 2.8
+
+[[synonym]]
+names = ["SC-74"]
+word = "SOT-23"
+count = 6
+
+[[synonym]]
+names = ["SC-74A"]
+word = "SOT-23"
+count = 5
+
+[[synonym]]
+names = ["SOT-323"]
+word = "SC-70"
+count = 3
+
+[[synonym]]
+names = ["SOT-353", "SC-88A"]
+word = "SC-70"
+count = 5
+
+[[synonym]]
+names = ["SOT-363", "SC-88"]
+word = "SC-70"
+count = 6
+
+[[synonym]]
+names = ["SOT-553"]
+word = "SOT-563"
+count = 5
+
+# --- Words without outlines --------------------------------------------------------------------------
+# Families names use that no outline above describes. They parse to a word and a count, so that two sources can
+# agree on them, and resolve to nothing: no generator draws them. `count` is what a name without one means;
+# a word without it needs the number in the name. Upper case, `-` for spaces.
+[[word]]
+family = "DIP"
+names = ["DIP", "PDIP"]
+
+[[word]]
+family = "SIP"
+names = ["SIP"]
+
+[[word]]
+family = "PLCC"
+names = ["PLCC"]
+
+[[word]]
+family = "BGA"
+names = ["BGA", "TFBGA", "VFBGA", "XFBGA", "UFBGA", "LFBGA", "MAPBGA"]
+
+[[word]]
+family = "WLCSP"
+names = ["WLCSP", "DSBGA"]
+
+[[word]]
+family = "TSOP"
+names = ["TSOP"]
+
+[[word]]
+family = "TSOP-I"
+names = ["TSOP-I"]
+
+[[word]]
+family = "TSOP-II"
+names = ["TSOP-II"]
+
+[[word]]
+family = "TO-220"
+names = ["TO-220"]
+count = 3
+
+[[word]]
+family = "TO-220F"
+names = ["TO-220F"]
+count = 3
+
+[[word]]
+family = "TO-247"
+names = ["TO-247"]
+count = 3
+
+[[word]]
+family = "TO-262"
+names = ["TO-262"]
+count = 3
+
+[[word]]
+family = "TO-92"
+names = ["TO-92"]
+count = 3
+
+[[word]]
+family = "TO-92S"
+names = ["TO-92S"]
+count = 3
+
+[[word]]
+family = "TO-18"
+names = ["TO-18"]
+count = 3
+
+[[word]]
+family = "TO-269AA"
+names = ["TO-269AA"]
+count = 4
+
+[[word]]
+family = "TO-277A"
+names = ["TO-277A"]
+count = 3
+
+[[word]]
+family = "SOT-143"
+names = ["SOT-143"]
+count = 4
+
+[[word]]
+family = "SOT-23W"
+names = ["SOT-23W"]
+count = 3
+
+# Counts as KiCad numbers the lands of its footprints.
+[[word]]
+family = "DirectFET"
+names = ["DIRECTFET"]
+count = 3
+
+[[word]]
+family = "LFPAK56"
+names = ["LFPAK56"]
+count = 5
+
+[[word]]
+family = "LFPAK88"
+names = ["LFPAK88"]
+count = 5
+
+[[word]]
+family = "TDSON"
+names = ["TDSON"]
+count = 8
+
+[[word]]
+family = "TSDSON"
+names = ["TSDSON"]
+count = 8
+
+[[word]]
+family = "PowerPAK-SO"
+names = ["POWERPAK-SO"]
+count = 8
+
+[[word]]
+family = "PowerPAK-1212"
+names = ["POWERPAK-1212"]
+count = 8
+
+[[word]]
+family = "PowerPAK-SC-70"
+names = ["POWERPAK-SC-70", "POWERPAK-SC70"]
+count = 6
+
+# DO-41 is the common word for JEDEC DO-204AL, DO-35 for DO-204AH.
+[[word]]
+family = "DO-41"
+names = ["DO-41", "DO-204AL"]
+count = 2
+
+[[word]]
+family = "DO-35"
+names = ["DO-35", "DO-204AH"]
+count = 2
+
+[[word]]
+family = "DO-34"
+names = ["DO-34"]
+count = 2
+
+[[word]]
+family = "DO-201"
+names = ["DO-201", "DO-201AD", "DO-201AE"]
+count = 2
+
+[[word]]
+family = "SMF"
+names = ["SMF", "DO-219", "DO-219AB"]
+count = 2
+
+[[word]]
+family = "MiniMELF"
+names = ["MINIMELF"]
+count = 2
+
+[[word]]
+family = "MicroMELF"
+names = ["MICROMELF"]
+count = 2

@@ -1,0 +1,36 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "1ff6c06a018283b4dbfa542953b98664"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"c_burst" = { asked = "b433cce0b2111557", result = { at = "195.58mm, -91.44mm", axis = "upright", pins = ["a", "b"] } }
+"c_en" = { asked = "1b3cb5a1cb88eecc", result = { at = "127mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_in" = { asked = "d8df7bd0b37d7a56", result = { at = "386.08mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_mcu" = { asked = "36fee2e4fe802dae", result = { at = "165.1mm, -91.44mm", axis = "upright", pins = ["a", "b"] } }
+"c_out" = { asked = "185526c12a715841", result = { at = "414.02mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_sensor" = { asked = "9b76b42b3464ab19", result = { at = "165.1mm, -261.62mm", axis = "upright", pins = ["a", "b"] } }
+"esd" = { asked = "c7abcbd63c2c2a54", result = { at = "314.96mm, -111.76mm" } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "368.3mm, -302.26mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "406.4mm, -302.26mm" } }
+"j_usb" = { asked = "4e370f9e02dc8f21", result = { at = "165.1mm, -127mm" } }
+"ldo" = { asked = "4aeafb32f8f06c8f", result = { at = "388.62mm, -2.54mm" } }
+"led" = { asked = "105517e6dea5b542", result = { at = "10.16mm, -30.48mm", axis = "upright", pins = ["anode", "cathode"] } }
+"mcu" = { asked = "1972460d7d03e97c", result = { at = "170.18mm, -33.02mm" } }
+"r_cc[0]" = { asked = "8c162da0ab523bde", result = { at = "271.78mm, -147.32mm", axis = "upright", pins = ["a", "b"] } }
+"r_cc[1]" = { asked = "6014f93072b92c29", result = { at = "241.3mm, -149.86mm", axis = "upright", pins = ["a", "b"] } }
+"r_en" = { asked = "fe95f4d7ee22a163", result = { at = "124.46mm, -7.62mm", axis = "upright", pins = ["a", "b"] } }
+"r_i2c[0]" = { asked = "ffa235f07713145f", result = { at = "96.52mm, -25.4mm", axis = "upright", pins = ["a", "b"] } }
+"r_i2c[1]" = { asked = "0a96a5d66eebe0a4", result = { at = "68.58mm, -27.94mm", axis = "upright", pins = ["a", "b"] } }
+"r_led" = { asked = "9a3f0b2bb645dbde", result = { at = "43.18mm, -30.48mm", axis = "lying", pins = ["b", "a"] } }
+"r_strap[0]" = { asked = "f45233b1e33a30da", result = { at = "269.24mm, -30.48mm", axis = "upright", pins = ["a", "b"] } }
+"r_strap[1]" = { asked = "e4bb2fedb20b55d5", result = { at = "238.76mm, -27.94mm", axis = "upright", pins = ["a", "b"] } }
+"s_boot" = { asked = "1eb22124714fe797", result = { at = "314.96mm, -144.78mm" } }
+"s_reset" = { asked = "1eb22124714fe797", result = { at = "165.1mm, -187.96mm" } }
+"sensor" = { asked = "ff90a9b19c7fcdb1", result = { at = "165.1mm, -223.52mm" } }

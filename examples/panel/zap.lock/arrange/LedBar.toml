@@ -1,0 +1,203 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Kit:board[(0, 0)].bar"]
+inputs = "d00f358dcc203031901d8691ab410664"
+
+[pinned.items]
+"board[(0, 0)].bar.led[0]" = { asked = "f71225702c1cd190", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[1]" = { asked = "e77de1162e0e710c", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[2]" = { asked = "8e88730b6571aa4a", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[3]" = { asked = "a823419901891204", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.r[0]" = { asked = "3220b0fd83779b5e", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[1]" = { asked = "ac1840bff5037e56", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[2]" = { asked = "ca8b8f0b03627ef6", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[3]" = { asked = "1e2f4ee830ab6a9a", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Kit:board[(0, 1)].bar"]
+inputs = "da76369a6e63c673a9736ba7eb6f2e0c"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(0, 1)].bar.led[0]" = { asked = "d65fe5d9b3fb53cf", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[1]" = { asked = "e62ad6e38a7092f3", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[2]" = { asked = "3829910327cf0c3d", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[3]" = { asked = "17d2a60798ab0c16", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.r[0]" = { asked = "f4dc3c748665cf48", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[1]" = { asked = "3745c6fc545861b9", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[2]" = { asked = "bbb14fc343dae607", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[3]" = { asked = "488b16adb5aa4229", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Scored:board[(0, 0)].bar"]
+inputs = "dd41ba1a7b4f11f05f7a01ad28815452"
+
+[pinned.items]
+"board[(0, 0)].bar.led[0]" = { asked = "f71225702c1cd190", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[1]" = { asked = "e77de1162e0e710c", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[2]" = { asked = "8e88730b6571aa4a", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[3]" = { asked = "a823419901891204", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.r[0]" = { asked = "3220b0fd83779b5e", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[1]" = { asked = "ac1840bff5037e56", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[2]" = { asked = "ca8b8f0b03627ef6", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[3]" = { asked = "1e2f4ee830ab6a9a", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Scored:board[(0, 1)].bar"]
+inputs = "f8459bfbacb24993f76688216ef7a556"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(0, 1)].bar.led[0]" = { asked = "d65fe5d9b3fb53cf", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[1]" = { asked = "e62ad6e38a7092f3", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[2]" = { asked = "3829910327cf0c3d", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[3]" = { asked = "17d2a60798ab0c16", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.r[0]" = { asked = "f4dc3c748665cf48", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[1]" = { asked = "3745c6fc545861b9", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[2]" = { asked = "bbb14fc343dae607", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[3]" = { asked = "488b16adb5aa4229", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Scored:board[(0, 2)].bar"]
+inputs = "6276cc56586a3d6b75a6a659f35f472c"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(0, 2)].bar.led[0]" = { asked = "490a8e302eec838c", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.led[1]" = { asked = "560da42e0cf0e50d", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.led[2]" = { asked = "439c952a756ff296", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.led[3]" = { asked = "ac15f23ae6f1f7e0", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.r[0]" = { asked = "9551a83c9b39bcba", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 2)].bar.r[1]" = { asked = "c768e5c9e23856f5", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 2)].bar.r[2]" = { asked = "e16589c152159015", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 2)].bar.r[3]" = { asked = "7433639439f66d67", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Scored:board[(1, 0)].bar"]
+inputs = "b67fa1094c6d3d8a00918976af13e427"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 0)].bar.led[0]" = { asked = "ea741cc672ffb7f9", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 0)].bar.led[1]" = { asked = "e17e5df5183e32a8", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 0)].bar.led[2]" = { asked = "9ba55b1ab1c84e50", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 0)].bar.led[3]" = { asked = "ff9f35a12ffabcb0", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 0)].bar.r[0]" = { asked = "80d6f29920b5073e", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 0)].bar.r[1]" = { asked = "1af99ce925a7d8aa", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 0)].bar.r[2]" = { asked = "d53ce2349e6b8387", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 0)].bar.r[3]" = { asked = "dc42d1b952a8612b", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Scored:board[(1, 1)].bar"]
+inputs = "36d4da95fc13d065ac8ce166a68bcbc2"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 1)].bar.led[0]" = { asked = "a211732f04cba9ca", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 1)].bar.led[1]" = { asked = "d8e4bc1f77306078", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 1)].bar.led[2]" = { asked = "3e0962f51d99ea96", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 1)].bar.led[3]" = { asked = "6d296da864841629", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 1)].bar.r[0]" = { asked = "ba697de0827cbc2e", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 1)].bar.r[1]" = { asked = "5e0a6c2eb4a58a74", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 1)].bar.r[2]" = { asked = "e847a49ac572150f", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 1)].bar.r[3]" = { asked = "0da423b515646d98", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Scored:board[(1, 2)].bar"]
+inputs = "3bf6955e5516185d989af1ffb65839b6"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 2)].bar.led[0]" = { asked = "536dd092e0d173ce", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 2)].bar.led[1]" = { asked = "e4d8b53553758e30", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 2)].bar.led[2]" = { asked = "18358b7efcb01b5f", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 2)].bar.led[3]" = { asked = "fd5be82684a2b0fd", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(1, 2)].bar.r[0]" = { asked = "cbae83ea8dc4b957", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 2)].bar.r[1]" = { asked = "8d889e9c62b43f3b", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 2)].bar.r[2]" = { asked = "1e324b56acdc630f", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(1, 2)].bar.r[3]" = { asked = "d2d9c68fcef78dc9", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 0)].bar"]
+inputs = "48017ab1cc1db05b91bdf215554d432a"
+
+[pinned.items]
+"board[(0, 0)].bar.led[0]" = { asked = "f71225702c1cd190", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[1]" = { asked = "e77de1162e0e710c", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[2]" = { asked = "8e88730b6571aa4a", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.led[3]" = { asked = "a823419901891204", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 0)].bar.r[0]" = { asked = "3220b0fd83779b5e", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[1]" = { asked = "ac1840bff5037e56", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[2]" = { asked = "ca8b8f0b03627ef6", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 0)].bar.r[3]" = { asked = "1e2f4ee830ab6a9a", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 1)].bar"]
+inputs = "291df67217fba05dd5467b12e11eb6f6"
+
+[pinned.items]
+"board[(0, 1)].bar.led[0]" = { asked = "d65fe5d9b3fb53cf", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[1]" = { asked = "e62ad6e38a7092f3", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[2]" = { asked = "3829910327cf0c3d", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.led[3]" = { asked = "17d2a60798ab0c16", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 1)].bar.r[0]" = { asked = "f4dc3c748665cf48", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[1]" = { asked = "3745c6fc545861b9", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[2]" = { asked = "bbb14fc343dae607", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 1)].bar.r[3]" = { asked = "488b16adb5aa4229", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 2)].bar"]
+inputs = "8da31c8f0503743a1d916a613f5c9444"
+
+[pinned.items]
+"board[(0, 2)].bar.led[0]" = { asked = "490a8e302eec838c", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.led[1]" = { asked = "560da42e0cf0e50d", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.led[2]" = { asked = "439c952a756ff296", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.led[3]" = { asked = "ac15f23ae6f1f7e0", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 2)].bar.r[0]" = { asked = "9551a83c9b39bcba", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 2)].bar.r[1]" = { asked = "c768e5c9e23856f5", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 2)].bar.r[2]" = { asked = "e16589c152159015", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 2)].bar.r[3]" = { asked = "7433639439f66d67", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 3)].bar"]
+inputs = "d35a86c94548e4f6114c55c13d9044cd"
+
+[pinned.items]
+"board[(0, 3)].bar.led[0]" = { asked = "f07a5d8e98bf1bb1", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 3)].bar.led[1]" = { asked = "7cbad0b3bfc59ee4", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 3)].bar.led[2]" = { asked = "65c4190dca2d2cbc", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 3)].bar.led[3]" = { asked = "aa7350233c9849c2", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 3)].bar.r[0]" = { asked = "54475942fdeb4d38", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 3)].bar.r[1]" = { asked = "d4a50594e61cc8ab", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 3)].bar.r[2]" = { asked = "1fea05710b909784", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 3)].bar.r[3]" = { asked = "757c6bc482011e54", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 4)].bar"]
+inputs = "6879d570677eea58f5389004e7927696"
+
+[pinned.items]
+"board[(0, 4)].bar.led[0]" = { asked = "251a7c46bd88ef0a", result = { at = "12.7mm, -20.32mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 4)].bar.led[1]" = { asked = "c8aed347cfb0f776", result = { at = "12.7mm, -68.58mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 4)].bar.led[2]" = { asked = "5f6954a21df1ad45", result = { at = "12.7mm, -116.84mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 4)].bar.led[3]" = { asked = "f0ae88bed1379ca8", result = { at = "12.7mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"board[(0, 4)].bar.r[0]" = { asked = "74513938d870ac3e", result = { at = "50.8mm, -20.32mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 4)].bar.r[1]" = { asked = "9aa2b1bfff255a4b", result = { at = "50.8mm, -68.58mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 4)].bar.r[2]" = { asked = "b0d155fcab9674de", result = { at = "50.8mm, -116.84mm", axis = "lying", pins = ["b", "a"] } }
+"board[(0, 4)].bar.r[3]" = { asked = "38854ae5041f9eca", result = { at = "50.8mm, -165.1mm", axis = "lying", pins = ["b", "a"] } }

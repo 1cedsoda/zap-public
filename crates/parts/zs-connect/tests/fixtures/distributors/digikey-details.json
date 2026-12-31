@@ -1,0 +1,14 @@
+{
+  "Product": {
+    "Description": { "ProductDescription": "IC REG LINEAR 3.3V", "DetailedDescription": "Linear regulator" },
+    "Manufacturer": { "Id": 1, "Name": "Acme Semi" },
+    "ManufacturerProductNumber": "ZX100-3.3",
+    "DatasheetUrl": "https://example.com/zx100.pdf",
+    "Category": { "CategoryId": 5, "Name": "Voltage Regulators" },
+    "Parameters": [
+      { "ParameterId": 1, "ParameterText": "Current - Output", "ParameterType": "UnitOfMeasure", "ValueId": "1", "ValueText": "600mA" },
+      { "ParameterId": 2, "ParameterText": "Protection Features", "ParameterType": "String", "ValueId": "2", "ValueText": "Over Current" },
+      { "ParameterId": 3, "ParameterText": "Tolerance", "ParameterType": "String", "ValueId": "3", "ValueText": "-" }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+(librepcb_library d0f53a50-b3fe-4e72-a14d-66016784c5d2
+  (name "ZapSourcing")
+  (description "")
+  (keywords "")
+  (author "ZapSourcing")
+  (version "0.1")
+  (created 2026-01-01T00:00:00Z)
+  (deprecated false)
+  (url "")
+  (manufacturer "")
+)

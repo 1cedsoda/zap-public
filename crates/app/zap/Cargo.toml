@@ -1,0 +1,139 @@
+[package]
+name = "zap"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+# tests/it.rs holds the integration tests, one program for all.
+autotests = false
+
+[features]
+# Compiles the web client into the program (`zap edit --web`), from crates/app/zap-web/dist: run
+# `trunk build --release` there first. Off by default, so an ordinary build needs no trunk (`build.rs`).
+embed-web = []
+
+[lib]
+doctest = false
+
+[[bin]]
+name = "zap"
+path = "src/main.rs"
+
+[[bin]]
+name = "zap-lsp"
+path = "src/bin/zap-lsp.rs"
+
+# The pure crates: all that the `golden` test links on wasm32-wasip1, where `tools/wasm_determinism.sh`
+# compares its outputs with the native ones (AGENTS.md "Determinism"). Everything that needs files,
+# sockets, threads or a GPU is below, for native targets only; there the library and the programs are empty.
+[dependencies]
+zap-base = { workspace = true, features = ["serde"] }
+zap-syntax.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+zap-lang.workspace = true
+zap-rules.workspace = true
+zap-solvers.workspace = true
+zap-io.workspace = true
+zap-distributors.workspace = true
+zap-build.workspace = true
+zap-scene.workspace = true
+zap-protocol = { workspace = true, features = ["schema"] }
+zap-session.workspace = true
+zap-client.workspace = true
+inception.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+zap-fs.workspace = true
+zap-typst.workspace = true
+zap-wasm.workspace = true
+# `zap view --png` renders without a window.
+zap-scene = { workspace = true, features = ["standalone"] }
+# Argument parsing with derive, as most Rust command lines do.
+clap = { version = "4.6.10", features = ["derive"] }
+# `zap supply fetch`: blocking HTTPS for the distributor adapters (rustls, no system OpenSSL).
+ureq = "3.6.0"
+# `zap view --png`: the image the GPU renderer reads back, as a compressed PNG.
+png = "0.18.1"
+# Waits on the renderer's futures in this synchronous command.
+pollster = "1.0.3"
+# The language server's protocol scaffold (stdio transport, handshake) and types, as rust-analyzer uses them.
+lsp-server = "0.10.0"
+lsp-types = "0.97.0"
+crossbeam-channel = "0.5.17"
+# The editor server's WebSocket endpoint and the HTTP API on the same router.
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio", "ws", "json", "query"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "net", "sync", "macros", "signal", "io-std"] }
+# Splitting a WebSocket into its reading and writing halves.
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+# Tokens and cookies of `zap edit --web` from the system's random source.
+getrandom = "0.4.4"
+# `zap edit --web` opens the default browser.
+open = "5.4.5"
+# File watching (inotify, FSEvents, ReadDirectoryChangesW behind one API).
+notify = "9.0.0"
+# The official Rust MCP SDK (Apache-2.0): tools, resources, stdio and Streamable HTTP transports.
+rmcp = { version = "3.15.0", default-features = false, features = ["base64", "macros", "server", "transport-io", "transport-streamable-http-server"] }
+# Text and pictures of the pages of a datasheet. Typst links the same version for the PDFs in a document; its fonts stand in
+# for those a PDF does not bring (MIT/Apache-2.0, the fonts BSD).
+hayro = "0.7.1"
+# PNG images of the views, rasterized from the SVG (pure Rust, MIT/Apache-2.0).
+resvg = { version = "0.51.0", default-features = false, features = ["text", "system-fonts"] }
+# Image contents of MCP tool results are base64.
+base64 = "0.22.1"
+# Agents in another process attach to a running editor server over its WebSocket (blocking client).
+tungstenite = { version = "0.30.0", default-features = false, features = ["handshake"] }
+# The signature of JLCPCB's official API: HMAC-SHA256.
+hmac = { version = "0.13", default-features = false }
+sha2 = { version = "0.11", default-features = false }
+
+# jemalloc does not support WebAssembly, and nobody tests it with Microsoft's compiler.
+[target.'cfg(not(any(target_family = "wasm", target_env = "msvc")))'.dependencies]
+tikv-jemallocator.workspace = true
+# Kills an engine process with everything it started (`zap::sim`).
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", features = ["fs", "process"] }
+
+[dev-dependencies]
+zap-test.workspace = true
+# `golden` prints its listing.
+libtest-mimic = "0.8.1"
+ipc2581 = "0.3.3"
+
+[target.'cfg(not(target_family = "wasm"))'.dev-dependencies]
+# The in-process MCP client of the tests.
+rmcp = { version = "3.15.0", default-features = false, features = ["client", "server", "macros"] }
+# Requests to the router without a socket.
+tower = { version = "0.5.3", features = ["util"] }
+# A WebSocket viewer in the end-to-end tests.
+tokio-tungstenite = "0.30.0"
+# What a drag costs, drawn into a texture of the test's own (`tests/drag_perf.rs`).
+wgpu = { version = "31.0.1", default-features = false }
+
+[[test]]
+name = "it"
+
+
+[[test]]
+name = "golden"
+path = "tests/golden/main.rs"
+harness = false
+
+[[test]]
+name = "bench"
+path = "tests/bench/main.rs"
+
+[[bench]]
+name = "phases"
+path = "benches/phases/main.rs"
+harness = false
+
+[[bench]]
+name = "route"
+path = "benches/route/main.rs"
+harness = false
+
+[lints]
+workspace = true

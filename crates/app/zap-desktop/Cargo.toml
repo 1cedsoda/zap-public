@@ -1,0 +1,38 @@
+[package]
+name = "zap-desktop"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+description = "ZapDesigner on the desktop: the GPUI editor with the editor server in-process, offline."
+
+[[bin]]
+name = "zap-desktop"
+path = "src/main.rs"
+test = false
+
+[lib]
+path = "src/lib.rs"
+doctest = false
+
+[dependencies]
+zap.workspace = true
+zap-protocol.workspace = true
+zap-session.workspace = true
+zap-client.workspace = true
+zap-ui.workspace = true
+inception.workspace = true
+gpui.workspace = true
+gpui_platform.workspace = true
+# The local endpoint for agents (WebSocket, HTTP API, MCP), the same routes as `zap edit`.
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "net"] }
+
+# The languages the user set in the system, for the UI's first start.
+sys-locale = "0.3.2"
+
+# Nobody tests jemalloc with Microsoft's compiler.
+[target.'cfg(not(target_env = "msvc"))'.dependencies]
+tikv-jemallocator.workspace = true
+[lints]
+workspace = true

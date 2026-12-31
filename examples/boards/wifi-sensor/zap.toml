@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "wifi-sensor"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

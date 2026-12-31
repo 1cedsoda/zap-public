@@ -1,0 +1,126 @@
+# What every part can have, whatever it does. Format: docs/parts/21-taxonomy.typ and crates/parts/zs-taxonomy/src/traits.rs.
+# `ask` is `<basis>:<positions>`; `property` is the name of the quantity in zs-schema and in the labels.
+
+[terminal]
+title = "Terminal"
+level = ["terminal"]
+params.voltage = { quantity = "voltage", ask = ["abs_max:min,max"], inherits = true, words = ["terminal voltage"] }
+params.current = { quantity = "current", ask = ["abs_max:max"], inherits = true, words = ["terminal current"] }
+params.type = { quantity = "word", words = ["terminal type"] }
+params.function = { quantity = "word", words = ["terminal function"] }
+
+[terminal_group]
+title = "Group of terminals"
+level = ["group"]
+roles.member = { level = "terminal", min = 1 }
+params.voltage = { quantity = "voltage", ask = ["recommended:min,max"], words = ["port voltage"] }
+params.current = { quantity = "current", ask = ["abs_max:max"], words = ["total current of group"] }
+
+[supply]
+title = "Supply"
+level = ["part", "group", "unit"]
+roles.positive = { level = "terminal", min = 1, types = ["power_input"] }
+roles.negative = { level = "terminal", min = 0 }
+params.voltage = { quantity = "voltage", property = "supply_voltage", ask = ["abs_max:min,max", "recommended:min,max"], from = "positive", to = "negative", words = ["supply voltage", "operating voltage", "control supply voltage", "input voltage", "operational voltage", "connection voltage"] }
+params.current = { quantity = "current", property = "supply_current", ask = ["typical:typ", "guaranteed:max"], words = ["no-load current", "current consumption", "supply current", "quiescent current"] }
+params.power = { quantity = "power", ask = ["nominal:max"], words = ["power consumption"] }
+params.frequency = { quantity = "frequency", ask = ["nominal:nominal"], words = ["operating frequency", "supply frequency", "frequency input voltage"] }
+params.kind = { quantity = "word", words = ["voltage type", "type of current", "type of power supply"], like = "AC|DC" }
+
+[operating_conditions]
+title = "Conditions of operation"
+common = true
+level = ["part", "variant"]
+params.ambient_temperature = { quantity = "temperature", property = "ambient_temperature", ask = ["recommended:min,max"], words = ["ambient temperature", "operating temperature", "working temperature", "temperature resistance", "operation temperature"] }
+params.storage_temperature = { quantity = "temperature", property = "storage_temperature", ask = ["abs_max:min,max"], words = ["storage temperature"] }
+params.junction_temperature = { quantity = "temperature", property = "junction_temperature", words = ["junction temperature"] }
+params.humidity = { quantity = "ratio", words = ["relative humidity", "air humidity"] }
+params.pollution_degree = { quantity = "word", words = ["pollution degree"], like = "[1-4]" }
+params.medium_temperature = { quantity = "temperature", words = ["medium temperature"] }
+params.state = { quantity = "word", words = [] }
+
+[dissipation]
+title = "Dissipation"
+level = ["part", "unit"]
+params.power = { quantity = "power", property = "power_dissipation", ask = ["abs_max:max"], words = ["power loss", "power dissipation"] }
+params.junction_temperature = { quantity = "temperature", property = "junction_temperature", ask = ["abs_max:max"], words = [] }
+params.junction_to_ambient = { quantity = "thermal_resistance", ask = ["typical:typ"], words = ["thermal resistance junction ambient"] }
+
+[outline]
+title = "Outline"
+common = true
+level = ["part", "variant", "feature"]
+params.length = { quantity = "length", property = "length", ask = ["by_design:min,nominal,max"], words = ["length", "total length", "overall length", "sensor length"] }
+params.width = { quantity = "length", property = "width", ask = ["by_design:min,nominal,max"], words = ["width", "total width", "sensor width"] }
+params.height = { quantity = "length", property = "height", ask = ["by_design:min,nominal,max"], words = ["height", "total height", "height of sensor"] }
+params.depth = { quantity = "length", words = ["depth", "installation depth", "total depth"] }
+params.diameter = { quantity = "length", property = "diameter", words = ["diameter", "outer diameter", "external diameter", "diameter sensor"] }
+params.inner_diameter = { quantity = "length", property = "inner_diameter", words = ["inner diameter", "internal diameter"] }
+params.thickness = { quantity = "length", property = "thickness", words = ["thickness", "material thickness"] }
+params.mass = { quantity = "mass", property = "mass", words = ["weight", "mass"] }
+params.linear_mass = { quantity = "linear_mass", words = ["commercial weight", "weight per metre"] }
+params.shape = { quantity = "word", words = ["shape", "construction type housing", "profile shape", "type of housing"] }
+params.package = { quantity = "designation", property = "package", words = ["package", "construction size", "size"] }
+params.modules = { quantity = "count", words = ["width in number of modular spacings"] }
+
+[mounting]
+title = "Mounting"
+common = true
+level = ["part", "variant"]
+params.method = { quantity = "word", property = "mounting", words = ["mounting method", "type of fastening", "fastening provision", "type of mounting", "fastening method"] }
+params.hole_diameter = { quantity = "length", property = "hole_diameter", words = ["mounting hole diameter", "diameter openings"] }
+params.hole_spacing = { quantity = "length", property = "spacing", words = ["hole distance", "drill hole distance"] }
+params.panel_thickness = { quantity = "length", property = "panel_thickness", words = ["thickness of mounting plate", "panel thickness", "clamping thickness", "clamping range"] }
+params.torque = { quantity = "torque", property = "tightening_torque", words = ["tightening torque"] }
+params.solder_temperature = { quantity = "temperature", words = ["soldering temperature"] }
+params.rail = { quantity = "flag", words = ["suitable for rail mounting", "rail mounting possible"] }
+
+[material]
+title = "Material and surface"
+common = true
+level = ["part", "variant", "unit", "feature"]
+params.material = { quantity = "material", property = "material", ask = ["by_design:words"], words = ["material"] }
+params.grade = { quantity = "designation", words = ["material quality", "quality class", "steel grade"] }
+params.finish = { quantity = "word", property = "finish", ask = ["by_design:words"], words = ["surface protection", "surface treatment", "coating", "surface finish"] }
+params.finish_thickness = { quantity = "length", words = ["layer thickness", "layer thickness surface protection", "coating thickness"] }
+params.colour = { quantity = "word", property = "colour", words = ["colour"] }
+params.colour_code = { quantity = "designation", words = ["ral-number", "ral-number similar", "colour code"] }
+params.hardness = { quantity = "hardness", property = "hardness", words = ["hardness", "shore hardness", "irhd hardness"] }
+params.density = { quantity = "density", words = ["density"] }
+params.flammability = { quantity = "designation", property = "flammability", words = ["flammability class"], like = "^(V|HB|5V)" }
+params.treatment = { quantity = "word", words = ["type of hardening", "hardened"] }
+params.halogen_free = { quantity = "flag", words = ["halogen free"] }
+
+[ingress_protection]
+title = "Protection against ingress and touch"
+common = true
+level = ["part", "variant", "feature"]
+params.ip = { quantity = "designation", property = "ingress_protection", ask = ["nominal:words"], words = ["degree of protection ip"], like = "^IP" }
+params.nema = { quantity = "designation", words = ["degree of protection nema"] }
+params.safety_class = { quantity = "designation", words = ["operation agent-safety class", "protection class"] }
+params.impact = { quantity = "designation", words = ["impact strength"] }
+
+[conformity]
+title = "Standards and approvals"
+common = true
+level = ["part", "variant"]
+params.standard = { quantity = "designation", words = ["standard", "european standard", "dimensions according to"] }
+params.approval = { quantity = "word", words = ["quality mark", "certified", "approval"] }
+params.sil = { quantity = "designation", words = ["sil"] }
+params.performance_level = { quantity = "designation", words = ["performance level"] }
+params.explosion_gas = { quantity = "designation", words = ["explosion safety category gas"] }
+params.explosion_dust = { quantity = "designation", words = ["explosion safety category dust"] }
+params.explosion_proof = { quantity = "flag", words = ["explosion-proof"] }
+
+[ordering]
+title = "What is ordered"
+common = true
+level = ["variant"]
+params.number = { quantity = "designation", property = "mpn", ask = ["nominal:words"], words = ["ordering number"] }
+params.packing = { quantity = "word", ask = ["nominal:words"], words = ["type of packing", "type of banding"] }
+params.packing_quantity = { quantity = "count", words = ["packing quantity"] }
+
+[component]
+title = "A named piece of the part"
+level = ["feature"]
+params.name = { quantity = "word", words = [] }

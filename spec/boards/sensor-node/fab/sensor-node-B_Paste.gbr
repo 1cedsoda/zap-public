@@ -1,0 +1,11 @@
+%TF.GenerationSoftware,ZapDesigner,zap,0.0.0*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
+%TF.Part,Single*%
+%FSLAX46Y46*%
+G04 Layer paste_bottom*
+%MOMM*%
+%LPD*%
+G01*
+M02*

@@ -1,0 +1,17 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "select"
+version = 1
+
+[[pinned]]
+used_by = ["Default"]
+inputs = "1770356b7711c7eada16eaa83ca8a1a8"
+
+[pinned.from]
+boards = "1"
+objective = "parts 0.2500, unavailable 2000.0000"
+profile = "Default"
+selector = "greedy"
+
+[pinned.items]
+"r_bottom" = { asked = "fnv1a64:8667ce12bade8f73", result = { alternates = [{ family = "Uniroyal UniOhm", manufacturer = "Uniroyal", mpn = "0603WAF1002T*" }], def = "Resistor", family = "Yageo RC", footprint = "R_0603_1608Metric_N", manufacturer = "Yageo", mpn = "RC0603FR-0710KL", origin = "family", package = "Chip(I0603)", reason = "lowest cost of 2 parts that satisfy the instance; shared with r_top; no offer in the supply snapshot; next 0603WAF1002T* +2000.2500", values = { value = "10kΩ ± 1%" } } }
+"r_top" = { asked = "fnv1a64:8667ce12bade8f73", result = { alternates = [{ family = "Uniroyal UniOhm", manufacturer = "Uniroyal", mpn = "0603WAF1002T*" }], def = "Resistor", family = "Yageo RC", footprint = "R_0603_1608Metric_N", manufacturer = "Yageo", mpn = "RC0603FR-0710KL", origin = "family", package = "Chip(I0603)", reason = "lowest cost of 2 parts that satisfy the instance; shared with r_bottom; no offer in the supply snapshot; next 0603WAF1002T* +2000.2500", values = { value = "10kΩ ± 1%" } } }

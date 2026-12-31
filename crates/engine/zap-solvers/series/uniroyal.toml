@@ -1,0 +1,56 @@
+# Uniroyal (UniOhm) thick-film chip resistors, data sheet V.3 of 2019-02-12: power at 70 °C and maximum working voltage per
+# size (§6, §7), TCR ±100 ppm/K above 10 Ω in 0402 to 1206 (§11; ±200 at 1 to 10 Ω, left out), 1 % in E24 and E96 and 5 % in
+# E24 up to 10 MΩ (§2.4, §6). JLCPCB keeps most of them on its machines.
+format = 1
+kind = "resistor"
+manufacturer = "Uniroyal"
+series = "UniOhm"
+datasheet = "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF2200TCE_C25091.pdf"
+source = "datasheet"
+# Size with its power code, tolerance letter, resistance, then packing (`T` tape, the reel quantity, `E` lead-free), left open
+# because the reel differs by size: `0402WGF2200TCE`.
+number = "{size}{grade}{value}T*"
+value_code = "figures"
+
+[[size]]
+size = "I0402"
+code = "0402WG"
+power = "62.5m"
+v_max = "50"
+
+[[size]]
+size = "I0603"
+code = "0603WA"
+power = "100m"
+v_max = "75"
+
+[[size]]
+size = "I0805"
+code = "0805W8"
+power = "125m"
+v_max = "150"
+
+[[size]]
+size = "I1206"
+code = "1206W4"
+power = "250m"
+v_max = "200"
+
+[[grade]]
+code = "F"
+figures = 3
+tolerance = "0.01"
+series = ["E24", "E96"]
+tcr_ppm = "100"
+min = "10.2"
+max = "10M"
+jumper = true
+
+[[grade]]
+code = "J"
+figures = 2
+tolerance = "0.05"
+series = ["E24"]
+tcr_ppm = "100"
+min = "11"
+max = "10M"

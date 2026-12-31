@@ -1,0 +1,8 @@
+default_context = "Series"
+
+[package]
+name = "panel"
+main = "src/contexts.zap"
+
+[dependencies]
+sensor-node = { path = "../sensor-node" }

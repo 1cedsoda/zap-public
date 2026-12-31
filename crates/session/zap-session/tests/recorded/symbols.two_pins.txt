@@ -1,0 +1,155 @@
+Capacitor ["a", "b"] close: 14 marks, b4f259ca645a98d9
+Capacitor ["a", "b"] driven: 10 marks, cf64745a9f63de40
+Capacitor ["a", "b"] driven #2: 10 marks, cf64745a9f63de40
+Capacitor ["a", "b"] lying: 6 marks, 5dcec03d5313fefb
+Capacitor ["a", "b"] upright: 6 marks, 4a37497d13d34141
+Capacitor ["a", "b"] upright #2: 6 marks, 4a37497d13d34141
+Capacitor ["x", "y"] lying: 6 marks, 5dcec03d5313fefb
+Crystal ["a", "b"] close: 16 marks, 13efce8ecfdefcdf
+Crystal ["a", "b"] driven: 11 marks, 319626819f194c6a
+Crystal ["a", "b"] driven #2: 11 marks, 319626819f194c6a
+Crystal ["a", "b"] lying: 7 marks, 682afad9f7d953a9
+Crystal ["a", "b"] upright: 7 marks, 6d989c8e21844fe7
+Crystal ["a", "b"] upright #2: 7 marks, 6d989c8e21844fe7
+Crystal ["x", "y"] lying: 7 marks, 682afad9f7d953a9
+Diode ["a", "k"] close: 14 marks, 7c930e8a6aaa8ce6
+Diode ["a", "k"] driven: 10 marks, eb366a6385e7d1b2
+Diode ["a", "k"] driven #2: 10 marks, 07c5255a2d81354f
+Diode ["a", "k"] lying: 6 marks, 100e456a57717581
+Diode ["a", "k"] upright: 6 marks, bf0a4abfe6bbbc63
+Diode ["a", "k"] upright #2: 6 marks, fb06c5a1cd62fed5
+Diode ["anode", "cathode"] close: 14 marks, 7c930e8a6aaa8ce6
+Diode ["anode", "cathode"] driven: 10 marks, eb366a6385e7d1b2
+Diode ["anode", "cathode"] driven #2: 10 marks, 07c5255a2d81354f
+Diode ["anode", "cathode"] lying: 6 marks, 100e456a57717581
+Diode ["anode", "cathode"] upright: 6 marks, bf0a4abfe6bbbc63
+Diode ["anode", "cathode"] upright #2: 6 marks, fb06c5a1cd62fed5
+Diode ["c", "x"] lying: 6 marks, 100e456a57717581
+Diode ["neg", "pos"] close: 14 marks, 7c930e8a6aaa8ce6
+Diode ["neg", "pos"] driven: 10 marks, 07c5255a2d81354f
+Diode ["neg", "pos"] driven #2: 10 marks, eb366a6385e7d1b2
+Diode ["neg", "pos"] lying: 6 marks, 100e456a57717581
+Diode ["neg", "pos"] upright: 6 marks, fb06c5a1cd62fed5
+Diode ["neg", "pos"] upright #2: 6 marks, bf0a4abfe6bbbc63
+Diode ["p", "x"] lying: 6 marks, 100e456a57717581
+Ferrite ["a", "b"] close: 14 marks, 6f97b3cdca7a24ab
+Ferrite ["a", "b"] driven: 10 marks, ea3e90a7daa71373
+Ferrite ["a", "b"] driven #2: 10 marks, ea3e90a7daa71373
+Ferrite ["a", "b"] lying: 6 marks, 6110083210c57ae5
+Ferrite ["a", "b"] upright: 6 marks, 8c208fbbfce1d6e6
+Ferrite ["a", "b"] upright #2: 6 marks, 8c208fbbfce1d6e6
+Ferrite ["x", "y"] lying: 6 marks, 6110083210c57ae5
+Inductor ["a", "b"] close: 8 marks, bf74b63cf0600b24
+Inductor ["a", "b"] driven: 7 marks, a8154bd289ef3953
+Inductor ["a", "b"] driven #2: 7 marks, a8154bd289ef3953
+Inductor ["a", "b"] lying: 3 marks, 8e92ffb423e97631
+Inductor ["a", "b"] upright: 3 marks, c781fc0fad668589
+Inductor ["a", "b"] upright #2: 3 marks, c781fc0fad668589
+Inductor ["x", "y"] lying: 3 marks, 8e92ffb423e97631
+Led ["a", "k"] close: 22 marks, c41fd8c622fd7eaa
+Led ["a", "k"] driven: 14 marks, 6f994a615bf63930
+Led ["a", "k"] driven #2: 14 marks, a71f42f1046db89e
+Led ["a", "k"] lying: 10 marks, 4bf11e8fa9e38e83
+Led ["a", "k"] upright: 10 marks, 29a4a377ff172f0d
+Led ["a", "k"] upright #2: 10 marks, 3d3fccf3848b56c8
+Led ["anode", "cathode"] close: 22 marks, c41fd8c622fd7eaa
+Led ["anode", "cathode"] driven: 14 marks, 6f994a615bf63930
+Led ["anode", "cathode"] driven #2: 14 marks, a71f42f1046db89e
+Led ["anode", "cathode"] lying: 10 marks, 4bf11e8fa9e38e83
+Led ["anode", "cathode"] upright: 10 marks, 29a4a377ff172f0d
+Led ["anode", "cathode"] upright #2: 10 marks, 3d3fccf3848b56c8
+Led ["c", "x"] lying: 10 marks, 4bf11e8fa9e38e83
+Led ["neg", "pos"] close: 22 marks, c41fd8c622fd7eaa
+Led ["neg", "pos"] driven: 14 marks, a71f42f1046db89e
+Led ["neg", "pos"] driven #2: 14 marks, 6f994a615bf63930
+Led ["neg", "pos"] lying: 10 marks, 4bf11e8fa9e38e83
+Led ["neg", "pos"] upright: 10 marks, 3d3fccf3848b56c8
+Led ["neg", "pos"] upright #2: 10 marks, 29a4a377ff172f0d
+Led ["p", "x"] lying: 10 marks, 4bf11e8fa9e38e83
+PolarizedCapacitor ["a", "k"] close: 18 marks, e7b1f9f993eb2f3e
+PolarizedCapacitor ["a", "k"] driven: 12 marks, 9b0c32cdb83b488e
+PolarizedCapacitor ["a", "k"] driven #2: 12 marks, 56768e67b261f5f7
+PolarizedCapacitor ["a", "k"] lying: 8 marks, f836479227700364
+PolarizedCapacitor ["a", "k"] upright: 8 marks, f7a7415e25d0cda5
+PolarizedCapacitor ["a", "k"] upright #2: 8 marks, a55ee83735d032d8
+PolarizedCapacitor ["anode", "cathode"] close: 18 marks, e7b1f9f993eb2f3e
+PolarizedCapacitor ["anode", "cathode"] driven: 12 marks, 9b0c32cdb83b488e
+PolarizedCapacitor ["anode", "cathode"] driven #2: 12 marks, 56768e67b261f5f7
+PolarizedCapacitor ["anode", "cathode"] lying: 8 marks, f836479227700364
+PolarizedCapacitor ["anode", "cathode"] upright: 8 marks, f7a7415e25d0cda5
+PolarizedCapacitor ["anode", "cathode"] upright #2: 8 marks, a55ee83735d032d8
+PolarizedCapacitor ["c", "x"] lying: 8 marks, f836479227700364
+PolarizedCapacitor ["neg", "pos"] close: 18 marks, e7b1f9f993eb2f3e
+PolarizedCapacitor ["neg", "pos"] driven: 12 marks, 56768e67b261f5f7
+PolarizedCapacitor ["neg", "pos"] driven #2: 12 marks, 9b0c32cdb83b488e
+PolarizedCapacitor ["neg", "pos"] lying: 8 marks, f836479227700364
+PolarizedCapacitor ["neg", "pos"] upright: 8 marks, a55ee83735d032d8
+PolarizedCapacitor ["neg", "pos"] upright #2: 8 marks, f7a7415e25d0cda5
+PolarizedCapacitor ["p", "x"] lying: 8 marks, f836479227700364
+Resistor ["a", "b"] close: 12 marks, a20ada5fe60f73bb
+Resistor ["a", "b"] driven: 7 marks, e308a95043fe2f74
+Resistor ["a", "b"] driven #2: 7 marks, e308a95043fe2f74
+Resistor ["a", "b"] lying: 3 marks, f8b8be4403fe6e1c
+Resistor ["a", "b"] upright: 3 marks, 5774dc82cc690ff1
+Resistor ["a", "b"] upright #2: 3 marks, 5774dc82cc690ff1
+Resistor ["x", "y"] lying: 3 marks, f8b8be4403fe6e1c
+Schottky ["a", "k"] close: 14 marks, 38865b454384bb29
+Schottky ["a", "k"] driven: 10 marks, 2fdd3323cb7d4a1f
+Schottky ["a", "k"] driven #2: 10 marks, c99731b96816ea52
+Schottky ["a", "k"] lying: 6 marks, 0886d9505e36e7ef
+Schottky ["a", "k"] upright: 6 marks, 1c46d0ca2f11df03
+Schottky ["a", "k"] upright #2: 6 marks, bd3f1cc6e3f3d08d
+Schottky ["anode", "cathode"] close: 14 marks, 38865b454384bb29
+Schottky ["anode", "cathode"] driven: 10 marks, 2fdd3323cb7d4a1f
+Schottky ["anode", "cathode"] driven #2: 10 marks, c99731b96816ea52
+Schottky ["anode", "cathode"] lying: 6 marks, 0886d9505e36e7ef
+Schottky ["anode", "cathode"] upright: 6 marks, 1c46d0ca2f11df03
+Schottky ["anode", "cathode"] upright #2: 6 marks, bd3f1cc6e3f3d08d
+Schottky ["c", "x"] lying: 6 marks, 0886d9505e36e7ef
+Schottky ["neg", "pos"] close: 14 marks, 38865b454384bb29
+Schottky ["neg", "pos"] driven: 10 marks, c99731b96816ea52
+Schottky ["neg", "pos"] driven #2: 10 marks, 2fdd3323cb7d4a1f
+Schottky ["neg", "pos"] lying: 6 marks, 0886d9505e36e7ef
+Schottky ["neg", "pos"] upright: 6 marks, bd3f1cc6e3f3d08d
+Schottky ["neg", "pos"] upright #2: 6 marks, 1c46d0ca2f11df03
+Schottky ["p", "x"] lying: 6 marks, 0886d9505e36e7ef
+Tvs ["a", "k"] close: 14 marks, 83c399a37c548376
+Tvs ["a", "k"] driven: 10 marks, 31981840e9cd160a
+Tvs ["a", "k"] driven #2: 10 marks, 20deb0b8af7bdff7
+Tvs ["a", "k"] lying: 6 marks, 50416c29c8164c0d
+Tvs ["a", "k"] upright: 6 marks, 724648933cceb8cd
+Tvs ["a", "k"] upright #2: 6 marks, 7bf69bd530c6b0a7
+Tvs ["anode", "cathode"] close: 14 marks, 83c399a37c548376
+Tvs ["anode", "cathode"] driven: 10 marks, 31981840e9cd160a
+Tvs ["anode", "cathode"] driven #2: 10 marks, 20deb0b8af7bdff7
+Tvs ["anode", "cathode"] lying: 6 marks, 50416c29c8164c0d
+Tvs ["anode", "cathode"] upright: 6 marks, 724648933cceb8cd
+Tvs ["anode", "cathode"] upright #2: 6 marks, 7bf69bd530c6b0a7
+Tvs ["c", "x"] lying: 6 marks, 50416c29c8164c0d
+Tvs ["neg", "pos"] close: 14 marks, 83c399a37c548376
+Tvs ["neg", "pos"] driven: 10 marks, 20deb0b8af7bdff7
+Tvs ["neg", "pos"] driven #2: 10 marks, 31981840e9cd160a
+Tvs ["neg", "pos"] lying: 6 marks, 50416c29c8164c0d
+Tvs ["neg", "pos"] upright: 6 marks, 7bf69bd530c6b0a7
+Tvs ["neg", "pos"] upright #2: 6 marks, 724648933cceb8cd
+Tvs ["p", "x"] lying: 6 marks, 50416c29c8164c0d
+Zener ["a", "k"] close: 14 marks, 9b1d28c600dcfc7e
+Zener ["a", "k"] driven: 10 marks, 9423768fda195c9a
+Zener ["a", "k"] driven #2: 10 marks, 23b0876fa91b93f7
+Zener ["a", "k"] lying: 6 marks, 7b4c08134bb0fe73
+Zener ["a", "k"] upright: 6 marks, 28acdb345f7b5424
+Zener ["a", "k"] upright #2: 6 marks, 3938a91bd4628b41
+Zener ["anode", "cathode"] close: 14 marks, 9b1d28c600dcfc7e
+Zener ["anode", "cathode"] driven: 10 marks, 9423768fda195c9a
+Zener ["anode", "cathode"] driven #2: 10 marks, 23b0876fa91b93f7
+Zener ["anode", "cathode"] lying: 6 marks, 7b4c08134bb0fe73
+Zener ["anode", "cathode"] upright: 6 marks, 28acdb345f7b5424
+Zener ["anode", "cathode"] upright #2: 6 marks, 3938a91bd4628b41
+Zener ["c", "x"] lying: 6 marks, 7b4c08134bb0fe73
+Zener ["neg", "pos"] close: 14 marks, 9b1d28c600dcfc7e
+Zener ["neg", "pos"] driven: 10 marks, 23b0876fa91b93f7
+Zener ["neg", "pos"] driven #2: 10 marks, 9423768fda195c9a
+Zener ["neg", "pos"] lying: 6 marks, 7b4c08134bb0fe73
+Zener ["neg", "pos"] upright: 6 marks, 3938a91bd4628b41
+Zener ["neg", "pos"] upright #2: 6 marks, 28acdb345f7b5424
+Zener ["p", "x"] lying: 6 marks, 7b4c08134bb0fe73

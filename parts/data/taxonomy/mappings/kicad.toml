@@ -1,0 +1,171 @@
+# KiCad's libraries. The first rule that names a library holds. `RF_*` libraries are a mix and stay unmapped.
+schema = "kicad"
+version = "2026-12-24"
+
+[[class]]
+name = "^Regulator Linear$"
+group = ["symbol"]
+needs = ["linear_regulator"]
+[[class]]
+name = "^(Regulator Switching|Regulator SwitchedCapacitor|Converter (ACDC|DCDC|DCDC Isolated))$"
+group = ["symbol"]
+needs = ["switching_regulator"]
+[[class]]
+name = "^Reference Voltage$"
+group = ["symbol"]
+needs = ["voltage_reference"]
+[[class]]
+name = "^(MCU|CPU|DSP) "
+group = ["symbol"]
+needs = ["processor", "supply"]
+may = ["memory_array", "digital_io", "alternate_functions"]
+[[class]]
+name = "^(FPGA|CPLD) |^Logic Programmable$"
+group = ["symbol"]
+needs = ["programmable_logic", "supply"]
+[[class]]
+name = "^Memory (EEPROM|EPROM|Flash|NVRAM|RAM|ROM)$"
+group = ["symbol"]
+needs = ["memory_array"]
+may = ["bus_interface"]
+[[class]]
+name = "^(4xxx|74x|Logic LevelTranslator)"
+group = ["symbol"]
+needs = ["logic_function"]
+[[class]]
+name = "^Amplifier "
+group = ["symbol"]
+needs = ["amplifier"]
+[[class]]
+name = "^Comparator$"
+group = ["symbol"]
+needs = ["comparator"]
+[[class]]
+name = "^Analog ADC$"
+group = ["symbol"]
+needs = ["adc"]
+[[class]]
+name = "^Analog DAC$"
+group = ["symbol"]
+needs = ["dac"]
+[[class]]
+name = "^Analog Switch$"
+group = ["symbol"]
+needs = ["analog_switch"]
+[[class]]
+name = "^Battery Management$"
+group = ["symbol"]
+needs = ["charger"]
+relation = "narrower"
+[[class]]
+name = "^Interface (CAN|CurrentLoop|Ethernet|HDMI|HID|LineDriver|Telecom|UART|USB)"
+group = ["symbol"]
+needs = ["bus_interface"]
+[[class]]
+name = "^Isolator"
+group = ["symbol"]
+needs = ["isolation"]
+[[class]]
+name = "^Driver "
+group = ["symbol"]
+needs = ["driver"]
+[[class]]
+name = "^Sensor"
+group = ["symbol"]
+needs = ["sensor_element"]
+[[class]]
+name = "^Timer"
+group = ["symbol"]
+needs = ["clock_source"]
+[[class]]
+name = "^LED$"
+group = ["symbol"]
+needs = ["led"]
+[[class]]
+name = "^Display "
+group = ["symbol"]
+needs = ["display"]
+[[class]]
+name = "^Diode$"
+group = ["symbol"]
+needs = ["diode"]
+[[class]]
+name = "^Transistor BJT$"
+group = ["symbol"]
+needs = ["bipolar_transistor"]
+[[class]]
+name = "^Transistor FET"
+group = ["symbol"]
+needs = ["field_effect_transistor"]
+[[class]]
+name = "^Transistor Power Module$"
+group = ["symbol"]
+needs = ["power_stage"]
+[[class]]
+name = "^Relay$|^Relay "
+needs = ["coil", "contact"]
+[[class]]
+name = "^Transformer"
+needs = ["transformer"]
+[[class]]
+name = "^Potentiometer (SMD|THT)$"
+group = ["footprint"]
+needs = ["resistive_element"]
+[[class]]
+name = "^(Connector|TerminalBlock)"
+needs = ["connector_positions"]
+[[class]]
+name = "^Resistor "
+group = ["footprint"]
+needs = ["resistor"]
+[[class]]
+name = "^Capacitor Tantalum"
+group = ["footprint"]
+needs = ["polarised_capacitor"]
+[[class]]
+name = "^Capacitor "
+group = ["footprint"]
+needs = ["capacitor"]
+[[class]]
+name = "^(Inductor|Ferrite) "
+group = ["footprint"]
+needs = ["inductor"]
+[[class]]
+name = "^Diode "
+group = ["footprint"]
+needs = ["diode"]
+[[class]]
+name = "^LED "
+group = ["footprint"]
+needs = ["led"]
+[[class]]
+name = "^Fuse$"
+group = ["footprint"]
+needs = ["fuse_element|resettable_fuse"]
+[[class]]
+name = "^Buzzer"
+group = ["footprint"]
+needs = ["sound"]
+[[class]]
+name = "^Battery$"
+group = ["footprint"]
+needs = ["cell|holder"]
+[[class]]
+name = "^Heatsink"
+group = ["footprint"]
+needs = ["heat_path"]
+[[class]]
+name = "^(MountingHole|Mounting Wuerth)"
+group = ["footprint"]
+needs = ["bore|thread"]
+[[class]]
+name = "^RF (Antenna|Shielding)$"
+group = ["footprint"]
+needs = ["antenna|shielding"]
+[[class]]
+name = "^RF (Filter)$"
+group = ["symbol"]
+needs = ["filter"]
+[[class]]
+name = "^(RF GPS|RF GSM|RF Module)$"
+needs = ["radio"]

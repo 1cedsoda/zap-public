@@ -1,0 +1,32 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "213984b0a5d6e6591bd9fffaa702b716"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"c_bat" = { asked = "87baa21d62b33442", result = { at = "223.52mm, -190.5mm", axis = "upright", pins = ["a", "b"] } }
+"c_in" = { asked = "d8df7bd0b37d7a56", result = { at = "195.58mm, -190.5mm", axis = "upright", pins = ["a", "b"] } }
+"c_vcc" = { asked = "07af37c87f152b19", result = { at = "238.76mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"charger" = { asked = "b01a2039c5458d2a", result = { at = "210.82mm, -139.7mm" } }
+"guard" = { asked = "aff46d381c7c9393", result = { at = "226.06mm, -15.24mm" } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -231.14mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -231.14mm" } }
+"j_cell" = { asked = "f1267ed98e907333", result = { at = "10.16mm, -109.22mm" } }
+"j_load" = { asked = "f1267ed98e907333", result = { at = "71.12mm, -109.22mm" } }
+"j_usb" = { asked = "4e370f9e02dc8f21", result = { at = "10.16mm, -15.24mm" } }
+"led_charge" = { asked = "e795dfc7e56870ec", result = { at = "124.46mm, -114.3mm", axis = "upright", pins = ["anode", "cathode"] } }
+"led_done" = { asked = "e72c051a5e712a72", result = { at = "124.46mm, -165.1mm", axis = "upright", pins = ["anode", "cathode"] } }
+"r_cc[0]" = { asked = "8c162da0ab523bde", result = { at = "88.9mm, -35.56mm", axis = "upright", pins = ["a", "b"] } }
+"r_cc[1]" = { asked = "6014f93072b92c29", result = { at = "58.42mm, -38.1mm", axis = "upright", pins = ["a", "b"] } }
+"r_charge" = { asked = "b8a69b793b65e3ef", result = { at = "157.48mm, -124.46mm", axis = "lying", pins = ["a", "b"] } }
+"r_done" = { asked = "d717a087b703586b", result = { at = "157.48mm, -152.4mm", axis = "lying", pins = ["a", "b"] } }
+"r_prog" = { asked = "b2e3f8224e9151d7", result = { at = "264.16mm, -149.86mm", axis = "upright", pins = ["a", "b"] } }
+"r_vcc" = { asked = "c7ad1b5cfca1e7d1", result = { at = "208.28mm, -71.12mm", axis = "upright", pins = ["b", "a"] } }
+"r_vm" = { asked = "00d7c1bc0510a037", result = { at = "271.78mm, -17.78mm", axis = "upright", pins = ["a", "b"] } }
+"switch" = { asked = "89808bc70d8e3715", result = { at = "147.32mm, -38.1mm" } }

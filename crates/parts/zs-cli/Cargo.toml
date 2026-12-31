@@ -1,0 +1,33 @@
+[package]
+name = "zs-cli"
+description = "The `zs` command line and the MCP server over stdio: thin surfaces over the engine."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "zs"
+path = "src/main.rs"
+
+[dependencies]
+zs-store = { workspace = true }
+zs-check.workspace = true
+zs-bom.workspace = true
+zs-alternates.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+zs-connect.workspace = true
+zs-derive.workspace = true
+zs-engine.workspace = true
+zs-loop.workspace = true
+zs-model.workspace = true
+zs-target.workspace = true
+zs-terms.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dev-dependencies]
+tempfile.workspace = true

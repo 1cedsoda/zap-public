@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7.98 -7.93 15.96 14.74" style="background:#0b1220" role="img" aria-label="Footprint USB_C_Receptacle_HRO_TYPE-C-31-M-12">
+<title>Footprint USB_C_Receptacle_HRO_TYPE-C-31-M-12</title>
+<g transform="scale(1,-1)" stroke-linecap="round">
+<line x1="-4.7" y1="1.9" x2="-4.7" y2="-0.1" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-4.7" y1="-2" x2="-4.7" y2="-3.9" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-4.7" y1="-3.9" x2="4.7" y2="-3.9" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="4.7" y1="1.9" x2="4.7" y2="-0.1" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="4.7" y1="-2" x2="4.7" y2="-3.9" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-4.47" y1="3.65" x2="-4.47" y2="-3.65" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-4.47" y1="3.65" x2="4.47" y2="3.65" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-4.47" y1="-3.65" x2="4.47" y2="-3.65" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="4.47" y1="3.65" x2="4.47" y2="-3.65" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-5.32" y1="5.27" x2="-5.32" y2="-4.15" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-5.32" y1="5.27" x2="5.32" y2="5.27" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-5.32" y1="-4.15" x2="5.32" y2="-4.15" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="5.32" y1="5.27" x2="5.32" y2="-4.15" stroke="#e879f9" stroke-width="0.05"/>
+<g transform="translate(-2.89 2.6) rotate(0)"><circle r="0.325" fill="#d4a017" fill-opacity="0.9"/><circle r="0.325" fill="#020617" stroke="#94a3b8" stroke-width="0.039"/></g>
+<g transform="translate(2.89 2.6) rotate(0)"><circle r="0.325" fill="#d4a017" fill-opacity="0.9"/><circle r="0.325" fill="#020617" stroke="#94a3b8" stroke-width="0.039"/></g>
+<g transform="translate(-3.25 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2.45 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-1.25 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-0.25 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(0.25 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(1.25 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2.45 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(3.25 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(3.25 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2.45 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(1.75 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(0.75 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-0.75 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-1.75 4.045) rotate(0)"><rect x="-0.15" y="-0.725" width="0.3" height="1.45" rx="0.075" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2.45 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-3.25 4.045) rotate(0)"><rect x="-0.3" y="-0.725" width="0.6" height="1.45" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-4.32 3.13) rotate(90)"><rect x="-1.05" y="-0.5" width="2.1" height="1" rx="0.5" fill="#d4a017" fill-opacity="0.9"/><rect x="-0.85" y="-0.3" width="1.7" height="0.6" rx="0.3" fill="#020617" stroke="none" stroke-width="0.036"/></g>
+<g transform="translate(-4.32 -1.05) rotate(90)"><rect x="-0.8" y="-0.5" width="1.6" height="1" rx="0.5" fill="#d4a017" fill-opacity="0.9"/><rect x="-0.6" y="-0.3" width="1.2" height="0.6" rx="0.3" fill="#020617" stroke="none" stroke-width="0.036"/></g>
+<g transform="translate(4.32 3.13) rotate(90)"><rect x="-1.05" y="-0.5" width="2.1" height="1" rx="0.5" fill="#d4a017" fill-opacity="0.9"/><rect x="-0.85" y="-0.3" width="1.7" height="0.6" rx="0.3" fill="#020617" stroke="none" stroke-width="0.036"/></g>
+<g transform="translate(4.32 -1.05) rotate(90)"><rect x="-0.8" y="-0.5" width="1.6" height="1" rx="0.5" fill="#d4a017" fill-opacity="0.9"/><rect x="-0.6" y="-0.3" width="1.2" height="0.6" rx="0.3" fill="#020617" stroke="none" stroke-width="0.036"/></g>
+<g transform="translate(-3.25 4.045)"><circle r="0.1277" fill="none" stroke="#f472b6" stroke-width="0.0426"/><circle r="0.0319" fill="#f472b6"/></g>
+</g>
+<text x="-3.25" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A1</text>
+<text x="-2.45" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A4</text>
+<text x="-1.25" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A5</text>
+<text x="-0.25" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A6</text>
+<text x="0.25" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A7</text>
+<text x="1.25" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A8</text>
+<text x="2.45" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A9</text>
+<text x="3.25" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">A12</text>
+<text x="3.25" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B1</text>
+<text x="2.45" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B4</text>
+<text x="1.75" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B5</text>
+<text x="0.75" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B6</text>
+<text x="-0.75" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B7</text>
+<text x="-1.75" y="-4.045" font-size="0.2" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B8</text>
+<text x="-2.45" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B9</text>
+<text x="-3.25" y="-4.045" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">B12</text>
+<text x="-4.32" y="-3.13" font-size="0.5" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">SH</text>
+<text x="-4.32" y="1.05" font-size="0.5" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">SH</text>
+<text x="4.32" y="-3.13" font-size="0.5" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">SH</text>
+<text x="4.32" y="1.05" font-size="0.5" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">SH</text>
+</svg>

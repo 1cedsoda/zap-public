@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.55 -4.65 11.1 9.2" style="background:#0b1220" role="img" aria-label="Footprint SOIC-8_3.9x4.9mm_P1.27mm">
+<title>Footprint SOIC-8_3.9x4.9mm_P1.27mm</title>
+<g transform="scale(1,-1)" stroke-linecap="round">
+<line x1="-2.06" y1="2.56" x2="2.06" y2="2.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-2.06" y1="2.465" x2="-2.06" y2="2.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-2.06" y1="-2.56" x2="-2.06" y2="-2.465" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="2.06" y1="2.56" x2="2.06" y2="2.465" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="2.06" y1="-2.465" x2="2.06" y2="-2.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="2.06" y1="-2.56" x2="-2.06" y2="-2.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<polygon points="-2.6,2.47 -2.84,2.8 -2.36,2.8" fill="#f1f5f9" stroke="#f1f5f9" stroke-width="0.12" stroke-linejoin="round"/>
+<polygon points="-0.975,2.45 1.95,2.45 1.95,-2.45 -1.95,-2.45 -1.95,1.475" fill="none" stroke="#60a5fa" stroke-width="0.1" stroke-linejoin="round"/>
+<line x1="-3.7" y1="2.46" x2="-2.2" y2="2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-3.7" y1="-2.46" x2="-3.7" y2="2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-2.2" y1="2.7" x2="2.2" y2="2.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-2.2" y1="2.46" x2="-2.2" y2="2.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-2.2" y1="-2.46" x2="-3.7" y2="-2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-2.2" y1="-2.7" x2="-2.2" y2="-2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.2" y1="2.7" x2="2.2" y2="2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.2" y1="2.46" x2="3.7" y2="2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.2" y1="-2.46" x2="2.2" y2="-2.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.2" y1="-2.7" x2="-2.2" y2="-2.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="3.7" y1="2.46" x2="3.7" y2="-2.46" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="3.7" y1="-2.46" x2="2.2" y2="-2.46" stroke="#e879f9" stroke-width="0.05"/>
+<g transform="translate(-2.475 1.905) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2.475 0.635) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2.475 -0.635) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2.475 -1.905) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2.475 -1.905) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2.475 -0.635) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2.475 0.635) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2.475 1.905) rotate(0)"><rect x="-0.975" y="-0.3" width="1.95" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2.475 1.905)"><circle r="0.0888" fill="none" stroke="#f472b6" stroke-width="0.0296"/><circle r="0.0222" fill="#f472b6"/></g>
+</g>
+<text x="-2.475" y="-1.905" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">1</text>
+<text x="-2.475" y="-0.635" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">2</text>
+<text x="-2.475" y="0.635" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">3</text>
+<text x="-2.475" y="1.905" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">4</text>
+<text x="2.475" y="1.905" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">5</text>
+<text x="2.475" y="0.635" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">6</text>
+<text x="2.475" y="-0.635" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">7</text>
+<text x="2.475" y="-1.905" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">8</text>
+</svg>

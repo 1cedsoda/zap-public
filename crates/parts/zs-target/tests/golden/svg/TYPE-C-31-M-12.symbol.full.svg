@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14.4 -20.4 32.8 44.8" style="background:#0b1220" role="img" aria-label="Symbol USB_C_Receptacle_USB2.0_16P">
+<title>Symbol USB_C_Receptacle_USB2.0_16P</title>
+<g transform="scale(1,-1)">
+<rect x="-0.2" y="-14" width="0.4" height="0.8" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="11.8" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="7.8" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="5.8" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="1.8" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="-0.2" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="-2.2" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="-4.2" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="-10.2" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="7.2" y="-12.2" width="0.8" height="0.4" fill="none" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="-8" y="-14" width="16" height="28" fill="#2a1520" stroke="#fb7185" stroke-width="0.2"/>
+<polyline points="-7,-3 -7,3" fill="none" stroke="#fb7185" stroke-width="0.4" stroke-linejoin="round"/>
+<rect x="-6" y="-3" width="1" height="6" fill="#2a1520" stroke="#fb7185" stroke-width="0.2"/>
+<path d="M -6 3 A 0.5 0.5 0 0 0 -5 3" fill="none" stroke="#fb7185" stroke-width="0.2"/>
+<path d="M -6 3 A 0.5 0.5 0 0 0 -5 3" fill="none" stroke="#fb7185" stroke-width="0.2"/>
+<path d="M -7 3 A 1.5 1.5 0 0 0 -4 3" fill="none" stroke="#fb7185" stroke-width="0.4"/>
+<path d="M -4 -3 A 1.5 1.5 0 0 0 -7 -3" fill="none" stroke="#fb7185" stroke-width="0.4"/>
+<path d="M -5 -3 A 0.5 0.5 0 0 0 -6 -3" fill="none" stroke="#fb7185" stroke-width="0.2"/>
+<path d="M -5 -3 A 0.5 0.5 0 0 0 -6 -3" fill="none" stroke="#fb7185" stroke-width="0.2"/>
+<polyline points="-4,3 -4,-3" fill="none" stroke="#fb7185" stroke-width="0.4" stroke-linejoin="round"/>
+<circle cx="-2" cy="0.9" r="0.5" fill="#2a1520" stroke="#fb7185" stroke-width="0.2"/>
+<polyline points="-1,3.4 0,5.4 1,3.4 -1,3.4" fill="#2a1520" stroke="#fb7185" stroke-width="0.2" stroke-linejoin="round"/>
+<polyline points="0,-1.6 2,0.4 2,1.4" fill="none" stroke="#fb7185" stroke-width="0.4" stroke-linejoin="round"/>
+<polyline points="0,-2.6 -2,-0.6 -2,0.4" fill="none" stroke="#fb7185" stroke-width="0.4" stroke-linejoin="round"/>
+<polyline points="0,-4.6 0,3.4" fill="none" stroke="#fb7185" stroke-width="0.4" stroke-linejoin="round"/>
+<circle cx="0" cy="-4.6" r="1" fill="#2a1520" stroke="#fb7185" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="1.5" y="1.4" width="1" height="1" fill="#2a1520" stroke="#fb7185" stroke-width="0.2"/>
+<line x1="0" y1="-18" x2="0" y2="-14" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="0" cy="-18" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+<line x1="12" y1="12" x2="8" y2="12" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="12" cy="12" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+<line x1="12" y1="8" x2="8" y2="8" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="8" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="-2" x2="8" y2="-2" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="-2" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="2" x2="8" y2="2" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="2" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="-10" x2="8" y2="-10" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="-10" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="6" x2="8" y2="6" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="6" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="-4" x2="8" y2="-4" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="-4" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="0" x2="8" y2="0" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="0" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="12" y1="-12" x2="8" y2="-12" stroke="#c084fc" stroke-width="0.1"/><circle cx="12" cy="-12" r="0.12" fill="none" stroke="#c084fc" stroke-width="0.05"/>
+<line x1="-6" y1="-18" x2="-6" y2="-14" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="-6" cy="-18" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+</g>
+<text x="0" y="13.5" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif" transform="rotate(-90 0 13.5)">GND</text>
+<text x="-0.25" y="16" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 -0.25 16)">A1</text>
+<text x="7.5" y="-12" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">VBUS</text>
+<text x="10" y="-12.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">A4</text>
+<text x="7.5" y="-8" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">CC1</text>
+<text x="10" y="-8.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">A5</text>
+<text x="7.5" y="2" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">D+</text>
+<text x="10" y="1.75" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">A6</text>
+<text x="7.5" y="-2" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">D-</text>
+<text x="10" y="-2.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">A7</text>
+<text x="7.5" y="10" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">SBU1</text>
+<text x="10" y="9.75" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">A8</text>
+<text x="7.5" y="-6" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">CC2</text>
+<text x="10" y="-6.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">B5</text>
+<text x="7.5" y="4" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">D+</text>
+<text x="10" y="3.75" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">B6</text>
+<text x="7.5" y="0" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">D-</text>
+<text x="10" y="-0.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">B7</text>
+<text x="7.5" y="12" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">SBU2</text>
+<text x="10" y="11.75" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">B8</text>
+<text x="-6" y="13.5" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif" transform="rotate(-90 -6 13.5)">SHIELD</text>
+<text x="-6.25" y="16" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 -6.25 16)">SH</text>
+<text x="-8" y="-14.6" font-size="0.8" fill="#e2e8f0" text-anchor="start" font-family="ui-sans-serif, system-ui, sans-serif">J? USB_C_Receptacle_USB2.0_16P</text>
+</svg>

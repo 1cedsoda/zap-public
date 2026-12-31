@@ -1,0 +1,29 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "64de401c2ea3188e98e3054564aedacb"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"c_bulk" = { asked = "28187b42bf985615", result = { at = "162.56mm, -99.06mm", axis = "upright", pins = ["a", "b"] } }
+"c_logic" = { asked = "8bef490fd885677e", result = { at = "144.78mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"c_mid" = { asked = "e279827f472e38f0", result = { at = "73.66mm, -38.1mm", axis = "upright", pins = ["a", "b"] } }
+"c_side" = { asked = "0e38b797b9364f91", result = { at = "177.8mm, -71.12mm", axis = "upright", pins = ["a", "b"] } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "111.76mm, -167.64mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "149.86mm, -167.64mm" } }
+"hole[2]" = { asked = "32aff213dbfa8984", result = { at = "187.96mm, -167.64mm" } }
+"hole[3]" = { asked = "32aff213dbfa8984", result = { at = "226.06mm, -167.64mm" } }
+"j_bus" = { asked = "f1267ed98e907333", result = { at = "246.38mm, -35.56mm", mirror = true } }
+"j_logic" = { asked = "4e49bb07e08fb9e8", result = { at = "71.12mm, -60.96mm" } }
+"j_power" = { asked = "f1267ed98e907333", result = { at = "10.16mm, -2.54mm" } }
+"j_term" = { asked = "f1267ed98e907333", result = { at = "248.92mm, -7.62mm", mirror = true } }
+"led" = { asked = "105517e6dea5b542", result = { at = "12.7mm, -58.42mm", axis = "upright", pins = ["anode", "cathode"] } }
+"r_h" = { asked = "d12968f3441a73be", result = { at = "139.7mm, -12.7mm", axis = "lying", pins = ["b", "a"] } }
+"r_l" = { asked = "e38dfdb35643f49f", result = { at = "139.7mm, -132.08mm", axis = "lying", pins = ["a", "b"] } }
+"r_led" = { asked = "9a3f0b2bb645dbde", result = { at = "12.7mm, -35.56mm", axis = "upright", pins = ["a", "b"] } }
+"u" = { asked = "c1030de13f568739", result = { at = "160.02mm, -30.48mm" } }

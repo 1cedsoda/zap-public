@@ -1,0 +1,4 @@
+loom.cable#core[0]: loom.plug_a.contact.pin[0] - loom.plug_b.contact.pin[0], 0.205mm2, 45 .. 55mm
+loom.cable#core[1]: loom.plug_a.contact.pin[1] - loom.plug_b.contact.pin[1], 0.205mm2, 45 .. 55mm
+loom.cable#core[2]: loom.plug_a.contact.pin[2] - loom.plug_b.contact.pin[2], 0.205mm2, 45 .. 55mm
+loom.cable#core[3]: loom.plug_a.contact.pin[3] - loom.plug_b.contact.pin[3], 0.205mm2, 45 .. 55mm

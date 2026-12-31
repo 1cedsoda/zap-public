@@ -1,0 +1,204 @@
+# The 48 categories of the evaluation set as a schema of its own. What each is made of stands in mappings/zs.toml.
+id = "zs"
+version = "1"
+
+[terms]
+id = "own"
+connection = "zs"
+version = 1
+url = "data/truth/taxonomy.toml"
+verified = true
+note = "Our own."
+licence = { class = "open", obligations = [] }
+
+[classes.resistor_chip]
+name = "resistor chip"
+group = "passive"
+
+[classes.resistor_power_shunt_tht]
+name = "resistor power shunt tht"
+group = "passive"
+
+[classes.resistor_network]
+name = "resistor network"
+group = "passive"
+
+[classes.potentiometer_trimmer]
+name = "potentiometer trimmer"
+group = "passive"
+
+[classes.thermistor_varistor]
+name = "thermistor varistor"
+group = "passive"
+
+[classes.capacitor_ceramic]
+name = "capacitor ceramic"
+group = "passive"
+
+[classes.capacitor_electrolytic_polymer_tantalum]
+name = "capacitor electrolytic polymer tantalum"
+group = "passive"
+
+[classes.capacitor_film_supercap]
+name = "capacitor film supercap"
+group = "passive"
+
+[classes.inductor_ferrite]
+name = "inductor ferrite"
+group = "passive"
+
+[classes.transformer_choke]
+name = "transformer choke"
+group = "passive"
+
+[classes.filter_rf_passive_antenna]
+name = "filter rf passive antenna"
+group = "passive"
+
+[classes.crystal_resonator_oscillator]
+name = "crystal resonator oscillator"
+group = "passive"
+
+[classes.fuse_ptc]
+name = "fuse ptc"
+group = "protection"
+
+[classes.tvs_esd_gdt]
+name = "tvs esd gdt"
+group = "protection"
+
+[classes.diode_rectifier_zener]
+name = "diode rectifier zener"
+group = "discrete"
+
+[classes.bipolar]
+name = "bipolar"
+group = "discrete"
+
+[classes.mosfet_jfet]
+name = "mosfet jfet"
+group = "discrete"
+
+[classes.igbt_thyristor_wide_bandgap]
+name = "igbt thyristor wide bandgap"
+group = "discrete"
+
+[classes.power_module]
+name = "power module"
+group = "discrete"
+
+[classes.led_display]
+name = "led display"
+group = "opto"
+
+[classes.optocoupler_photo]
+name = "optocoupler photo"
+group = "opto"
+
+[classes.logic]
+name = "logic"
+group = "integrated"
+
+[classes.amplifier_comparator_reference]
+name = "amplifier comparator reference"
+group = "integrated"
+
+[classes.converter_adc_dac]
+name = "converter adc dac"
+group = "integrated"
+
+[classes.regulator_linear]
+name = "regulator linear"
+group = "integrated"
+
+[classes.converter_switching_battery]
+name = "converter switching battery"
+group = "integrated"
+
+[classes.driver_motor_gate_led]
+name = "driver motor gate led"
+group = "integrated"
+
+[classes.interface_isolator_switch]
+name = "interface isolator switch"
+group = "integrated"
+
+[classes.timer_clock]
+name = "timer clock"
+group = "integrated"
+
+[classes.memory_flash_eeprom_sram]
+name = "memory flash eeprom sram"
+group = "integrated"
+
+[classes.memory_dram_managed]
+name = "memory dram managed"
+group = "integrated"
+
+[classes.microcontroller_small]
+name = "microcontroller small"
+group = "integrated"
+
+[classes.microcontroller_large]
+name = "microcontroller large"
+group = "integrated"
+
+[classes.processor_dsp]
+name = "processor dsp"
+group = "integrated"
+
+[classes.fpga_cpld]
+name = "fpga cpld"
+group = "integrated"
+
+[classes.rf_wireless_ic]
+name = "rf wireless ic"
+group = "integrated"
+
+[classes.sensor]
+name = "sensor"
+group = "integrated"
+
+[classes.audio_video]
+name = "audio video"
+group = "integrated"
+
+[classes.module_wireless_gnss]
+name = "module wireless gnss"
+group = "module"
+
+[classes.module_dcdc_acdc]
+name = "module dcdc acdc"
+group = "module"
+
+[classes.connector_board_wire]
+name = "connector board wire"
+group = "electromechanical"
+
+[classes.connector_interface]
+name = "connector interface"
+group = "electromechanical"
+
+[classes.switch_button_encoder]
+name = "switch button encoder"
+group = "electromechanical"
+
+[classes.relay_contactor]
+name = "relay contactor"
+group = "electromechanical"
+
+[classes.buzzer_speaker_microphone_motor]
+name = "buzzer speaker microphone motor"
+group = "electromechanical"
+
+[classes.battery_holder_fuse_holder]
+name = "battery holder fuse holder"
+group = "electromechanical"
+
+[classes.fastener_spacer_insert]
+name = "fastener spacer insert"
+group = "mechanical"
+
+[classes.heatsink_shield_enclosure_clip]
+name = "heatsink shield enclosure clip"
+group = "mechanical"

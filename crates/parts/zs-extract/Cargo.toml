@@ -1,0 +1,21 @@
+[package]
+name = "zs-extract"
+description = "Datasheets: page text with word boxes, page images, extractors with versions, anchors, the gold set."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ureq.workspace = true
+toml.workspace = true
+zs-identity.workspace = true
+zs-ir.workspace = true
+zs-model.workspace = true
+zs-schema.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

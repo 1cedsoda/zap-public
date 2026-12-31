@@ -1,0 +1,36 @@
+[package]
+name = "zap-build"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+zap-syntax.workspace = true
+zap-lang.workspace = true
+zap-rules.workspace = true
+zap-solvers.workspace = true
+zap-io.workspace = true
+inception.workspace = true
+serde_json.workspace = true
+# The pin file of the dependencies (`zap.lock/packages.toml`).
+toml = { version = "1.2.3", default-features = false, features = ["std", "parse", "display", "serde"] }
+# Writes accepted modules into `[trust]` of a `zap.toml`.
+toml_edit.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+zap-test.workspace = true
+
+[[test]]
+name = "project_corpus"
+harness = false
+
+[lints]
+workspace = true

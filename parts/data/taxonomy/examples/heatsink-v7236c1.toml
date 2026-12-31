@@ -1,0 +1,27 @@
+id = "heatsink-v7236c1"
+title = "V7236C1, clip-on heatsink 24 K/W"
+document = "3f952b47f26e1e12e964c8cd5d33c377603669e8eb7cd19216933f8c1a83608c"
+class = [{ schema = "zs", class = "heatsink_shield_enclosure_clip", source = "read by hand" }]
+node = [
+  { id = "part", level = "part", traits = { outline = {}, material = {}, heat_path = {} } },
+  { id = "hole", level = "feature", traits = { bore = {} } },
+  { id = "order", level = "variant", traits = { ordering = {} } },
+]
+statement = [
+  { on = "part", is = "outline.length", basis = "by_design", nominal = 0.01905, tolerance = { plus = 0.0002, minus = 0.0002 }, at = "drawing" },
+  { on = "part", is = "outline.width", basis = "by_design", nominal = 0.01321, tolerance = { plus = 0.0002, minus = 0.0002 }, at = "drawing" },
+  { on = "part", is = "outline.height", basis = "by_design", nominal = 0.0127, tolerance = { plus = 0.0002, minus = 0.0002 }, at = "table, H" },
+  { on = "part", is = "outline.thickness", basis = "by_design", nominal = 0.0012, tolerance = { plus = 0.0002, minus = 0.0002 }, at = "notes" },
+  { on = "part", is = "material.material", basis = "by_design", words = ["Aluminium"], at = "notes" },
+  { on = "part", is = "material.grade", basis = "by_design", words = ["AL 1100"], at = "notes" },
+  { on = "part", is = "material.finish", basis = "by_design", words = ["Black anodized"], at = "table" },
+  { on = "part", is = "heat_path.thermal_resistance", nominal = 24, at = "table; no basis and no air speed given" },
+  { on = "hole", is = "bore.diameter", basis = "by_design", nominal = 0.00381, tolerance = { plus = 0.0001, minus = 0.0001 }, at = "drawing" },
+  { on = "order", is = "ordering.number", basis = "nominal", words = ["V7236C1"], at = "table" },
+]
+open = [
+  { name = "Position of the hole", text = "13.33 mm from the end" },
+  { name = "Inner width", text = "10.8 mm" },
+  { name = "Slots of the fins", text = "1.65 mm wide, 2.50 mm apart, 4 mm above the base" },
+  { name = "Step at the end", text = "3.9 mm" },
+]

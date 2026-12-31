@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "led-driver"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

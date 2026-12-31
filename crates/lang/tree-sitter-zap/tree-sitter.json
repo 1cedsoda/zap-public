@@ -1,0 +1,22 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "zap",
+      "camelcase": "Zap",
+      "title": "Zap",
+      "scope": "source.zap",
+      "file-types": ["zap"],
+      "injection-regex": "^zap$",
+      "highlights": "queries/highlights.scm",
+      "class-name": "TreeSitterZap"
+    }
+  ],
+  "metadata": {
+    "version": "0.4.0",
+    "license": "UNLICENSED",
+    "description": "Zap grammar for tree-sitter",
+    "links": { "repository": "https://github.com/1cedsoda/zap" }
+  },
+  "bindings": { "c": false, "go": false, "node": false, "python": false, "rust": true, "swift": false }
+}

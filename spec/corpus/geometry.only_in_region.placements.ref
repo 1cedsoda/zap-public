@@ -1,0 +1,8 @@
+t[(0, 0)]: (0mm, 0mm) rot 0deg
+t[(0, 1)]: (0mm, 2mm) rot 0deg
+t[(0, 2)]: (0mm, 4mm) rot 0deg
+t[(1, 0)]: (2mm, 0mm) rot 0deg
+t[(1, 2)]: (2mm, 4mm) rot 0deg
+t[(2, 0)]: (4mm, 0mm) rot 0deg
+t[(2, 1)]: (4mm, 2mm) rot 0deg
+t[(2, 2)]: (4mm, 4mm) rot 0deg

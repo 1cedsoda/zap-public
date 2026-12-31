@@ -1,0 +1,26 @@
+h1.minus: h1.minus, k2.b[1]
+h1.plus: h1.plus, k2.b[0]
+k1.a[0]: k1.a[0], x1.t[0].outer
+k1.a[1]: k1.a[1], x1.t[1].outer
+k1.a[2]: k1.a[2], x_pe.outer
+k1.b[0]: k1.b[0], m1.l
+k1.b[1]: k1.b[1], m1.n
+k1.b[2]: k1.b[2], m1.pe
+k2.a[0]: k2.a[0], x1.t[2].outer
+k2.a[1]: k2.a[1], x1.t[3].outer
+k2.a[2]: k2.a[2]
+k2.b[2]: k2.b[2]
+l: w_l1.a, w_l2.a
+n: psu.n, w_n.a
+pe: psu.pe, x_pe.inner
+psu.l: psu.l, w_psu.b
+psu.minus: psu.minus, w_minus.a
+psu.plus: psu.plus, w_plus.a
+q1.line[0]: q1.line[0], w_l1.b
+q1.load[0]: q1.load[0], w_motor.a
+q2.line[0]: q2.line[0], w_l2.b
+q2.load[0]: q2.load[0], w_psu.a
+w_minus.b: w_minus.b, x1.t[3].inner
+w_motor.b: w_motor.b, x1.t[0].inner
+w_n.b: w_n.b, x1.t[1].inner
+w_plus.b: w_plus.b, x1.t[2].inner

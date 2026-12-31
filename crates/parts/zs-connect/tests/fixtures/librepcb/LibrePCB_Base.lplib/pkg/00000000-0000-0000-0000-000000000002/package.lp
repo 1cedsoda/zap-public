@@ -1,0 +1,8 @@
+(librepcb_package 00000000-0000-0000-0000-000000000002
+ (name "SOT23-3P95_230X110L50X40")
+ (description "SOT23 package as specified by JEDEC TO-236H.")
+ (keywords "sot23,to-236")
+ (pad 00000000-0000-0000-0000-000000000003 (name "1"))
+ (pad 00000000-0000-0000-0000-000000000004 (name "2"))
+ (pad 00000000-0000-0000-0000-000000000005 (name "3"))
+)

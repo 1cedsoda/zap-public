@@ -1,0 +1,19 @@
+[package]
+name = "zs-gen"
+description = "Generators: IPC-7351 style footprints and degraded bodies from package outlines, symbols from pin tables."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+zap-base.workspace = true
+zap-geom.workspace = true
+zap-lang.workspace = true
+zs-identity.workspace = true
+zs-ir.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

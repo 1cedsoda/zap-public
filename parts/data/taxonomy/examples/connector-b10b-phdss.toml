@@ -1,0 +1,45 @@
+id = "connector-b10b-phdss"
+title = "B10B-PHDSS, header 2 x 5, 2.0 mm"
+document = "0e0ccc080b8f45dbdc1e234f3cd48db4749d2a48037ac0c1e9f7f8e6c48eeedf"
+terminals = [["1", "1", "passive"], ["2", "2", "passive"], ["3", "3", "passive"], ["4", "4", "passive"], ["5", "5", "passive"], ["6", "6", "passive"], ["7", "7", "passive"], ["8", "8", "passive"], ["9", "9", "passive"], ["10", "10", "passive"]]
+class = [
+  { schema = "zs", class = "connector_board_wire", source = "read by hand" },
+  { schema = "etim", class = "EC002637", source = "read by hand" },
+]
+node = [
+  { id = "part", level = "part", traits = { outline = {}, operating_conditions = {}, connector_positions = { position = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"] }, mounting = {}, isolation = {}, wire_connection = {} } },
+  { id = "post", level = "feature", name = "post", traits = { material = {}, component = {} } },
+  { id = "wafer", level = "feature", name = "wafer", traits = { material = {}, component = {} } },
+  { id = "order", level = "variant", traits = { ordering = {} } },
+]
+statement = [
+  { on = "part", is = "connector_positions.positions", basis = "by_design", nominal = 10, at = "p. 3" },
+  { on = "part", is = "connector_positions.rows", basis = "by_design", nominal = 2, at = "p. 1" },
+  { on = "part", is = "connector_positions.pitch", basis = "by_design", nominal = 0.002, at = "p. 1" },
+  { on = "part", is = "connector_positions.current", basis = "recommended", max = 3, when = { "wire_connection.gauge" = "AWG 22" }, at = "p. 1" },
+  { on = "part", is = "connector_positions.voltage", basis = "recommended", max = 250, at = "p. 1" },
+  { on = "part", is = "connector_positions.contact_resistance", basis = "guaranteed", max = 0.010, when = { "operating_conditions.state" = "initial" }, at = "p. 1" },
+  { on = "part", is = "connector_positions.contact_resistance", basis = "guaranteed", max = 0.020, when = { "operating_conditions.state" = "after environmental tests" }, at = "p. 1" },
+  { on = "part", is = "connector_positions.insulator", basis = "by_design", words = ["PA 66 glass-filled"], at = "p. 3" },
+  { on = "part", is = "connector_positions.contact_finish", basis = "by_design", words = ["Tin"], at = "p. 3" },
+  { on = "part", is = "connector_positions.mating_part", basis = "by_design", words = ["PHDR-10VS"], at = "p. 2" },
+  { on = "part", is = "isolation.resistance", basis = "guaranteed", min = 1e9, at = "p. 1" },
+  { on = "part", is = "isolation.voltage", basis = "guaranteed", min = 800, when = { time = 60, "supply.kind" = "AC" }, at = "p. 1" },
+  { on = "part", is = "operating_conditions.ambient_temperature", basis = "recommended", min = -25, max = 85, at = "p. 1" },
+  { on = "part", is = "wire_connection.gauge", basis = "recommended", words = ["AWG 28 to AWG 22"], at = "p. 1" },
+  { on = "part", is = "wire_connection.method", basis = "by_design", words = ["Crimp"], at = "p. 1" },
+  { on = "post", is = "material.material", basis = "by_design", words = ["Copper alloy"], at = "p. 3" },
+  { on = "post", is = "material.finish", basis = "by_design", words = ["Tin-plated"], at = "p. 3" },
+  { on = "wafer", is = "material.material", basis = "by_design", words = ["PA 66 glass-filled"], at = "p. 3" },
+  { on = "wafer", is = "material.colour", basis = "by_design", words = ["Ivory"], at = "p. 3" },
+  { on = "part", is = "outline.length", basis = "by_design", nominal = 0.0119, at = "p. 3, B" },
+  { on = "part", is = "outline.width", basis = "by_design", nominal = 0.005, at = "p. 3" },
+  { on = "part", is = "outline.height", basis = "by_design", nominal = 0.0065, at = "p. 3, without the mating socket" },
+  { on = "order", is = "ordering.number", basis = "nominal", words = ["B10B-PHDSS"], at = "p. 3" },
+]
+open = [
+  { name = "Insulation diameter of the wire", text = "0.9 to 1.5 mm" },
+  { name = "Thickness of the board it is soldered to", text = "1.6 mm" },
+  { name = "Entry", text = "Top" },
+  { name = "Holes for the posts in the board", text = "0.7 mm, +0.1 / 0" },
+]

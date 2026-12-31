@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.2 -11.2 22.4 22.4" style="background:#0b1220" role="img" aria-label="Symbol NE555D">
+<title>Symbol NE555D</title>
+<g transform="scale(1,-1)">
+<rect x="-6" y="-6" width="12" height="12" fill="#2a1520" stroke="#fb7185" stroke-width="0.2"/>
+<line x1="0" y1="-8" x2="0" y2="-6" stroke="#f87171" stroke-width="0.1"/><circle cx="0" cy="-8" r="0.12" fill="none" stroke="#f87171" stroke-width="0.05"/>
+<line x1="2" y1="8" x2="2" y2="6" stroke="#f87171" stroke-width="0.1"/><circle cx="2" cy="8" r="0.12" fill="none" stroke="#f87171" stroke-width="0.05"/>
+<line x1="-8" y1="-4" x2="-6" y2="-4" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="-4" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+<line x1="8" y1="0" x2="6" y2="0" stroke="#fb923c" stroke-width="0.1"/><circle cx="8" cy="0" r="0.12" fill="none" stroke="#fb923c" stroke-width="0.05"/>
+<line x1="-8" y1="4" x2="-6" y2="4" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="4" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+<line x1="0" y1="8" x2="0" y2="6" stroke="#cbd5e1" stroke-width="0.1"/><circle cx="0" cy="8" r="0.12" fill="none" stroke="#cbd5e1" stroke-width="0.05"/>
+<line x1="-8" y1="-2" x2="-6" y2="-2" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="-2" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+<line x1="-8" y1="2" x2="-6" y2="2" stroke="#60a5fa" stroke-width="0.1"/><circle cx="-8" cy="2" r="0.12" fill="none" stroke="#60a5fa" stroke-width="0.05"/>
+</g>
+<text x="0" y="5.5" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif" transform="rotate(-90 0 5.5)">GND</text>
+<text x="-0.25" y="7" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 -0.25 7)">1</text>
+<text x="2" y="-5.5" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif" transform="rotate(-90 2 -5.5)">VCC</text>
+<text x="1.75" y="-7" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 1.75 -7)">8</text>
+<text x="-5.5" y="4" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">TRIG</text>
+<text x="-7" y="3.75" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">2</text>
+<text x="5.5" y="0" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">OUT</text>
+<text x="7" y="-0.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">3</text>
+<text x="-5.5" y="-4" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif"><tspan text-decoration="overline">RST</tspan></text>
+<text x="-7" y="-4.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">4</text>
+<text x="0" y="-5.5" font-size="0.8" fill="#e2e8f0" text-anchor="end" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif" transform="rotate(-90 0 -5.5)">CONT</text>
+<text x="-0.25" y="-7" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace" transform="rotate(-90 -0.25 -7)">5</text>
+<text x="-5.5" y="2" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">THRES</text>
+<text x="-7" y="1.75" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">6</text>
+<text x="-5.5" y="-2" font-size="0.8" fill="#e2e8f0" text-anchor="start" dominant-baseline="central" font-family="ui-sans-serif, system-ui, sans-serif">DISCH</text>
+<text x="-7" y="-2.25" font-size="0.6" fill="#94a3b8" text-anchor="middle" font-family="ui-monospace, monospace">7</text>
+<text x="-8" y="-8.6" font-size="0.8" fill="#e2e8f0" text-anchor="start" font-family="ui-sans-serif, system-ui, sans-serif">U? NE555D</text>
+</svg>

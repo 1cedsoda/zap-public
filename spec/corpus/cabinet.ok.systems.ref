@@ -1,0 +1,8 @@
+h1.minus, k2.a[1], psu.minus, w_minus.b
+h1.plus, k2.a[0], psu.plus, w_plus.b
+k1.a[0], k1.b[0], q1.load[0], w_motor.b
+k1.a[1], k1.b[1], n, w_n.b
+k1.a[2], k1.b[2], pe
+k2.a[2], k2.b[2]
+l, q1.line[0], q2.line[0]
+psu.l, q2.load[0]

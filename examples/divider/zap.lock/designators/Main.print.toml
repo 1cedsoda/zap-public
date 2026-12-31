@@ -1,0 +1,14 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Default"]
+inputs = "a860bc7487cc49d6d8d390373842bbcd"
+
+[pinned.high]
+"R" = 2
+
+[pinned.items]
+"r_bottom" = { asked = "R", result = "R1" }
+"r_top" = { asked = "R", result = "R2" }

@@ -1,0 +1,22 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "18b12f07ddb5e9afef9211552384766c"
+
+[pinned.items]
+"c_bulk" = { asked = "3c314358e07bb3a2", result = { at = "10.16mm, -27.94mm", axis = "upright", pins = ["pos", "neg"] } }
+"ch[0]" = { asked = "41380c8e6eeb76c7", result = { at = "63.5mm, -2.54mm", pins = ["vin", "pwm", "cathode", "anode", "gnd"] } }
+"ch[1]" = { asked = "41380c8e6eeb76c7", result = { at = "63.5mm, -78.74mm", pins = ["vin", "pwm", "cathode", "anode", "gnd"] } }
+"ch[2]" = { asked = "41380c8e6eeb76c7", result = { at = "63.5mm, -114.3mm", pins = ["vin", "pwm", "cathode", "anode", "gnd"] } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "-53.34mm, -208.28mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "-15.24mm, -208.28mm" } }
+"hole[2]" = { asked = "32aff213dbfa8984", result = { at = "22.86mm, -208.28mm" } }
+"hole[3]" = { asked = "32aff213dbfa8984", result = { at = "60.96mm, -208.28mm" } }
+"j_in" = { asked = "f1267ed98e907333", result = { at = "12.7mm, -2.54mm" } }
+"j_led[0]" = { asked = "f1267ed98e907333", result = { at = "66.04mm, -38.1mm" } }
+"j_led[1]" = { asked = "f1267ed98e907333", result = { at = "66.04mm, -149.86mm" } }
+"j_led[2]" = { asked = "f1267ed98e907333", result = { at = "66.04mm, -170.18mm" } }
+"j_pwm" = { asked = "4e49bb07e08fb9e8", result = { at = "66.04mm, -58.42mm" } }

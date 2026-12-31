@@ -1,0 +1,55 @@
+# A customer's own list, as an ERP system has it: few fields, German names, units in the names. Made up for the proof.
+id = "customer"
+version = "2026"
+
+[terms]
+id = "customer"
+connection = "customer"
+version = 1
+url = "file:customer"
+verified = true
+note = "Invented example; a real one belongs to its tenant."
+licence = { class = "user_import_only", obligations = [] }
+
+[features]
+VAUS = "Ausgangsspannung"
+IAUS = "Ausgangsstrom max"
+VEIN = "Eingangsspannung max"
+VDO = "Spannungsabfall"
+BAUF = "Bauform"
+GEW = "Gewinde"
+LAE = "Länge"
+WST = "Werkstoff"
+OBF = "Oberfläche"
+POL = "Polzahl"
+RAST = "Rastermaß"
+LAGER = "Lagerplatz"
+
+[classes.SPANNUNGSREGLER]
+name = "Spannungsregler"
+slots = [
+  { feature = "VAUS", form = "number", unit = "V" },
+  { feature = "IAUS", form = "number", unit = "mA" },
+  { feature = "VEIN", form = "number", unit = "V" },
+  { feature = "VDO", form = "number", unit = "mV" },
+  { feature = "BAUF", form = "word" },
+  { feature = "LAGER", form = "word" },
+]
+
+[classes.NORMTEILE]
+name = "Schrauben und Bolzen"
+slots = [
+  { feature = "GEW", form = "word" },
+  { feature = "LAE", form = "number", unit = "mm" },
+  { feature = "WST", form = "word" },
+  { feature = "OBF", form = "word" },
+  { feature = "LAGER", form = "word" },
+]
+
+[classes.STECKVERBINDER]
+name = "Steckverbinder"
+slots = [
+  { feature = "POL", form = "number" },
+  { feature = "RAST", form = "number", unit = "mm" },
+  { feature = "LAGER", form = "word" },
+]

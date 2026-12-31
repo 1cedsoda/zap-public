@@ -1,0 +1,26 @@
+/build/
+tmp/
+*.pdf
+/target/
+/fuzz/target/
+/dist/
+__pycache__/
+
+# Full output next to a mismatching hashed corpus reference (zap-test).
+*.ref.actual
+*.hashes.actual
+# `zap export` writes the fab folder's zip next to it; the folder is the reviewed copy.
+*-fab.zip
+
+# What was ordered is committed, PDFs included.
+!spec/boards/**/*.pdf
+
+# The outputs of the examples are compared with `spec/boards/`; no second copy of them is kept.
+/examples/*/out/
+!/examples/antenna/out/
+
+# Work notes and what the parts side writes about its data. Not public: `tools/data.py`.
+/research/
+/parts/reports/
+# Pictures that the scripts of the editor take.
+evidence/

@@ -1,0 +1,18 @@
+[package]
+name = "zap-example-antenna"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license = "Apache-2.0"
+
+[lib]
+name = "antenna"
+# `cdylib` is the WebAssembly module (build.sh), `rlib` the same functions natively for tests.
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+zap-guest.workspace = true
+
+[lints]
+workspace = true

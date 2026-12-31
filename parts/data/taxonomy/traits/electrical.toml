@@ -1,0 +1,165 @@
+# Units with two or a few terminals that no silicon is needed for.
+
+[two_terminal]
+title = "Two-terminal element"
+level = ["unit", "part"]
+roles.end_a = { level = "terminal", min = 1, max = 1 }
+roles.end_b = { level = "terminal", min = 1, max = 1 }
+params.rated_voltage = { quantity = "voltage", property = "rated_voltage", ask = ["abs_max:max"], from = "end_a", to = "end_b", words = ["rated voltage", "nominal voltage", "voltage"] }
+params.rated_current = { quantity = "current", property = "rated_current", ask = ["abs_max:max"], words = ["rated current", "nominal current", "current"] }
+
+[resistor]
+title = "Resistor"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+excludes = ["capacitor", "inductor"]
+params.resistance = { quantity = "resistance", property = "resistance", ask = ["nominal:nominal,tolerance,span"], from = "end_a", to = "end_b", words = ["resistance", "resistance value"] }
+params.power = { quantity = "power", property = "power_dissipation", ask = ["abs_max:max"], words = ["power", "rated power"] }
+params.temperature_coefficient = { quantity = "temperature_coefficient", property = "temperature_coefficient", ask = ["guaranteed:min,max"], words = ["temperature coefficient"] }
+
+[resistor_array]
+title = "Several resistors in one body"
+level = ["part"]
+roles.element = { level = "unit", trait = "resistor", min = 2 }
+params.circuit = { quantity = "word", ask = ["by_design:words"], words = ["type of circuit"] }
+params.matching = { quantity = "ratio", words = ["ratio tolerance"] }
+
+[resistive_element]
+title = "Resistive element with a tap"
+level = ["unit"]
+excludes = ["resistor"]
+roles.end_a = { level = "terminal", min = 1, max = 1 }
+roles.end_b = { level = "terminal", min = 1, max = 1 }
+roles.wiper = { level = "terminal", min = 0, max = 1 }
+params.resistance = { quantity = "resistance", property = "resistance", ask = ["nominal:nominal,tolerance,span"], from = "end_a", to = "end_b", words = ["resistance value"] }
+params.wiper_current = { quantity = "current", property = "wiper_current", ask = ["abs_max:max"], words = ["wiper current"] }
+params.power = { quantity = "power", property = "power_dissipation", ask = ["abs_max:max"], words = [] }
+params.voltage = { quantity = "voltage", property = "rated_voltage", ask = ["abs_max:max"], from = "end_a", to = "end_b", words = [] }
+params.temperature_coefficient = { quantity = "temperature_coefficient", property = "temperature_coefficient", words = [] }
+params.taper = { quantity = "word", ask = ["by_design:words"], words = ["taper", "resistance characteristic"] }
+
+[capacitor]
+title = "Capacitor"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+excludes = ["resistor", "inductor"]
+params.capacitance = { quantity = "capacitance", property = "capacitance", ask = ["nominal:nominal,tolerance,span"], from = "end_a", to = "end_b", words = ["capacitance"] }
+params.dielectric = { quantity = "designation", ask = ["by_design:words"], words = ["dielectric"] }
+params.dissipation_factor = { quantity = "ratio", words = ["dissipation factor", "loss factor"] }
+params.leakage_current = { quantity = "current", words = ["leakage current"] }
+params.esr = { quantity = "resistance", property = "equivalent_series_resistance", ask = ["guaranteed:max"], words = ["equivalent series resistance"] }
+params.ripple_current = { quantity = "current", ask = ["abs_max:max"], words = ["ripple current"] }
+params.life = { quantity = "time", ask = ["guaranteed:min"], words = ["lifetime", "service life"] }
+
+[polarised_capacitor]
+title = "Capacitor with a plus side"
+level = ["unit", "part"]
+is_a = ["capacitor"]
+roles.positive = { level = "terminal", min = 1, max = 1, is = "end_a" }
+roles.negative = { level = "terminal", min = 1, max = 1, is = "end_b" }
+
+[inductor]
+title = "Inductor or ferrite bead"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+excludes = ["resistor", "capacitor"]
+params.inductance = { quantity = "inductance", property = "inductance", ask = ["nominal:nominal,tolerance,span"], from = "end_a", to = "end_b", words = ["inductance"] }
+params.impedance = { quantity = "resistance", ask = ["nominal:nominal,tolerance"], conditions = ["frequency"], words = ["impedance"] }
+params.dc_resistance = { quantity = "resistance", property = "dc_resistance", ask = ["guaranteed:max", "typical:typ"], words = ["dc resistance"] }
+params.saturation_current = { quantity = "current", ask = ["typical:typ"], words = ["saturation current"] }
+params.resonance = { quantity = "frequency", words = ["self-resonant frequency"] }
+
+[winding]
+title = "Winding"
+level = ["unit"]
+roles.start = { level = "terminal", min = 1, max = 1 }
+roles.end = { level = "terminal", min = 1, max = 1 }
+roles.tap = { level = "terminal", min = 0 }
+params.turns = { quantity = "count", words = ["number of turns"] }
+params.inductance = { quantity = "inductance", property = "inductance", ask = ["nominal:nominal,tolerance"], from = "start", to = "end", words = [] }
+params.resistance = { quantity = "resistance", property = "dc_resistance", ask = ["guaranteed:max"], from = "start", to = "end", words = ["winding resistance"] }
+params.current = { quantity = "current", property = "rated_current", ask = ["abs_max:max"], words = [] }
+params.voltage = { quantity = "voltage", property = "rated_voltage", from = "start", to = "end", words = ["primary voltage", "secondary voltage"] }
+
+[transformer]
+title = "Coupled windings"
+level = ["part", "unit"]
+roles.primary = { level = "unit", trait = "winding", min = 1 }
+roles.secondary = { level = "unit", trait = "winding", min = 1 }
+params.turns_ratio = { quantity = "number", ask = ["nominal:nominal,tolerance"], from = "primary", to = "secondary", words = ["turns ratio", "transformation ratio"] }
+params.leakage_inductance = { quantity = "inductance", words = ["leakage inductance"] }
+params.power = { quantity = "apparent_power", words = ["apparent power"] }
+
+[isolation]
+title = "Isolation between two sides"
+level = ["part", "unit"]
+roles.side_a = { level = "terminal", min = 1 }
+roles.side_b = { level = "terminal", min = 1 }
+params.voltage = { quantity = "voltage", property = "insulation_voltage", ask = ["guaranteed:min"], from = "side_a", to = "side_b", words = ["insulation voltage", "isolation voltage"] }
+params.surge_voltage = { quantity = "voltage", words = ["surge voltage", "impulse withstand voltage"], from = "side_a", to = "side_b" }
+params.resistance = { quantity = "resistance", words = ["insulation resistance"], from = "side_a", to = "side_b" }
+params.creepage = { quantity = "length", ask = ["guaranteed:min"], words = ["creepage distance"], from = "side_a", to = "side_b" }
+params.clearance = { quantity = "length", words = ["clearance distance"], from = "side_a", to = "side_b" }
+params.overvoltage_category = { quantity = "designation", words = ["overvoltage category"] }
+
+[filter]
+title = "Filter"
+level = ["unit", "part"]
+roles.input = { level = "terminal", min = 1 }
+roles.output = { level = "terminal", min = 1 }
+roles.ground = { level = "terminal", min = 0 }
+params.passband = { quantity = "frequency", ask = ["guaranteed:min,max"], words = ["passband", "frequency range"] }
+params.insertion_loss = { quantity = "level", ask = ["typical:typ", "guaranteed:max"], from = "input", to = "output", conditions = ["passband"], words = ["insertion loss"] }
+params.attenuation = { quantity = "level", ask = ["guaranteed:min"], from = "input", to = "output", words = ["attenuation"] }
+params.return_loss = { quantity = "level", words = ["return loss"] }
+params.impedance = { quantity = "resistance", ask = ["nominal:nominal"], words = [] }
+
+[antenna]
+title = "Antenna"
+level = ["unit", "part"]
+roles.feed = { level = "terminal", min = 1 }
+params.band = { quantity = "frequency", ask = ["recommended:min,max"], words = ["frequency band"] }
+params.gain = { quantity = "level", ask = ["typical:typ"], words = ["antenna gain"] }
+params.vswr = { quantity = "number", ask = ["guaranteed:max"], words = ["vswr"] }
+params.impedance = { quantity = "resistance", ask = ["nominal:nominal"], words = ["impedance"] }
+params.polarisation = { quantity = "word", words = ["polarisation", "polarization"] }
+
+[overcurrent_protection]
+title = "Protection against overcurrent"
+level = ["unit", "part"]
+params.breaking_capacity = { quantity = "current", ask = ["guaranteed:max"], words = ["breaking capacity", "short-circuit breaking capacity", "switching capacity"] }
+params.characteristic = { quantity = "designation", ask = ["by_design:words"], words = ["release characteristic", "tripping characteristic", "utilization category"] }
+[fuse_element]
+title = "Fuse"
+level = ["unit", "part"]
+is_a = ["two_terminal", "overcurrent_protection"]
+params.melting_integral = { quantity = "melting_integral", ask = ["typical:typ"], words = ["melting integral"] }
+
+[resettable_fuse]
+title = "Fuse that resets itself"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+params.hold_current = { quantity = "current", ask = ["guaranteed:max"], words = ["hold current"] }
+params.trip_current = { quantity = "current", ask = ["guaranteed:min"], words = ["trip current"] }
+params.trip_time = { quantity = "time", ask = ["guaranteed:max"], conditions = ["two_terminal.rated_current"], words = ["trip time"] }
+
+[surge_protector]
+title = "Surge protector"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+params.standoff_voltage = { quantity = "voltage", property = "standoff_voltage", ask = ["recommended:max"], from = "end_a", to = "end_b", words = ["standoff voltage", "continuous voltage"] }
+params.breakdown_voltage = { quantity = "voltage", property = "breakdown_voltage", ask = ["guaranteed:min"], from = "end_a", to = "end_b", words = ["breakdown voltage"] }
+params.clamping_voltage = { quantity = "voltage", property = "clamping_voltage", ask = ["guaranteed:max"], from = "end_a", to = "end_b", conditions = ["pulse_current"], words = ["clamping voltage", "voltage protection level"] }
+params.pulse_current = { quantity = "current", property = "pulse_current", ask = ["abs_max:max"], words = ["surge current", "discharge current", "surge current capacity"] }
+params.pulse_power = { quantity = "power", property = "pulse_power", ask = ["abs_max:max"], words = ["pulse power"] }
+params.capacitance = { quantity = "capacitance", ask = ["typical:typ", "guaranteed:max"], words = [] }
+
+[cell]
+title = "Battery cell or battery"
+level = ["unit", "part"]
+is_a = ["two_terminal"]
+roles.positive = { level = "terminal", min = 1, max = 1, is = "end_a" }
+roles.negative = { level = "terminal", min = 1, max = 1, is = "end_b" }
+params.capacity = { quantity = "charge", ask = ["nominal:nominal"], words = ["capacity", "battery capacity"] }
+params.chemistry = { quantity = "word", ask = ["by_design:words"], words = ["battery technology", "chemistry"] }
+params.cells = { quantity = "count", words = ["number of cells"] }

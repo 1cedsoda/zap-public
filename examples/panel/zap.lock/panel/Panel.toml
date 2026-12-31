@@ -1,0 +1,31 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "panel"
+version = 1
+
+[[pinned]]
+used_by = ["Kit"]
+inputs = "c8e3abde69717e66b90e7092bb3e9822"
+
+[pinned.items]
+"array" = { asked = "d92f59507f76eecc", result = [2, 2] }
+"column 0" = { asked = "21889c471a63b778", result = [16050000, 48150000] }
+"column 1" = { asked = "21889c471a63b778", result = [4000000, 12000000] }
+"turn 0" = { asked = "d92f59507f76eecc", result = [0] }
+"turn 1" = { asked = "d92f59507f76eecc", result = [90] }
+
+[[pinned]]
+used_by = ["Scored"]
+inputs = "41688366ccf37c5963e48c0008ae30d4"
+
+[pinned.items]
+"array" = { asked = "a484f264ed69726e", result = [2, 3] }
+"turn 0" = { asked = "a484f264ed69726e", result = [90] }
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "28c6123bac786d07ecc28724ea47f84c"
+
+[pinned.items]
+"array" = { asked = "39b9a667884ca974", result = [1, 5] }
+"column 0" = { asked = "2ea71854fb5d2bfa", result = [16050000, 48150000] }
+"turn 0" = { asked = "39b9a667884ca974", result = [0] }

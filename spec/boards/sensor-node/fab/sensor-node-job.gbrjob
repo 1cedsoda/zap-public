@@ -1,0 +1,149 @@
+{
+  "Header": {
+    "GenerationSoftware": {
+      "Vendor": "ZapDesigner",
+      "Application": "zap",
+      "Version": "0.0.0"
+    },
+    "CreationDate": "2026-12-30T00:00:00Z"
+  },
+  "GeneralSpecs": {
+    "ProjectId": {
+      "Name": "sensor-node"
+    },
+    "Size": {
+      "X": 64.2,
+      "Y": 40.2
+    },
+    "LayerNumber": 2,
+    "BoardThickness": 1.6
+  },
+  "FilesAttributes": [
+    {
+      "Path": "sensor-node-F_Paste.gbr",
+      "FileFunction": "Paste,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-F_Silkscreen.gbr",
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-F_Mask.gbr",
+      "FileFunction": "Soldermask,Top",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "sensor-node-F_Cu.gbr",
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-B_Cu.gbr",
+      "FileFunction": "Copper,L2,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-B_Mask.gbr",
+      "FileFunction": "Soldermask,Bot",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "sensor-node-B_Silkscreen.gbr",
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-B_Paste.gbr",
+      "FileFunction": "Paste,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-Edge_Cuts.gbr",
+      "FileFunction": "Profile,NP",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-pnp_top.gbr",
+      "FileFunction": "Component,L1,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-PTH.drl",
+      "FileFunction": "Plated,1,2,PTH",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "sensor-node-NPTH.drl",
+      "FileFunction": "NonPlated,1,2,NPTH",
+      "FilePolarity": "Positive"
+    }
+  ],
+  "MaterialStackup": [
+    {
+      "Type": "SolderPaste",
+      "Name": "paste_top",
+      "Thickness": 0.12,
+      "Material": "Sac305",
+      "Notes": "Top"
+    },
+    {
+      "Type": "Legend",
+      "Name": "silk_top",
+      "Thickness": 0.01,
+      "Material": "White",
+      "Color": "White",
+      "Notes": "Top"
+    },
+    {
+      "Type": "SolderMask",
+      "Name": "mask_top",
+      "Thickness": 0.02,
+      "Material": "Green",
+      "Color": "Green",
+      "Notes": "Top"
+    },
+    {
+      "Type": "Copper",
+      "Name": "L1",
+      "Thickness": 0.035,
+      "Material": "Copper"
+    },
+    {
+      "Type": "Dielectric",
+      "Name": "core",
+      "Thickness": 1.47,
+      "Material": "Fr4"
+    },
+    {
+      "Type": "Copper",
+      "Name": "L2",
+      "Thickness": 0.035,
+      "Material": "Copper"
+    },
+    {
+      "Type": "SolderMask",
+      "Name": "mask_bottom",
+      "Thickness": 0.02,
+      "Material": "Green",
+      "Color": "Green",
+      "Notes": "Bottom"
+    },
+    {
+      "Type": "Legend",
+      "Name": "silk_bottom",
+      "Thickness": 0.01,
+      "Material": "White",
+      "Color": "White",
+      "Notes": "Bottom"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "paste_bottom",
+      "Thickness": 0.12,
+      "Material": "Sac305",
+      "Notes": "Bottom"
+    }
+  ]
+}

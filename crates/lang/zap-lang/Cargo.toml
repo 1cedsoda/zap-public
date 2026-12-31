@@ -1,0 +1,45 @@
+[package]
+name = "zap-lang"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[features]
+default = ["comemo"]
+# The memoizing front end `incr`.
+comemo = ["dep:comemo"]
+
+[dependencies]
+zap-base.workspace = true
+zap-syntax.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+inception.workspace = true
+# Offsets and ranges of syntax nodes (`TextSize`, `TextRange`); the version zap-syntax builds its tree with.
+rowan = "0.17.0"
+# The manifest parser: spans for every key and value, pure and `no_std`-capable, so it builds for wasm32.
+# Without the serde layer: the manifest is read from the spanned document tree.
+toml = { version = "1.2.3", default-features = false, features = ["std", "parse"] }
+comemo = { version = "0.5.1", default-features = false, features = ["macros"], optional = true }
+
+[dev-dependencies]
+zap-test = { path = "../../foundation/zap-test" }
+# One test per corpus case; the corpus runner of zap-test cannot skip expectations of later stages.
+libtest-mimic = "0.8.1"
+# Random edit sequences against a from-scratch run.
+proptest.workspace = true
+
+
+[[test]]
+name = "corpus"
+harness = false
+
+[[test]]
+name = "incremental"
+harness = false
+[lints]
+workspace = true

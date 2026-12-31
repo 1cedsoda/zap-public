@@ -1,0 +1,26 @@
+# FH (Guangdong Fenghua) general MLCCs, specification A0004 of 2025-10-31: only 0402CG270J500NT (27 pF C0G ±5 % 50 V,
+# 0 ± 30 ppm/K), a JLCPCB preferred-extended part.
+format = 1
+kind = "mlcc"
+manufacturer = "FH"
+series = "general"
+datasheet = "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG270J500NT_C1557.pdf"
+source = "datasheet"
+# Size, dielectric, capacitance, tolerance, voltage in three characters (`500` is 50 V), then termination and packing, left open
+# (specification A0004, "How To Order").
+number = "{size}{dielectric}{value}{tolerance}{voltage}*"
+rating = [
+  { size = "I0402", dielectric = "C0G", v_rated = "50", min = "27p", max = "27p" },
+]
+
+[dielectric_codes]
+C0G = "CG"
+X7R = "B"
+X5R = "X"
+
+[voltage_codes]
+"6.3" = "6R3"
+10 = "100"
+16 = "160"
+25 = "250"
+50 = "500"

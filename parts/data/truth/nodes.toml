@@ -1,0 +1,38 @@
+# What `labels.nodes` may name: a trait sits on a node (a unit, group or feature of the part) and binds terminals to roles.
+# The names follow docs/parts/21-taxonomy.typ and are data: a new trait is a line here. `optional` roles are labelled when the sheet has
+# them. A trait without roles only gives ratings and mechanical facts something to point at (`on`).
+
+[trait]
+regulator = { roles = ["input", "output", "ground"], optional = ["enable", "feedback"] }
+linear_regulator = { roles = ["input", "output", "ground"], optional = ["enable", "feedback"] }
+switching_regulator = { roles = ["input", "output", "ground"], optional = ["enable", "feedback", "switch_node"] }
+diode = { roles = ["anode", "cathode"] }
+bipolar_transistor = { roles = ["collector", "emitter"], optional = ["base"] }
+field_effect_transistor = { roles = ["gate", "drain", "source"] }
+insulated_gate_transistor = { roles = ["gate", "collector", "emitter"] }
+thyristor = { roles = ["anode", "cathode", "gate"] }
+triac = { roles = ["terminal_1", "terminal_2", "gate"] }
+amplifier = { roles = ["input_positive", "input_negative", "output"] }
+coil = { roles = ["start", "end"] }
+contact = { roles = ["common"], optional = ["normally_open", "normally_closed"] }
+resistive_element = { roles = ["end_a", "end_b"], optional = ["wiper"] }
+resistor = { roles = ["end_a", "end_b"] }
+capacitor = { roles = ["end_a", "end_b"] }
+inductor = { roles = ["end_a", "end_b"] }
+supply = { roles = ["positive", "negative"] }
+memory_array = {}
+processor = {}
+connector_positions = {}
+operating_conditions = {}
+outline = {}
+mounting = {}
+material = {}
+thread = {}
+head = {}
+drive = {}
+bore = {}
+heat_path = {}
+# A piece of the product that the sheet states facts about: housing, contact, spring, potting.
+component = {}
+# A side or bank that ratings are stated for: input side, output side, total package.
+side = {}

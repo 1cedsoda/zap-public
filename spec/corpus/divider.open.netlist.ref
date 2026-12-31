@@ -1,0 +1,3 @@
+gnd: fb.r_lo.b
+vfb: fb.r_hi.b, fb.r_lo.a
+vin: fb.r_hi.a

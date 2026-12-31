@@ -1,0 +1,49 @@
+[package]
+name = "zap-ui"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+description = "The editor views of ZapDesigner on GPUI (canvas, panels, commands, code view), shared by web and desktop."
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base.workspace = true
+zap-syntax.workspace = true
+zap-scene = { workspace = true, features = ["standalone"] }
+zap-protocol.workspace = true
+zap-client.workspace = true
+inception.workspace = true
+gpui.workspace = true
+gpui-base.workspace = true
+gpui_renderer_wgpu.workspace = true
+# Messages from the editor server arrive on another thread (desktop) or in a WebSocket callback (web).
+futures-channel = "0.3.34"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+web-time = "1"
+# The texts of the UI (`src/i18n.rs`).
+fluent-bundle = "0.16.0"
+fluent-syntax = "0.12.0"
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+log = { version = "0.4", features = ["std"] }
+
+# The gallery (`examples/gallery`): every component of `kit` on one page, native and in the browser.
+[[example]]
+name = "gallery"
+path = "examples/gallery/main.rs"
+test = false
+
+[dev-dependencies]
+gpui_platform.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+wasm-bindgen = "0.2"
+web-sys = { version = "0.3", features = ["console", "Location", "Window"] }
+
+[lints]
+workspace = true

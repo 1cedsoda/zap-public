@@ -1,0 +1,18 @@
+[package]
+name = "zs-supply"
+description = "Supply: fetched offers with a lifetime, snapshots for a build, price and stock history."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+zs-connect.workspace = true
+zs-model.workspace = true
+zs-store.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

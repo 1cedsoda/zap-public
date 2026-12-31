@@ -1,0 +1,543 @@
+# What we say about ETIM 11 by hand: which traits its classes have, and features whose meaning is not in the name.
+# What names, units and value lists give is in etim-proposed.toml. Contains information from the ETIM classification
+# model (ODC-By 1.0, see schemas/etim.toml).
+schema = "etim"
+version = "11.0"
+
+# Relays: what switches and what drives it.
+[[class]]
+id = ["EC001437", "EC000188", "EC000196", "EC001652"]
+needs = ["coil", "contact"]
+may = ["isolation", "outline", "operating_conditions", "wire_connection", "mounting", "life", "supply"]
+[[class]]
+id = ["EC002055"]
+needs = ["switching_output", "supply"]
+may = ["isolation", "outline", "operating_conditions", "wire_connection", "mounting", "dissipation"]
+[[class]]
+id = ["EC001439", "EC002060"]
+needs = ["time_function"]
+may = ["contact", "supply", "outline", "operating_conditions", "wire_connection", "mounting"]
+[[class]]
+id = ["EC001504"]
+needs = ["isolation"]
+may = ["optical_coupling", "supply", "outline", "operating_conditions", "wire_connection", "switching_output"]
+[[class]]
+id = ["EC001456"]
+needs = ["holder"]
+may = ["outline", "wire_connection", "mounting", "operating_conditions", "connector_positions"]
+[[class]]
+group = ["EG000019"]
+name = "relay|monitoring|annunciator"
+needs = ["supply"]
+may = ["contact", "time_function", "outline", "operating_conditions", "wire_connection", "mounting", "sensor_element"]
+relation = "narrower"
+
+# Fuses, breakers, protection.
+[[class]]
+group = ["EG000020"]
+name = "holder|fuse base"
+needs = ["holder"]
+may = ["outline", "mounting", "wire_connection", "ingress_protection"]
+[[class]]
+group = ["EG000020"]
+name = "fuse(-link| link)?$|blade fuse|strip fuse"
+needs = ["fuse_element"]
+may = ["outline", "material"]
+[[class]]
+group = ["EG000020"]
+name = "circuit breaker|disconnector"
+needs = ["contact"]
+may = ["overcurrent_protection", "outline", "operating_conditions", "wire_connection", "mounting", "ingress_protection", "dissipation"]
+relation = "narrower"
+[[class]]
+id = ["EC000941", "EC001457", "EC001473"]
+needs = ["surge_protector"]
+may = ["outline", "operating_conditions", "wire_connection", "mounting", "ingress_protection"]
+
+# Connectors and terminals.
+[[class]]
+id = ["EC002637", "EC002643", "EC002638", "EC002639", "EC002640", "EC002642", "EC001121", "EC001131", "EC001132", "EC003568", "EC003569", "EC003570", "EC002635", "EC002636", "EC000438", "EC003557", "EC002641", "EC005013", "EC002021"]
+needs = ["connector_positions"]
+may = ["outline", "material", "operating_conditions", "wire_connection", "mounting", "ingress_protection"]
+[[class]]
+group = ["EG000012"]
+name = "terminal block$|terminal strip|busbar terminal|shield connection"
+needs = ["wire_connection"]
+may = ["connector_positions", "outline", "material", "operating_conditions", "mounting", "isolation"]
+
+# Cells, sources, motors, sound, passives.
+[[class]]
+id = ["EC000356", "EC000357", "EC003893", "EC011878"]
+needs = ["cell"]
+may = ["outline", "operating_conditions"]
+[[class]]
+id = ["EC000359", "EC011960", "EC012196"]
+needs = ["charger"]
+may = ["supply", "outline", "operating_conditions", "ingress_protection"]
+[[class]]
+id = ["EC001851"]
+needs = ["motor"]
+may = ["supply", "shaft", "outline", "operating_conditions", "ingress_protection"]
+[[class]]
+id = ["EC000844", "EC000070"]
+needs = ["sound"]
+may = ["supply", "outline", "operating_conditions", "ingress_protection", "mounting"]
+[[class]]
+id = ["EC001698"]
+needs = ["antenna"]
+may = ["outline", "operating_conditions", "ingress_protection", "mounting"]
+[[class]]
+id = ["EC002307"]
+needs = ["resistor"]
+may = ["outline", "mounting"]
+[[class]]
+id = ["EC001027"]
+needs = ["resistive_element"]
+may = ["outline", "mounting", "shaft", "ingress_protection"]
+[[class]]
+id = ["EC002710"]
+needs = ["driver", "supply"]
+may = ["outline", "operating_conditions", "ingress_protection"]
+[[class]]
+id = ["EC001043"]
+needs = ["coil"]
+may = ["supply"]
+[[class]]
+id = ["EC002878"]
+needs = ["diode"]
+may = ["wire_connection", "outline", "mounting"]
+[[class]]
+id = ["EC002056"]
+needs = ["heat_path"]
+may = ["outline", "mounting", "material"]
+
+# Sensors of automation.
+[[class]]
+group = ["EG020088", "EG020099"]
+name = "ultrasonic|inductive|capacitive|magnetic proximity|photoelectric|light (barrier|curtain|scanner)|distance|frame sensor|laser scanner"
+needs = ["distance_sensing"]
+may = ["supply", "switching_output", "outline", "operating_conditions", "ingress_protection", "light_emitter", "bus_interface", "wire_connection", "material"]
+[[class]]
+group = ["EG020088", "EG020099"]
+name = "sensor|encoder"
+needs = ["sensor_element"]
+may = ["supply", "switching_output", "outline", "operating_conditions", "ingress_protection", "light_emitter", "bus_interface", "wire_connection", "material"]
+
+# Fasteners and machine elements.
+[[class]]
+group = ["EG020045"]
+name = "screw$|screw \\(|bolt$|hanger bolt|bolt with sleeve|tapping|wing bolt"
+needs = ["thread", "outline", "material"]
+may = ["head", "drive", "tip", "load_bearing", "contents"]
+[[class]]
+group = ["EG020045"]
+name = "nut$"
+needs = ["thread", "outline", "material"]
+may = ["drive", "load_bearing"]
+[[class]]
+group = ["EG020045"]
+name = "anchor|plug$|dowel|fixing"
+needs = ["anchorage", "outline"]
+may = ["thread", "material", "contents", "load_bearing", "head", "drive"]
+[[class]]
+group = ["EG020045"]
+name = "nail|rivet"
+needs = ["shaft", "outline", "material"]
+may = ["head", "tip"]
+relation = "narrower"
+[[class]]
+id = ["EC000028", "EC002351", "EC002350", "EC012153", "EC002361", "EC000092", "EC002367"]
+needs = ["thread", "outline", "material"]
+may = ["drive", "load_bearing", "eye"]
+[[class]]
+id = ["EC002334", "EC001494"]
+needs = ["bore", "outline", "material"]
+[[class]]
+id = ["EC004639", "EC004650", "EC002458", "EC012096", "EC011977"]
+needs = ["spring", "outline", "material"]
+[[class]]
+id = ["EC012129"]
+needs = ["bearing_function", "outline"]
+may = ["bore", "material", "seal"]
+[[class]]
+id = ["EC011968"]
+needs = ["teeth", "outline"]
+may = ["bore", "material"]
+[[class]]
+group = ["EG021006"]
+name = "washer|ring|pin$|hook|shackle|chain|joint|key|plate|turnbuckle"
+needs = ["outline", "material"]
+may = ["load_bearing", "bore", "thread"]
+relation = "narrower"
+[[class]]
+group = ["EG015910"]
+name = "seal|gasket|packing|ring|cord"
+needs = ["seal", "outline"]
+may = ["material", "flange", "bore", "operating_conditions", "conformity", "spring"]
+[[class]]
+id = ["EC001181"]
+needs = ["seal", "outline"]
+may = ["material"]
+[[class]]
+group = ["EG019730"]
+needs = ["outline", "material"]
+[[class]]
+group = ["EG020017"]
+needs = ["outline", "material"]
+relation = "narrower"
+
+# A count of nodes, which ETIM keeps as three numbers.
+[[feature]]
+feature = "EF008255"
+relation = "derived"
+formula = "count contact +normally_closed -normally_open"
+why = "contacts that only open"
+[[feature]]
+feature = "EF008256"
+relation = "derived"
+formula = "count contact +normally_open -normally_closed"
+why = "contacts that only close"
+[[feature]]
+feature = "EF008257"
+relation = "derived"
+formula = "count contact +normally_open +normally_closed"
+why = "contacts that change over"
+[[feature]]
+feature = "EF022707"
+to = "thread.handedness"
+relation = "derived"
+formula = "says left"
+why = "a yes for one of the two words"
+[[feature]]
+feature = "EF004739"
+to = "material.treatment"
+relation = "derived"
+formula = "says hardened"
+why = "a yes for one treatment"
+
+# Names that mislead.
+[[feature]]
+feature = "EF000010"
+relation = "unmapped"
+why = "`Model` is another list in every class"
+[[feature]]
+feature = "EF001139"
+relation = "unmapped"
+why = "`Type` is another list in every class"
+[[feature]]
+feature = "EF000030"
+relation = "unmapped"
+why = "`Function` is another list in every class"
+[[feature]]
+feature = "EF000215"
+relation = "unmapped"
+why = "kind of accessory, not of the part"
+[[feature]]
+feature = "EF013236"
+relation = "unmapped"
+why = "place in the catalogue"
+[[feature]]
+feature = "EF013237"
+relation = "unmapped"
+why = "place in the catalogue"
+[[feature]]
+feature = "EF000079"
+to = "bore.diameter"
+relation = "exact"
+position = "nominal"
+why = "hole in the part"
+[[feature]]
+feature = "EF000116"
+to = "material.colour_code"
+relation = "exact"
+why = "RAL is a code for a colour"
+[[feature]]
+feature = "EF021637"
+relation = "unmapped"
+why = "the axle a seal goes on, which is another part"
+
+[[feature]]
+feature = "EF000064"
+class = ["EC002637"]
+relation = "unmapped"
+why = "says what is joined (board to board, board to cable), not how"
+# One name, another subject in each kind of part.
+[[feature]]
+feature = "EF000228"
+with = "contact"
+to = "contact.voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the contact is sold for"
+[[feature]]
+feature = "EF000002"
+with = "contact"
+to = "contact.voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the contact is sold for"
+[[feature]]
+feature = "EF000227"
+with = "contact"
+to = "contact.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the contact is sold for"
+[[feature]]
+feature = "EF000001"
+with = "contact"
+to = "contact.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the contact is sold for"
+[[feature]]
+feature = "EF008250"
+with = "contact"
+to = "contact.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the contact is sold for"
+[[feature]]
+feature = "EF000228"
+with = "connector_positions"
+to = "connector_positions.voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the connector_positions is sold for"
+[[feature]]
+feature = "EF000002"
+with = "connector_positions"
+to = "connector_positions.voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the connector_positions is sold for"
+[[feature]]
+feature = "EF000227"
+with = "connector_positions"
+to = "connector_positions.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the connector_positions is sold for"
+[[feature]]
+feature = "EF000001"
+with = "connector_positions"
+to = "connector_positions.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the connector_positions is sold for"
+[[feature]]
+feature = "EF008250"
+with = "connector_positions"
+to = "connector_positions.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the connector_positions is sold for"
+[[feature]]
+feature = "EF000228"
+with = "holder"
+to = "holder.voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the holder is sold for"
+[[feature]]
+feature = "EF000002"
+with = "holder"
+to = "holder.voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the holder is sold for"
+[[feature]]
+feature = "EF000227"
+with = "holder"
+to = "holder.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the holder is sold for"
+[[feature]]
+feature = "EF000001"
+with = "holder"
+to = "holder.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the holder is sold for"
+[[feature]]
+feature = "EF008250"
+with = "holder"
+to = "holder.current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the holder is sold for"
+[[feature]]
+feature = "EF000228"
+with = "fuse_element"
+to = "two_terminal.rated_voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the fuse_element is sold for"
+[[feature]]
+feature = "EF000002"
+with = "fuse_element"
+to = "two_terminal.rated_voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the fuse_element is sold for"
+[[feature]]
+feature = "EF000227"
+with = "fuse_element"
+to = "two_terminal.rated_current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the fuse_element is sold for"
+[[feature]]
+feature = "EF000001"
+with = "fuse_element"
+to = "two_terminal.rated_current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the fuse_element is sold for"
+[[feature]]
+feature = "EF008250"
+with = "fuse_element"
+to = "two_terminal.rated_current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the fuse_element is sold for"
+[[feature]]
+feature = "EF000228"
+with = "cell"
+to = "two_terminal.rated_voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the cell is sold for"
+[[feature]]
+feature = "EF000002"
+with = "cell"
+to = "two_terminal.rated_voltage"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the cell is sold for"
+[[feature]]
+feature = "EF000227"
+with = "cell"
+to = "two_terminal.rated_current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the cell is sold for"
+[[feature]]
+feature = "EF000001"
+with = "cell"
+to = "two_terminal.rated_current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the cell is sold for"
+[[feature]]
+feature = "EF008250"
+with = "cell"
+to = "two_terminal.rated_current"
+relation = "exact"
+basis = "nominal"
+position = "nominal"
+why = "what the cell is sold for"
+[[feature]]
+feature = "EF005520"
+with = "wire_connection"
+to = "wire_connection.torque"
+relation = "exact"
+why = "the screw of the clamp"
+[[feature]]
+feature = "EF005520"
+with = "contact"
+to = "wire_connection.torque"
+relation = "exact"
+why = "the screw of the clamp"
+[[feature]]
+feature = "EF004020"
+with = "connector_positions"
+to = "connector_positions.contact_finish"
+relation = "exact"
+why = "what the contact is plated with"
+[[feature]]
+feature = "EF001587"
+with = "connector_positions"
+to = "connector_positions.gender"
+relation = "exact"
+why = "pin, socket or both"
+
+# Found in the samples checked by hand (data/taxonomy/review).
+[[feature]]
+feature = "EF007024"
+with = "fuse_element"
+relation = "unmapped"
+why = "frequency of the circuit the fuse sits in; a fuse has no supply"
+[[feature]]
+feature = "EF000187"
+with = "fuse_element"
+relation = "unmapped"
+why = "kind of voltage the fuse breaks; a fuse has no supply"
+[[feature]]
+feature = "EF004198"
+with = "fuse_element"
+to = "two_terminal.rated_voltage"
+relation = "narrower"
+position = "max"
+when = { supply = "AC" }
+why = "a fuse is no surge protector"
+[[feature]]
+feature = "EF004777"
+with = "fuse_element"
+to = "two_terminal.rated_voltage"
+relation = "narrower"
+position = "max"
+when = { supply = "DC" }
+why = "a fuse is no surge protector"
+[[feature]]
+feature = "EF009488"
+with = "switching_output"
+to = "switching_output.current"
+relation = "narrower"
+basis = "nominal"
+position = "nominal"
+when = { at = "AC-51" }
+why = "a solid state relay has no contact"
+[[feature]]
+feature = "EF006070"
+with = "switching_output"
+to = "switching_output.current"
+relation = "narrower"
+basis = "nominal"
+position = "nominal"
+when = { at = "AC-3" }
+why = "a solid state relay has no contact"
+[[feature]]
+feature = "EF023076"
+relation = "unmapped"
+why = "the profile it is mounted on, which can be another part"
+[[feature]]
+feature = "EF000124"
+class = ["EC001698"]
+relation = "unmapped"
+why = "names a plug, not how a wire is held"

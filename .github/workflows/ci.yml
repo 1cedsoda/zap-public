@@ -1,0 +1,80 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.100.1"
+          targets: wasm32-unknown-unknown
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      # GPUI (the ui layer) links X11/Wayland/xkbcommon/fontconfig on Linux.
+      - run: sudo apt-get update && sudo apt-get install -y libxkbcommon-dev libxkbcommon-x11-dev libwayland-dev libx11-xcb-dev libxcb1-dev libfontconfig1-dev libfreetype-dev libvulkan-dev
+      # The simulation engine, a separate process (docs 11, "Out-of-process engines"); its tests fail without it.
+      - run: sudo apt-get install -y ngspice
+      # Open CASCADE for STEP import, the same way: a pinned copy in an environment of its own.
+      - uses: astral-sh/setup-uv@v6
+      - run: echo "ZAP_OCCT=$(tools/occt.sh)" >> "$GITHUB_ENV"
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-nextest,cargo-deny
+      - run: python3 tools/check_layers.py
+      - run: python3 tools/test_check_layers.py
+      - run: python3 tools/test_parts_touched.py
+      - run: python3 tools/test_package.py
+      - run: python3 tools/check_strings.py && python3 tools/test_check_strings.py
+      - run: python3 tools/check_no_data.py
+      - run: python3 tools/board_compare.py --verify spec/boards/sensor-node && python3 tools/test_board_compare.py
+      - run: python3 tools/check_spec.py
+      - run: python3 tools/check_docs_samples.py && python3 tools/test_check_docs_samples.py
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo nextest run --workspace --no-fail-fast
+      # The pure crates must build for the browser (AGENTS.md "Pure core").
+      - run: >
+          cargo build --target wasm32-unknown-unknown
+          -p zap-base -p zap-guest -p zap-syntax -p zap-model -p zap-geom -p zap-lang -p zap-rules -p zap-solvers -p zap-io
+          -p zap-build -p zap-scene -p zap-protocol -p zap-session -p zap-client
+      # The GPUI crates are not pure (AGENTS.md layer ui) but must also build for the browser.
+      - run: cargo build --target wasm32-unknown-unknown -p zap-ui -p zap-web
+      - run: cargo build --target wasm32-unknown-unknown -p zap-ui --example gallery
+      - run: cargo deny check bans licenses
+
+  # The web app of the parts side, a workspace of its own. Its loop and evaluation need recorded supplier answers and
+  # datasheets that may not be passed on, so those stages run only where the data is (tools/gates.sh).
+  parts-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.100.1"
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: parts/web
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: tools/gates.sh parts-web
+  # Native and wasm32-wasip1 (wasmtime) must give bit-identical outputs (AGENTS.md "Determinism").
+  wasm-determinism:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.100.1"
+          targets: wasm32-wasip1
+      - uses: Swatinem/rust-cache@v2
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: wasmtime
+      - run: tools/wasm_determinism.sh

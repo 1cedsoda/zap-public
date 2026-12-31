@@ -1,0 +1,18 @@
+at_main.plug.pin[0]: loom.cable.a[0], loom.plug_a.contact.pin[0]
+at_main.plug.pin[1]: loom.cable.a[1], loom.plug_a.contact.pin[1]
+at_main.plug.pin[2]: loom.cable.a[2], loom.plug_a.contact.pin[2]
+at_main.plug.pin[3]: loom.cable.a[3], loom.plug_a.contact.pin[3]
+at_main.socket.pin[0]: main.j_link.contact.pin[0], main.ldo.vout, main.r_scl.a, main.r_sda.a
+at_main.socket.pin[1]: main.j_in.pin[1], main.j_link.contact.pin[1], main.ldo.gnd
+at_main.socket.pin[2]: main.j_link.contact.pin[2], main.r_sda.b
+at_main.socket.pin[3]: main.j_link.contact.pin[3], main.r_scl.b
+at_sensor.plug.pin[0]: loom.cable.b[0], loom.plug_b.contact.pin[0]
+at_sensor.plug.pin[1]: loom.cable.b[1], loom.plug_b.contact.pin[1]
+at_sensor.plug.pin[2]: loom.cable.b[2], loom.plug_b.contact.pin[2]
+at_sensor.plug.pin[3]: loom.cable.b[3], loom.plug_b.contact.pin[3]
+at_sensor.socket.pin[0]: sensor.c1.a, sensor.j1.contact.pin[0], sensor.u1.pwr.vcc
+at_sensor.socket.pin[1]: sensor.c1.b, sensor.j1.contact.pin[1], sensor.u1.a0, sensor.u1.a1, sensor.u1.a2, sensor.u1.pwr.gnd
+at_sensor.socket.pin[2]: sensor.j1.contact.pin[2], sensor.u1.i2c.sda
+at_sensor.socket.pin[3]: sensor.j1.contact.pin[3], sensor.u1.i2c.scl
+main.v5: main.j_in.pin[0], main.ldo.en, main.ldo.vin
+sensor.u1.alert: sensor.u1.alert

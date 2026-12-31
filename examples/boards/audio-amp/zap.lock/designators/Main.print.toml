@@ -1,0 +1,44 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "5ada2bb28c5fe1f3d00660c920b416f0"
+
+[pinned.high]
+"C" = 7
+"D" = 1
+"FB" = 4
+"H" = 4
+"J" = 4
+"R" = 5
+"U" = 1
+
+[pinned.items]
+"amp" = { asked = "U", result = "U1" }
+"c_bulk" = { asked = "C", result = "C1" }
+"c_in[0]" = { asked = "C", result = "C2" }
+"c_in[1]" = { asked = "C", result = "C3" }
+"c_pvdd[0]" = { asked = "C", result = "C4" }
+"c_pvdd[1]" = { asked = "C", result = "C5" }
+"c_ref" = { asked = "C", result = "C6" }
+"c_vdd" = { asked = "C", result = "C7" }
+"fb[0]" = { asked = "FB", result = "FB1" }
+"fb[1]" = { asked = "FB", result = "FB2" }
+"fb[2]" = { asked = "FB", result = "FB3" }
+"fb[3]" = { asked = "FB", result = "FB4" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_left" = { asked = "J", result = "J1" }
+"j_line" = { asked = "J", result = "J2" }
+"j_right" = { asked = "J", result = "J3" }
+"j_usb" = { asked = "J", result = "J4" }
+"led" = { asked = "D", result = "D1" }
+"r_cc[0]" = { asked = "R", result = "R1" }
+"r_cc[1]" = { asked = "R", result = "R2" }
+"r_in[0]" = { asked = "R", result = "R3" }
+"r_in[1]" = { asked = "R", result = "R4" }
+"r_led" = { asked = "R", result = "R5" }

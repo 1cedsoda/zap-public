@@ -1,0 +1,15 @@
+M48
+; #@! TF.GenerationSoftware,ZapDesigner,zap,0.0.0
+; #@! TF.FileFunction,Plated,3,4,Buried
+; #@! TF.FilePolarity,Positive
+FMAT,2
+METRIC
+; #@! TA.AperFunction,Plated,Buried,ViaDrill
+T1C0.2
+G90
+%
+G05
+T1
+X64.2Y17.2
+X67.2Y14.2
+M30

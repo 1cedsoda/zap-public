@@ -1,0 +1,29 @@
+# The head of ETIM. The content is loaded from the owners' files unchanged and is not in this repository.
+id = "etim"
+version = "11.0"
+download = "https://www.etim-international.com/wp-content/uploads/2026/11/ETIM-11.0-ALL-SECTORS-CSV-METRIC-EI-2026-12-02.zip"
+
+[terms]
+id = "etim"
+connection = "etim"
+version = 1
+url = "https://www.etim-international.com/classification/license-info/"
+verified = true
+note = "Licence page read 2026-12-28: ETIM classification model under ODC-By 1.0; mentioning ETIM is the attribution. The owners ask that no derived dialects arise. Translations can be restricted, the English one is used."
+[terms.licence]
+spdx = "ODC-By-1.0"
+class = "attribution"
+[[terms.licence.obligations]]
+attribute = { text = "Contains information from the ETIM classification model 11.0, made available by ETIM International under the Open Data Commons Attribution Licence" }
+
+[files]
+"etim11.zip" = "e01afc06331a3a0418fcb0b0b6b13a0d542b19c5141e79078d2ee3ad43e2befe"
+"ETIMARTCLASS.csv" = "e2f5fe7e1943d56fe24229d3a05f829c8c5e873fc594cd0d4f72c9b1e3f3ba6d"
+"ETIMARTCLASSFEATUREMAP.csv" = "42312612d00139438980c27672959a62605c74808896406898d67fb83677ca86"
+"ETIMARTCLASSFEATUREVALUEMAP.csv" = "0c66387cb831d1200ce5247769b71f8d2464f5353efd287bc3744f26c8bb71c3"
+"ETIMARTCLASSSYNONYMMAP.csv" = "2c0d08609aab74e09fe2f40454bd37b28491ccbaac8a12f17b1fdd90983637b0"
+"ETIMARTGROUP.csv" = "b3c570c0dd425ab9c277dfcdcf8e5a3f406a21a62d0a8b2a1c6fe1d1892f0e75"
+"ETIMFEATURE.csv" = "8f794f3f09e6ec7decd9cb9d83c61922b699ab08cb4e47867ec21d368aea9d08"
+"ETIMFEATUREGROUP.csv" = "5a1c6d491a39366f38735c2bfc94b5f5a6aca500231608a905875595cf14e386"
+"ETIMUNIT.csv" = "16b5628a637073f5b7d2c5e2a87fb9cd475a036d4360e7fe4a200e380bf39459"
+"ETIMVALUE.csv" = "59ab19104504b2f98a2201ae774e9766f7363081d05f484477c82994653a31d1"

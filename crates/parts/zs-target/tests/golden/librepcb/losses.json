@@ -1,0 +1,125 @@
+[
+  {
+    "mpn": "AP2112K-3.3TRG1",
+    "manufacturer": "Diodes Incorporated",
+    "name": "AP2112K-3.3TRG1",
+    "footprint": "SOT-23-5",
+    "losses": [
+      {
+        "code": "degraded_body",
+        "element": "AP2112K-3.3TRG1",
+        "reason": "the body is a primitive; LibrePCB gets no 3D model file"
+      },
+      {
+        "code": "hidden_pins",
+        "element": "AP2112K-3.3",
+        "reason": "LibrePCB has no hidden pins; they are drawn"
+      },
+      {
+        "code": "symbol_fill",
+        "element": "AP2112K-3.3",
+        "reason": "filled shapes are drawn as outlines, since a solid fill would cover the pin names"
+      },
+      {
+        "code": "pin_type",
+        "element": "AP2112K-3.3",
+        "reason": "tri-state pins become outputs, power outputs `power`, others `passive`"
+      }
+    ]
+  },
+  {
+    "mpn": "NE555DR",
+    "manufacturer": "Texas Instruments",
+    "name": "NE555DR",
+    "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+    "losses": [
+      {
+        "code": "degraded_body",
+        "element": "NE555DR",
+        "reason": "the body is a primitive; LibrePCB gets no 3D model file"
+      },
+      {
+        "code": "symbol_fill",
+        "element": "NE555D",
+        "reason": "filled shapes are drawn as outlines, since a solid fill would cover the pin names"
+      }
+    ]
+  },
+  {
+    "mpn": "RC0402FR-0710KL",
+    "manufacturer": "Yageo",
+    "name": "RC0402FR-0710KL",
+    "footprint": "R_0402_1005Metric",
+    "losses": [
+      {
+        "code": "degraded_body",
+        "element": "RC0402FR-0710KL",
+        "reason": "the body is a primitive; LibrePCB gets no 3D model file"
+      }
+    ]
+  },
+  {
+    "mpn": "SS14",
+    "manufacturer": "onsemi",
+    "name": "SS14",
+    "footprint": "D_SMA",
+    "losses": [
+      {
+        "code": "degraded_body",
+        "element": "SS14",
+        "reason": "the body is a primitive; LibrePCB gets no 3D model file"
+      }
+    ]
+  },
+  {
+    "mpn": "STSPIN220",
+    "manufacturer": "STMicroelectronics",
+    "name": "STSPIN220",
+    "footprint": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm",
+    "losses": [
+      {
+        "code": "degraded_body",
+        "element": "STSPIN220",
+        "reason": "the body is a primitive; LibrePCB gets no 3D model file"
+      },
+      {
+        "code": "symbol_fill",
+        "element": "STSPIN220",
+        "reason": "filled shapes are drawn as outlines, since a solid fill would cover the pin names"
+      },
+      {
+        "code": "pin_type",
+        "element": "STSPIN220",
+        "reason": "tri-state pins become outputs, power outputs `power`, others `passive`"
+      }
+    ]
+  },
+  {
+    "mpn": "TYPE-C-31-M-12",
+    "manufacturer": "Korean Hroparts Elec",
+    "name": "TYPE-C-31-M-12",
+    "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "losses": [
+      {
+        "code": "degraded_body",
+        "element": "TYPE-C-31-M-12",
+        "reason": "the body is a primitive; LibrePCB gets no 3D model file"
+      },
+      {
+        "code": "stacked_pins",
+        "element": "USB_C_Receptacle_USB2.0_16P",
+        "reason": "pins drawn at one point become one LibrePCB pin with several pads"
+      },
+      {
+        "code": "symbol_fill",
+        "element": "USB_C_Receptacle_USB2.0_16P",
+        "reason": "filled shapes are drawn as outlines, since a solid fill would cover the pin names"
+      },
+      {
+        "code": "pin_name",
+        "element": "USB_C_Receptacle_USB2.0_16P",
+        "reason": "signal names are unique and have a limited character set: A6 as D+_A6, A7 as D-_A7, B6 as D+_B6, B7 as D-_B7"
+      }
+    ]
+  }
+]

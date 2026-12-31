@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "parts": [
+    {
+      "description": "",
+      "file": "src/ap2112k_3_3trg1_diodes_incorporated.zap",
+      "id": "part_7qff9c872hcbngw8fv0tntsv8h",
+      "keywords": "part_7qff9c872hcbngw8fv0tntsv8h ",
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "AP2112K-3.3TRG1",
+      "package": "",
+      "pads": 5
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "7ee339f8ac2d36909864f116e1cb7092"
+
+[pinned.high]
+"C" = 19
+"D" = 1
+"H" = 4
+"J" = 2
+"R" = 8
+"U" = 7
+"Y" = 1
+
+[pinned.items]
+"c_burst" = { asked = "C", result = "C1" }
+"c_core" = { asked = "C", result = "C2" }
+"c_dvdd[0]" = { asked = "C", result = "C3" }
+"c_dvdd[1]" = { asked = "C", result = "C4" }
+"c_flash" = { asked = "C", result = "C5" }
+"c_in" = { asked = "C", result = "C6" }
+"c_mcu[0]" = { asked = "C", result = "C7" }
+"c_mcu[1]" = { asked = "C", result = "C8" }
+"c_mcu[2]" = { asked = "C", result = "C9" }
+"c_mcu[3]" = { asked = "C", result = "C10" }
+"c_mcu[4]" = { asked = "C", result = "C11" }
+"c_mcu[5]" = { asked = "C", result = "C12" }
+"c_mcu[6]" = { asked = "C", result = "C13" }
+"c_mcu[7]" = { asked = "C", result = "C14" }
+"c_out" = { asked = "C", result = "C15" }
+"c_radio" = { asked = "C", result = "C16" }
+"c_reg" = { asked = "C", result = "C17" }
+"c_y[0]" = { asked = "C", result = "C18" }
+"c_y[1]" = { asked = "C", result = "C19" }
+"esd" = { asked = "U", result = "U1" }
+"flash" = { asked = "U", result = "U2" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_ant" = { asked = "U", result = "U3" }
+"j_debug" = { asked = "J", result = "J1" }
+"j_usb" = { asked = "J", result = "J2" }
+"ldo" = { asked = "U", result = "U4" }
+"led" = { asked = "D", result = "D1" }
+"mcu" = { asked = "U", result = "U5" }
+"r_ant" = { asked = "R", result = "R1" }
+"r_boot" = { asked = "R", result = "R2" }
+"r_cc[0]" = { asked = "R", result = "R3" }
+"r_cc[1]" = { asked = "R", result = "R4" }
+"r_led" = { asked = "R", result = "R5" }
+"r_usb[0]" = { asked = "R", result = "R6" }
+"r_usb[1]" = { asked = "R", result = "R7" }
+"r_y" = { asked = "R", result = "R8" }
+"radio" = { asked = "U", result = "U6" }
+"s_boot" = { asked = "U", result = "U7" }
+"y" = { asked = "Y", result = "Y1" }

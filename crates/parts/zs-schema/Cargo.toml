@@ -1,0 +1,13 @@
+[package]
+name = "zs-schema"
+description = "The property registry: what each property means, how sources map onto it, and the migration of old ids."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+zs-model.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

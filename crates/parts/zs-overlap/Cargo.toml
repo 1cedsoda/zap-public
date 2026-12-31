@@ -1,0 +1,17 @@
+[package]
+name = "zs-overlap"
+description = "Redundant and conflicting sources: value comparison, lineage roots, reliability, conflict policy, reducers."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+zs-identity.workspace = true
+zs-model.workspace = true
+zs-schema.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

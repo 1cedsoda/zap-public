@@ -1,0 +1,39 @@
+{
+  "BBox": {
+    "height": 30.0,
+    "width": 8.0,
+    "x": 396.0,
+    "y": 285.0
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~10~1000~1000~line~10~pixel~5~400~300",
+  "colors": {},
+  "head": {
+    "c_para": {
+      "Contributor": "ZapSourcing",
+      "Licence": "share-alike",
+      "Manufacturer": "Yageo",
+      "Manufacturer Part": "RC0402FR-0710KL",
+      "Supplier": "LCSC",
+      "Supplier Part": "C60490",
+      "link": "https://example.com/RC0402FR-0710KL.pdf",
+      "name": "RC0402FR-0710KL",
+      "package": "R_0402_1005Metric",
+      "pre": "R?"
+    },
+    "description": "Resistor",
+    "docType": "2",
+    "editorVersion": "6.5.0",
+    "hasIdFlag": true,
+    "importFlag": 0,
+    "newgId": true,
+    "title": "RC0402FR-0710KL",
+    "transformList": "",
+    "x": "400",
+    "y": "300"
+  },
+  "shape": [
+    "R~396~290~~~8~20~#880000~1~0~none~gge1~0",
+    "P~show~0~1~400~285~90~gge2~0^^400~285^^M 400 285 v 5~#880000^^0~403~293.7~270~1~end~~~#0000FF^^0~399~289.5~270~1~start~~~#0000FF^^0~400~293^^0~",
+    "P~show~0~2~400~315~270~gge3~0^^400~315^^M 400 315 v -5~#880000^^0~403~306.3~270~2~start~~~#0000FF^^0~399~310.5~270~2~end~~~#0000FF^^0~400~307^^0~"
+  ]
+}

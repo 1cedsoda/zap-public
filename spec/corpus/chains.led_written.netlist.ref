@@ -1,0 +1,3 @@
+gnd: led.cathode
+led.anode: led.anode, r.b
+vin: r.a

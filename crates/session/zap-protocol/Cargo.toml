@@ -1,0 +1,32 @@
+[package]
+name = "zap-protocol"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[features]
+# The JSON Schemas of the query results, for the interfaces that hand them out.
+schema = ["dep:schemars", "zap-base/schema"]
+[dependencies]
+zap-base = { workspace = true, features = ["serde"] }
+zap-scene = { workspace = true, features = ["serde"] }
+inception.workspace = true
+# `rc`: a scene shares its net table with the server's other scenes.
+serde = { workspace = true, features = ["rc"] }
+schemars = { workspace = true, optional = true }
+# The wire encoding of version 1: one JSON object per message (a WebSocket text frame).
+serde_json.workspace = true
+base64 = "0.22.1"
+# Packed snapshots.
+flate2.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# Random scenes for the diff/apply law.
+proptest.workspace = true

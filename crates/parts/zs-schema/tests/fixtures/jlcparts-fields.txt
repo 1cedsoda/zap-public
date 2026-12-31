@@ -1,0 +1,8 @@
+basic_extended
+features
+noise
+number_of_outputs
+output_configuration
+output_type
+power_supply_rejection_ratio__psrr
+standby_current

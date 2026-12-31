@@ -1,0 +1,35 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"D1","LtstC191kgkt","C_0603_1608Metric_Z2.3-G0.7-X0.8",34,33,90,top
+"D2","LtstC191kgkt","C_0603_1608Metric_Z2.3-G0.7-X0.8",37,33,90,top
+"D3","LtstC191kgkt","C_0603_1608Metric_Z2.3-G0.7-X0.8",40,33,90,top
+"D4","LtstC191kgkt","C_0603_1608Metric_Z2.3-G0.7-X0.8",43,33,90,top
+"R1","225.5Ohm .. 238.3Ohm","R_0402_1005Metric_N",34,30.5,90,top
+"R2","225.5Ohm .. 238.3Ohm","R_0402_1005Metric_N",37,30.5,90,top
+"R3","225.5Ohm .. 238.3Ohm","R_0402_1005Metric_N",40,30.5,90,top
+"R4","225.5Ohm .. 238.3Ohm","R_0402_1005Metric_N",43,30.5,90,top
+"C1","1uF +- 10%","C_0603_1608Metric_N",31,29.5,0,top
+"C2","10uF +- 20%","C_0805_2012Metric_N",17,11,90,top
+"C3","1uF +- 10%","C_0402_1005Metric_N",31,24,90,top
+"C4","1uF +- 10%","C_0805_2012Metric_N",20.5,19.5,90,top
+"C5","100nF +- 10%","C_0402_1005Metric_N",34.4,14.98,90,top
+"C6","1uF +- 10%","C_0805_2012Metric_N",27.5,19.5,90,top
+"C7","27pF +- 5%","C_0402_1005Metric_N",34.479868,10.123038,90,top
+"C8","27pF +- 5%","C_0402_1005Metric_N",39.654116,14.019436,90,top
+"D5","Zhcs1000","SOT-23-3_Z2.9-G1.1-X0.8",16,16,0,top
+"U1","Usblc62sc6","SOT-23-6_Z3.5-G1.1-X0.6",12,20,90,top
+"FB1","Blm18kg601","R_0603_1608Metric_Z1.9-G0.7-X0.7",15.5,25,0,top
+"U2","W25q16jv","SOIC-8_3.9x4.91mm_P1.27mm_N",25,30,0,top
+"J1","PinHeader","PinHeader_1x04_P2.54mm_Vertical_N",50,33,90,top
+"J2","Usb4105Stake120","USB_C_Receptacle_16P_N",5,20,270,top
+"L1","10uH +- 10%","C_0805_2012Metric_N",31,27,0,top
+"U3","Ap2112k33TechPublic","SOT-23-5_Z3.2-G1.6-X0.55",24,20,0,top
+"U4","Rp2040","QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_Z7.75-G6-X0.2",37,20,90,top
+"R5","5.1kOhm +- 1%","R_0402_1005Metric_N",11,29,0,top
+"R6","5.1kOhm +- 1%","R_0402_1005Metric_N",11,11,0,top
+"R7","1kOhm +- 1%","R_0603_1608Metric_N",44,15,90,top
+"R8","4.7kOhm +- 5%","R_0402_1005Metric_N",46,24.5,0,top
+"R9","4.7kOhm +- 5%","R_0402_1005Metric_N",46,26.5,0,top
+"U5","Tmp1075","SOIC-8_3.9x4.91mm_P1.27mm_Z6.95-G3.85-X0.6",51,22,0,top
+"D6","Esda6v1l","SOT-23-3_Z2.89-G0.99-X0.48",16,20.5,0,top
+"Y1","Abm8Crystal12mhz","Crystal_SMD_3225-4Pin_N",37,12,0,top
+"D7","Bzx84c3v3","SOT-23-3_Z2.9-G1-X0.56",47,15,0,top

@@ -1,0 +1,203 @@
+# The five classes of ETIM set aside, added after the traits were frozen (tag taxonomy-frozen).
+schema = "etim"
+version = "11.0"
+
+[[class]]
+id = ["EC012366"]
+needs = ["outline", "material"]
+[[class]]
+id = ["EC000098"]
+needs = ["outline", "material", "bore"]
+[[class]]
+id = ["EC004217"]
+needs = ["fluid_path", "fluid_port", "outline", "material"]
+may = ["bearing_function"]
+[[class]]
+id = ["EC010214"]
+needs = ["fluid_path", "fluid_port", "actuator", "outline", "material"]
+may = ["flange"]
+[[class]]
+id = ["EC002339"]
+needs = ["head", "outline", "load_bearing"]
+may = ["material", "mounting"]
+
+# The features. `propose` found those that are not here.
+[[feature]]
+feature = "EF001438"
+class = ["EC012366", "EC002339"]
+to = "outline.length"
+relation = "exact"
+why = "length of the part"
+[[feature]]
+feature = "EF001457"
+class = ["EC000098"]
+to = "bore.shape"
+relation = "exact"
+why = "shape of the hole"
+[[feature]]
+feature = "EF003566"
+class = ["EC000098"]
+to = "bore.for_thread"
+relation = "exact"
+why = "the screw that goes through"
+[[feature]]
+feature = "EF000443"
+class = ["EC004217"]
+to = "fluid_port.connection"
+relation = "exact"
+why = "how the duct is joined"
+[[feature]]
+feature = "EF020311"
+class = ["EC004217"]
+to = "fluid_port.nominal_diameter"
+relation = "exact"
+why = "diameter of the duct it fits"
+[[feature]]
+feature = "EF024238"
+class = ["EC004217"]
+to = "outline.diameter"
+relation = "exact"
+on = "cover"
+why = "diameter of a piece"
+[[feature]]
+feature = "EF002607"
+class = ["EC004217"]
+to = "fluid_path.flow"
+relation = "broader"
+position = "max"
+why = "does not say at which pressure"
+[[feature]]
+feature = "EF020023"
+class = ["EC004217"]
+to = "fluid_path.medium_temperature"
+relation = "exact"
+basis = "recommended"
+position = "max"
+why = "continuous use"
+[[feature]]
+feature = "EF023191"
+class = ["EC010214"]
+to = "fluid_port.nominal_size"
+relation = "exact"
+why = "DN and inch in one word"
+[[feature]]
+feature = "EF020126"
+class = ["EC010214"]
+to = "fluid_port.pipe_diameter"
+relation = "exact"
+why = "the same at all ports"
+[[feature]]
+feature = "EF000321"
+class = ["EC010214"]
+to = "fluid_port.connection"
+relation = "exact"
+on = "connection 1"
+why = "one of three ports"
+[[feature]]
+feature = "EF020151"
+class = ["EC010214"]
+to = "fluid_port.length"
+relation = "exact"
+on = "connection 1"
+why = "one of three ports"
+[[feature]]
+feature = "EF000322"
+class = ["EC010214"]
+to = "fluid_port.connection"
+relation = "exact"
+on = "connection 2"
+why = "one of three ports"
+[[feature]]
+feature = "EF020152"
+class = ["EC010214"]
+to = "fluid_port.length"
+relation = "exact"
+on = "connection 2"
+why = "one of three ports"
+[[feature]]
+feature = "EF020065"
+class = ["EC010214"]
+to = "fluid_port.connection"
+relation = "exact"
+on = "connection 3"
+why = "one of three ports"
+[[feature]]
+feature = "EF020159"
+class = ["EC010214"]
+to = "fluid_port.length"
+relation = "exact"
+on = "connection 3"
+why = "one of three ports"
+[[feature]]
+feature = "EF020007"
+class = ["EC010214"]
+to = "fluid_path.pressure_rating"
+relation = "exact"
+why = "PN of the body"
+[[feature]]
+feature = "EF020149"
+class = ["EC010214"]
+to = "flange.pressure_stage"
+relation = "exact"
+why = "PN of the flange"
+[[feature]]
+feature = "EF023116"
+class = ["EC010214"]
+to = "fluid_path.pressure"
+relation = "narrower"
+basis = "recommended"
+position = "max"
+when = { at = "20 °C" }
+why = "holds at one temperature"
+[[feature]]
+feature = "EF023182"
+class = ["EC010214"]
+to = "fluid_path.medium_temperature"
+relation = "exact"
+basis = "recommended"
+why = "continuous use"
+[[feature]]
+feature = "EF002147"
+class = ["EC010214"]
+to = "actuator.kind"
+relation = "exact"
+why = "what moves it"
+[[feature]]
+feature = "EF020155"
+class = ["EC010214"]
+to = "outline.height"
+relation = "exact"
+on = "handle"
+why = "height of a piece"
+[[feature]]
+feature = "EF005974"
+class = ["EC002339"]
+to = "material.material"
+relation = "exact"
+on = "pin"
+why = "material of a piece"
+[[feature]]
+feature = "EF001260"
+class = ["EC002339"]
+to = "material.material"
+relation = "exact"
+on = "sleeve"
+why = "material of a piece"
+[[feature]]
+feature = "EF026334"
+class = ["EC002339"]
+to = "load_bearing.shear_force"
+relation = "broader"
+why = "does not say who promises it"
+[[feature]]
+feature = "EF002782"
+class = ["EC002339"]
+to = "load_bearing.tensile_force"
+relation = "broader"
+why = "does not say who promises it"
+[[feature]]
+feature = "EF002392"
+class = ["EC002339"]
+to = "mounting.panel_thickness"
+relation = "exact"
+why = "thickness of what is joined"

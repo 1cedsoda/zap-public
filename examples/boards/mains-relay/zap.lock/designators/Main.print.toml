@@ -1,0 +1,37 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "6f116c441faae52ae9439a142a88c602"
+
+[pinned.high]
+"C" = 1
+"D" = 2
+"F" = 1
+"H" = 4
+"J" = 3
+"Q" = 1
+"R" = 3
+"U" = 3
+
+[pinned.items]
+"c_bulk" = { asked = "C", result = "C1" }
+"d" = { asked = "D", result = "D1" }
+"fuse" = { asked = "F", result = "F1" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_load" = { asked = "J", result = "J1" }
+"j_logic" = { asked = "J", result = "J2" }
+"j_mains" = { asked = "J", result = "J3" }
+"led" = { asked = "D", result = "D2" }
+"q" = { asked = "Q", result = "Q1" }
+"r_gate" = { asked = "R", result = "R1" }
+"r_led" = { asked = "R", result = "R2" }
+"r_off" = { asked = "R", result = "R3" }
+"relay" = { asked = "U", result = "U1" }
+"supply" = { asked = "U", result = "U2" }
+"surge" = { asked = "U", result = "U3" }

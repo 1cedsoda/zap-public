@@ -1,0 +1,19 @@
+[package]
+name = "zap-syntax"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license = "Apache-2.0"
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base.workspace = true
+rowan = "0.17.0"
+
+[dev-dependencies]
+zap-test.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,58 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Kit:board[(0, 0)]", "Kit:board[(0, 1)]", "Scored:board[(0, 0)]", "Scored:board[(0, 1)]", "Scored:board[(0, 2)]", "Scored:board[(1, 0)]", "Scored:board[(1, 1)]", "Scored:board[(1, 2)]", "Series:board[(0, 0)]", "Series:board[(0, 1)]", "Series:board[(0, 2)]", "Series:board[(0, 3)]", "Series:board[(0, 4)]"]
+inputs = "25501fa9be925830a1591c15055dd4cd"
+
+[pinned.high]
+"C" = 8
+"D" = 7
+"FB" = 1
+"H" = 4
+"J" = 2
+"L" = 1
+"R" = 9
+"U" = 5
+"Y" = 1
+
+[pinned.items]
+"bar.led[0]" = { asked = "D", result = "D1" }
+"bar.led[1]" = { asked = "D", result = "D2" }
+"bar.led[2]" = { asked = "D", result = "D3" }
+"bar.led[3]" = { asked = "D", result = "D4" }
+"bar.r[0]" = { asked = "R", result = "R1" }
+"bar.r[1]" = { asked = "R", result = "R2" }
+"bar.r[2]" = { asked = "R", result = "R3" }
+"bar.r[3]" = { asked = "R", result = "R4" }
+"c_a" = { asked = "C", result = "C1" }
+"c_bulk" = { asked = "C", result = "C2" }
+"c_core" = { asked = "C", result = "C3" }
+"c_in" = { asked = "C", result = "C4" }
+"c_mcu" = { asked = "C", result = "C5" }
+"c_out" = { asked = "C", result = "C6" }
+"c_x1" = { asked = "C", result = "C7" }
+"c_x2" = { asked = "C", result = "C8" }
+"d_rev" = { asked = "D", result = "D5" }
+"esd" = { asked = "U", result = "U1" }
+"fb" = { asked = "FB", result = "FB1" }
+"flash" = { asked = "U", result = "U2" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_uart" = { asked = "J", result = "J1" }
+"j_usb" = { asked = "J", result = "J2" }
+"l_a" = { asked = "L", result = "L1" }
+"ldo" = { asked = "U", result = "U3" }
+"mcu" = { asked = "U", result = "U4" }
+"r_cc1" = { asked = "R", result = "R5" }
+"r_cc2" = { asked = "R", result = "R6" }
+"r_in" = { asked = "R", result = "R7" }
+"r_scl" = { asked = "R", result = "R8" }
+"r_sda" = { asked = "R", result = "R9" }
+"sensor" = { asked = "U", result = "U5" }
+"tvs" = { asked = "D", result = "D6" }
+"y1" = { asked = "Y", result = "Y1" }
+"z_in" = { asked = "D", result = "D7" }

@@ -1,0 +1,23 @@
+# Two made-up targets: a ball grid with rows of numbers, and a module that leaves a number out.
+
+[[case]]
+case = "example-large-bga"
+category = "microcontroller_large"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000001"
+manufacturer = "example"
+class = "ic"
+target = { part = "XR144", package_as_printed = "144 BGA", terminals = 144 }
+page = 5
+text = "144 BGA"
+numbering = ["A1-A12", "B1-B12", "C1-C12", "D1-D12", "E1-E12", "F1-F12", "G1-G12", "H1-H12", "J1-J12", "K1-K12", "L1-L12", "M1-M12"]
+
+[[case]]
+case = "example-module"
+category = "module_dcdc_acdc"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000002"
+manufacturer = "example"
+class = "module"
+target = { part = "XM 30124", package_as_printed = "Plastic Case", terminals = 4 }
+page = 1
+text = "XM 30124"
+numbering = ["1", "2", "3", "5"]

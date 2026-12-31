@@ -1,0 +1,30 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "19c6c82a6ffeacddaeba47d87971378d"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"c_in" = { asked = "d8df7bd0b37d7a56", result = { at = "312.42mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_out" = { asked = "185526c12a715841", result = { at = "340.36mm, -43.18mm", axis = "upright", pins = ["a", "b"] } }
+"c_u" = { asked = "dfe130600b475d3e", result = { at = "144.78mm, -198.12mm", axis = "upright", pins = ["a", "b"] } }
+"esd" = { asked = "c7abcbd63c2c2a54", result = { at = "144.78mm, -233.68mm" } }
+"j_out" = { asked = "b1d790ac0d85705c", result = { at = "256.54mm, -180.34mm", mirror = true } }
+"j_usb" = { asked = "4e370f9e02dc8f21", result = { at = "10.16mm, -180.34mm" } }
+"ldo" = { asked = "4aeafb32f8f06c8f", result = { at = "314.96mm, -2.54mm" } }
+"led_rx" = { asked = "7272de03652a466f", result = { at = "147.32mm, -304.8mm", axis = "lying", pins = ["anode", "cathode"] } }
+"led_tx" = { asked = "3b72224bfeb1c956", result = { at = "147.32mm, -276.86mm", axis = "lying", pins = ["anode", "cathode"] } }
+"q_boot" = { asked = "1bef6f5d629ed0c8", result = { at = "233.68mm, -27.94mm" } }
+"q_en" = { asked = "162f35c369f4065f", result = { at = "233.68mm, -119.38mm" } }
+"r_boot" = { asked = "6227cb76ea1ca0d4", result = { at = "233.68mm, -162.56mm", axis = "lying", pins = ["a", "b"] } }
+"r_cc[0]" = { asked = "8c162da0ab523bde", result = { at = "96.52mm, -200.66mm", axis = "upright", pins = ["a", "b"] } }
+"r_cc[1]" = { asked = "6014f93072b92c29", result = { at = "66.04mm, -203.2mm", axis = "upright", pins = ["a", "b"] } }
+"r_en" = { asked = "fe95f4d7ee22a163", result = { at = "233.68mm, -76.2mm", axis = "lying", pins = ["a", "b"] } }
+"r_rx" = { asked = "4988649194ee35a0", result = { at = "7.62mm, -289.56mm", axis = "upright", pins = ["a", "b"] } }
+"r_tx" = { asked = "d2c0f3eb0f6c05e2", result = { at = "7.62mm, -340.36mm", axis = "upright", pins = ["a", "b"] } }
+"u" = { asked = "e116b093432fa95e", result = { at = "144.78mm, -137.16mm" } }

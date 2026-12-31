@@ -1,0 +1,164 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Kit:board[(0, 0)]"]
+inputs = "a048544467932a71066a795a0a0e1ba9"
+
+[pinned.items]
+"board[(0, 0)].c_mcu" = { asked = "7d1d147c29835c20", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 0)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 0)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 0)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 0)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Kit:board[(0, 1)]"]
+inputs = "bb7b4c0dce9792e5c20cabca8492cbd8"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(0, 1)].c_mcu" = { asked = "6e99bb6cabee7574", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 1)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 1)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 1)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 1)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Scored:board[(0, 0)]"]
+inputs = "2b1caad922cd74b5bc6b43185c6cb26f"
+
+[pinned.items]
+"board[(0, 0)].c_mcu" = { asked = "7d1d147c29835c20", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 0)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 0)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 0)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 0)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Scored:board[(0, 1)]"]
+inputs = "9ac8c6b5b7c84a95ec1f14c6f421bf66"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(0, 1)].c_mcu" = { asked = "6e99bb6cabee7574", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 1)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 1)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 1)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 1)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Scored:board[(0, 2)]"]
+inputs = "8015d892acc16e970a81925b0dfde599"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(0, 2)].c_mcu" = { asked = "ef410053ec75cd43", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 2)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 2)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 2)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 2)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Scored:board[(1, 0)]"]
+inputs = "7f060597ded6c3621de476c883e83a5b"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 0)].c_mcu" = { asked = "f39386abf135bd05", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(1, 0)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(1, 0)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(1, 0)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(1, 0)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Scored:board[(1, 1)]"]
+inputs = "b29c2b8f569355566c4820421616e066"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 1)].c_mcu" = { asked = "6b4a5688c7afbf6a", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(1, 1)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(1, 1)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(1, 1)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(1, 1)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Scored:board[(1, 2)]"]
+inputs = "d08b37b4a4c0cd40c9df36d02f4d93fe"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"board[(1, 2)].c_mcu" = { asked = "9be55cf7f1cb1566", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(1, 2)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(1, 2)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(1, 2)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(1, 2)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 0)]"]
+inputs = "614df74e008ec461a630219b4d285f97"
+
+[pinned.items]
+"board[(0, 0)].c_mcu" = { asked = "7d1d147c29835c20", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 0)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 0)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 0)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 0)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 1)]"]
+inputs = "a5fd279d8c92d1d0556fc5a72a7270a2"
+
+[pinned.items]
+"board[(0, 1)].c_mcu" = { asked = "6e99bb6cabee7574", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 1)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 1)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 1)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 1)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 2)]"]
+inputs = "72029d6a75b92a90d5328dfbcd3c4101"
+
+[pinned.items]
+"board[(0, 2)].c_mcu" = { asked = "ef410053ec75cd43", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 2)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 2)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 2)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 2)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 3)]"]
+inputs = "f5f4dce42943e3c52f7cc2c3ce77d600"
+
+[pinned.items]
+"board[(0, 3)].c_mcu" = { asked = "d73fe88e1ae0ec96", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 3)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 3)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 3)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 3)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }
+
+[[pinned]]
+used_by = ["Series:board[(0, 4)]"]
+inputs = "9a2f315afaefbfdafd12cfdca1f17ed2"
+
+[pinned.items]
+"board[(0, 4)].c_mcu" = { asked = "bc1782138f894197", result = { at = "226.06mm, 195.58mm", axis = "upright", pins = ["a", "b"] } }
+"board[(0, 4)].hole[0]" = { asked = "32aff213dbfa8984", result = { at = "185.42mm, -2.54mm" } }
+"board[(0, 4)].hole[1]" = { asked = "32aff213dbfa8984", result = { at = "223.52mm, -2.54mm" } }
+"board[(0, 4)].hole[2]" = { asked = "32aff213dbfa8984", result = { at = "261.62mm, -2.54mm" } }
+"board[(0, 4)].hole[3]" = { asked = "32aff213dbfa8984", result = { at = "299.72mm, -2.54mm" } }

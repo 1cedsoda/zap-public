@@ -1,0 +1,47 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Kit"]
+inputs = "7f6224ea85bcfc7c8b7c6adee8ef9e8e"
+
+[pinned.high]
+"A" = 15
+"B" = 2
+
+[pinned.items]
+"board[(0, 0)]" = { asked = "Main", result = "A1" }
+"board[(0, 1)]" = { asked = "Main", result = "A2" }
+"board[(1, 0)]" = { asked = "Probe", result = "B1" }
+"board[(1, 1)]" = { asked = "Probe", result = "B2" }
+
+[[pinned]]
+used_by = ["Scored"]
+inputs = "badab2992f740644b93e28e3e27ba697"
+
+[pinned.high]
+"A" = 19
+"B" = 2
+
+[pinned.items]
+"board[(0, 0)]" = { asked = "Main", result = "A1" }
+"board[(0, 1)]" = { asked = "Main", result = "A2" }
+"board[(0, 2)]" = { asked = "Main", result = "A16" }
+"board[(1, 0)]" = { asked = "Main", result = "A17" }
+"board[(1, 1)]" = { asked = "Main", result = "A18" }
+"board[(1, 2)]" = { asked = "Main", result = "A19" }
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "cd463487c4825e2bfbe2a65864b2d9e3"
+
+[pinned.high]
+"A" = 15
+
+[pinned.items]
+"board[(0, 0)]" = { asked = "Main", result = "A1" }
+"board[(0, 1)]" = { asked = "Main", result = "A2" }
+"board[(0, 2)]" = { asked = "Main", result = "A3" }
+"board[(0, 3)]" = { asked = "Main", result = "A4" }
+"board[(0, 4)]" = { asked = "Main", result = "A5" }

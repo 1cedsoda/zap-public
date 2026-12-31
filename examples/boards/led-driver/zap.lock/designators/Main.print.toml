@@ -1,0 +1,49 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "designators"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "a2e593212941c110b70baac3cdeacf95"
+
+[pinned.high]
+"C" = 4
+"D" = 3
+"H" = 4
+"J" = 5
+"L" = 3
+"R" = 9
+"U" = 3
+
+[pinned.items]
+"c_bulk" = { asked = "C", result = "C1" }
+"ch[0].c_in" = { asked = "C", result = "C2" }
+"ch[0].d" = { asked = "D", result = "D1" }
+"ch[0].l" = { asked = "L", result = "L1" }
+"ch[0].r_off" = { asked = "R", result = "R1" }
+"ch[0].r_pwm" = { asked = "R", result = "R2" }
+"ch[0].r_sense" = { asked = "R", result = "R3" }
+"ch[0].u" = { asked = "U", result = "U1" }
+"ch[1].c_in" = { asked = "C", result = "C3" }
+"ch[1].d" = { asked = "D", result = "D2" }
+"ch[1].l" = { asked = "L", result = "L2" }
+"ch[1].r_off" = { asked = "R", result = "R4" }
+"ch[1].r_pwm" = { asked = "R", result = "R5" }
+"ch[1].r_sense" = { asked = "R", result = "R6" }
+"ch[1].u" = { asked = "U", result = "U2" }
+"ch[2].c_in" = { asked = "C", result = "C4" }
+"ch[2].d" = { asked = "D", result = "D3" }
+"ch[2].l" = { asked = "L", result = "L3" }
+"ch[2].r_off" = { asked = "R", result = "R7" }
+"ch[2].r_pwm" = { asked = "R", result = "R8" }
+"ch[2].r_sense" = { asked = "R", result = "R9" }
+"ch[2].u" = { asked = "U", result = "U3" }
+"hole[0]" = { asked = "H", result = "H1" }
+"hole[1]" = { asked = "H", result = "H2" }
+"hole[2]" = { asked = "H", result = "H3" }
+"hole[3]" = { asked = "H", result = "H4" }
+"j_in" = { asked = "J", result = "J1" }
+"j_led[0]" = { asked = "J", result = "J2" }
+"j_led[1]" = { asked = "J", result = "J3" }
+"j_led[2]" = { asked = "J", result = "J4" }
+"j_pwm" = { asked = "J", result = "J5" }

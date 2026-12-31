@@ -1,0 +1,82 @@
+drc::below_target: 2 findings
+drc::below_target drc.below_target at a statement on - of : Error
+drc::below_target spacing.unknown at a statement on - of : Info
+drc::connections: 3 findings
+drc::connections drc.dangling at (-5145640, -148905)..(-4850001, 148905) on L1 of a: Warning
+drc::connections drc.unrouted at (-10500000, -500000)..(-9500000, 500000) on - of a: Warning
+drc::connections drc.via at (0, 8000000)..(0, 8000000) on - of b: Error
+drc::copper_only: 2 findings
+drc::copper_only drc.unrouted at (-10500000, -500000)..(-9500000, 500000) on - of a: Warning
+drc::copper_only drc.unrouted at (-500000, -500000)..(500000, 500000) on - of ground: Warning
+drc::copper_width: 1 findings
+drc::copper_width drc.track_width at (-25000, -1500000)..(25000, 1500000) on L1 of : Error
+drc::courtyards: 1 findings
+drc::courtyards drc.courtyard_overlap at (1000000, -2000000)..(2000000, 2000000) on - of : Error
+drc::edge: 1 findings
+drc::edge drc.edge_clearance at (19800000, -1000000)..(19900000, 1000000) on L1 of : Error
+drc::gaps_of_one_net: 7 findings
+drc::gaps_of_one_net drc.copper_gap at (-9400000, 7001184)..(-9340000, 9598816) on L1 of vcc: Warning
+drc::gaps_of_one_net drc.copper_gap at (14975000, -1000000)..(15025000, 1999171) on L1 of : Warning
+drc::gaps_of_one_net drc.copper_gap at (4975000, 8500829)..(5025000, 11499171) on L1 of : Warning
+drc::gaps_of_one_net drc.mask_sliver at (-19450000, 9450829)..(-19400000, 10549171) on - of gnd: Warning
+drc::gaps_of_one_net drc.mask_sliver at (19975000, -10499171)..(20025000, -9500829) on - of : Warning
+drc::gaps_of_one_net drc.silk_gap at (-10040000, -10040000)..(-9960000, -9960000) on - of : Warning
+drc::gaps_of_one_net drc.silk_gap at (-25000, -10499171)..(25000, -9500829) on - of : Warning
+drc::hole_clearance: 4 findings
+drc::hole_clearance drc.hole_clearance at (-14250000, -10500000)..(-13250000, -9500000) on L1 of a: Info
+drc::hole_clearance drc.hole_clearance at (-500000, -500000)..(500000, 500000) on L1 of d: Error
+drc::hole_clearance drc.hole_clearance at (-500000, -500000)..(500000, 500000) on L1 of e: Error
+drc::hole_clearance drc.hole_clearance at (9500000, -500000)..(10500000, 500000) on L1 of c: Error
+drc::holes: 5 findings
+drc::holes drc.annular_ring at (0, 0)..(0, 0) on - of : Error
+drc::holes drc.annular_ring at (5000000, 0)..(5000000, 0) on - of : Error
+drc::holes drc.drill at (-10050000, -50000)..(-9950000, 50000) on - of : Error
+drc::holes drc.drill at (-15050000, -50000)..(-14950000, 50000) on - of a: Error
+drc::holes drc.hole_to_hole at (15600000, -228250)..(15745514, 228224) on - of c: Error
+drc::mask_and_silk: 3 findings
+drc::mask_and_silk drc.mask_sliver at (600000, -550000)..(650000, 550000) on - of a, b: Warning
+drc::mask_and_silk drc.silk_over_pad at (-500000, -500000)..(500000, 500000) on - of : Warning
+drc::mask_and_silk drc.silk_width at (9950000, -1500000)..(10050000, 1500000) on - of : Warning
+drc::outside: 3 findings
+drc::outside drc.outside at (-1000000, 24000000)..(1000000, 26000000) on L1 of : Error
+drc::outside drc.outside at (20170000, -290000)..(20740000, 290000) on - of : Error
+drc::outside drc.outside at (29260000, -290000)..(30740000, 290000) on - of : Error
+drc::pour_in_pieces: 2 findings
+drc::pour_in_pieces drc.island at (-1500000, -1500000)..(1500000, 1500000) on L2 of gnd: Warning
+drc::pour_in_pieces drc.unrouted at (-10500000, -500000)..(-9500000, 500000) on - of gnd: Warning
+drc::rail_through_a_part: 2 findings
+drc::rail_through_a_part drc.unrouted at (-12500000, -500000)..(-3500000, 500000) on - of rail: Warning
+drc::rail_through_a_part drc.unrouted at (-1500000, -1500000)..(1500000, 1500000) on - of gnd: Warning
+drc::spacing: 2 findings
+drc::spacing drc.clearance at (1050000, -1000000)..(1100000, 1000000) on L1 of : Error
+drc::spacing drc.short at (0, -1000000)..(1000000, 1000000) on L2 of : Error
+drc::waived: 1 findings
+drc::waived drc.clearance at (1050000, -1000000)..(1100000, 1000000) on L1 of : Error
+sensor_node::ok: 4 findings
+sensor_node::ok assembly.spacing at (33125000, 14240000)..(40875000, 23875000) on - of : Warning
+sensor_node::ok drc.hole_clearance at (7280000, 16785000)..(7930000, 17435000) on L1 of gnd: Info
+sensor_node::ok drc.hole_clearance at (7280000, 22565000)..(7930000, 23215000) on L1 of gnd: Info
+sensor_node::ok spacing.unknown at a statement on - of : Info
+stackups::a_ring_cannot_fold: 1 findings
+stackups::a_ring_cannot_fold fab.stackup at (-25000000, -25000000)..(25000000, 25000000) on - of : Error
+stackups::flex_limits: 5 findings
+stackups::flex_limits bend.keepout at (79260000, 9710000)..(79830000, 10290000) on L3 of a: Error
+stackups::flex_limits bend.keepout at (80170000, 9710000)..(80740000, 10290000) on L3 of : Error
+stackups::flex_limits bend.radius at (60000000, 5000000)..(60000000, 15000000) on - of : Error
+stackups::flex_limits fab.stiffener at (40000000, 5000000)..(100000000, 15000000) on - of : Error
+stackups::flex_limits spacing.unknown at a statement on - of : Info
+stackups::rigid_flex: 1 findings
+stackups::rigid_flex spacing.unknown at a statement on - of : Info
+stackups::vias: 10 findings
+stackups::vias spacing.unknown at a statement on - of : Info
+stackups::vias via.aspect at (0, 6000000)..(0, 6000000) on - of a[3]: Error
+stackups::vias via.backdrill at (0, -12000000)..(0, -12000000) on - of a[6]: Error
+stackups::vias via.drill at (0, 6000000)..(0, 6000000) on - of a[3]: Error
+stackups::vias via.in_pad at (-10455000, -6000000)..(-10455000, -6000000) on - of a[5]: Error
+stackups::vias via.kind at (0, 18000000)..(0, 18000000) on - of a[1]: Error
+stackups::vias via.ring at (0, 0)..(0, 0) on - of a[4]: Error
+stackups::vias via.spacing at (250000, -24000000)..(250000, -24000000) on - of a[8]: Error
+stackups::vias via.span at (0, 12000000)..(0, 12000000) on - of a[2]: Error
+stackups::vias via.stacking at (0, -18000000)..(0, -18000000) on - of a[7]: Error
+stackups::wrong_bends: 1 findings
+stackups::wrong_bends fab.stackup at (40000000, 5000000)..(100000000, 15000000) on - of : Error

@@ -1,0 +1,45 @@
+# Samsung Electro-Mechanics CL, general MLCCs: the five parts JLCPCB keeps as basic parts and one of 4.7 µF at 50 V, each rating
+# checked on Samsung's product page (size, dielectric, capacitance, tolerance, rated voltage) and decoded with the catalog's part
+# numbering system.
+format = 1
+kind = "mlcc"
+manufacturer = "Samsung"
+series = "CL"
+datasheet = "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+source = "datasheet"
+# `CL`, size, dielectric, capacitance, tolerance, voltage, then thickness, plating, product, control and packaging codes, left
+# open (catalog, part numbering system 1 to 11).
+number = "CL{size}{dielectric}{value}{tolerance}{voltage}*"
+rating = [
+  # CL05B104KO5NNNC
+  { size = "I0402", dielectric = "X7R", v_rated = "16", min = "100n", max = "100n" },
+  # CL05A105KA5NQNC
+  { size = "I0402", dielectric = "X5R", v_rated = "25", min = "1µ", max = "1µ" },
+  # CL10A105KB8NNNC
+  { size = "I0603", dielectric = "X5R", v_rated = "50", min = "1µ", max = "1µ" },
+  # CL21A106KAYNNNE
+  { size = "I0805", dielectric = "X5R", v_rated = "25", min = "10µ", max = "10µ" },
+  # CL21B105KBFNNNE
+  { size = "I0805", dielectric = "X7R", v_rated = "50", min = "1µ", max = "1µ" },
+  # CL31B475KBHNNNE, decoded with the part numbering system of its datasheet.
+  { size = "I1206", dielectric = "X7R", v_rated = "50", min = "4.7µ", max = "4.7µ" },
+]
+
+[size_codes]
+I0201 = "03"
+I0402 = "05"
+I0603 = "10"
+I0805 = "21"
+I1206 = "31"
+
+[dielectric_codes]
+C0G = "C"
+X7R = "B"
+X5R = "A"
+
+[voltage_codes]
+"6.3" = "Q"
+10 = "P"
+16 = "O"
+25 = "A"
+50 = "B"

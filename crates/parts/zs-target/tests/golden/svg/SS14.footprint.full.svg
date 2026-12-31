@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.2625 -3.5025 10.515 7.005" style="background:#0b1220" role="img" aria-label="Footprint D_SMA">
+<title>Footprint D_SMA</title>
+<g transform="scale(1,-1)" stroke-linecap="round">
+<line x1="-3.51" y1="1.65" x2="-3.51" y2="-1.65" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-3.51" y1="1.65" x2="2" y2="1.65" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-3.51" y1="-1.65" x2="2" y2="-1.65" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-2.3" y1="-1.5" x2="-2.3" y2="1.5" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-0.6494" y1="0.7991" x2="-0.6494" y2="-0.8011" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-0.6494" y1="-0.001" x2="-1.5511" y2="-0.001" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-0.6494" y1="-0.001" x2="0.5012" y2="0.7991" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-0.6494" y1="-0.001" x2="0.5012" y2="-0.7503" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="0.5012" y1="-0.001" x2="1.4994" y2="-0.001" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="0.5012" y1="-0.7503" x2="0.5012" y2="0.7991" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="2.3" y1="1.5" x2="-2.3" y2="1.5" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="2.3" y1="1.5" x2="2.3" y2="-1.5" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="2.3" y1="-1.5" x2="-2.3" y2="-1.5" stroke="#60a5fa" stroke-width="0.1"/>
+<line x1="-3.5" y1="1.75" x2="3.5" y2="1.75" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-3.5" y1="-1.75" x2="-3.5" y2="1.75" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="3.5" y1="1.75" x2="3.5" y2="-1.75" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="3.5" y1="-1.75" x2="-3.5" y2="-1.75" stroke="#e879f9" stroke-width="0.05"/>
+<g transform="translate(-2 0) rotate(0)"><rect x="-1.25" y="-0.9" width="2.5" height="1.8" rx="0.25" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(2 0) rotate(0)"><rect x="-1.25" y="-0.9" width="2.5" height="1.8" rx="0.25" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-2 0)"><circle r="0.0841" fill="none" stroke="#f472b6" stroke-width="0.028"/><circle r="0.021" fill="#f472b6"/></g>
+</g>
+<text x="-2" y="0" font-size="0.9" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">1</text>
+<text x="2" y="0" font-size="0.9" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">2</text>
+</svg>

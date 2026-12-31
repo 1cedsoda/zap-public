@@ -1,0 +1,62 @@
+[package]
+name = "zap-io"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[features]
+default = ["altium", "dxf", "easyeda", "gerber", "idf", "idx", "kicad", "raster", "step", "svg"]
+# One feature per format.
+altium = ["kicad", "dep:flate2"]
+dxf = []
+easyeda = ["dep:serde_json", "kicad", "svg"]
+gerber = []
+idf = []
+idx = ["dep:roxmltree"]
+kicad = []
+raster = ["dep:png", "dep:zune-jpeg"]
+step = []
+svg = ["dep:roxmltree"]
+
+[dependencies]
+zap-base.workspace = true
+zap-model.workspace = true
+zap-geom.workspace = true
+inception.workspace = true
+# The STEP models in an Altium board (MIT OR Apache-2.0).
+flate2 = { workspace = true, optional = true }
+# The XML of SVG and IDX files: read-only, no I/O, no external entities, bounded entity expansion (MIT OR Apache-2.0).
+roxmltree = { version = "0.21.3", optional = true }
+# The JSON of EasyEDA's files.
+serde_json = { workspace = true, optional = true }
+# Pictures (both MIT OR Apache-2.0). `zune-jpeg` and not `jpeg-decoder`, which is only maintained for its lossless mode.
+png = { version = "0.18.1", optional = true }
+zune-jpeg = { version = "0.5.15", optional = true, default-features = false, features = ["std"] }
+
+[dev-dependencies]
+zap-test.workspace = true
+serde_json.workspace = true
+ipc2581 = "0.3.3"
+
+[[test]]
+name = "drawings"
+required-features = ["dxf", "svg"]
+
+[[test]]
+name = "kicad_projects"
+required-features = ["kicad"]
+
+[[test]]
+name = "pictures"
+required-features = ["raster"]
+
+[[test]]
+name = "step"
+required-features = ["step"]
+
+[lints]
+workspace = true

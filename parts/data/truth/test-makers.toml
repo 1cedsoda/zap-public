@@ -1,0 +1,2 @@
+# Makers that occur in `test` only, drawn by hash (`zs-eval gather sort`) before a document of theirs was opened.
+makers = ["all-sensors", "amphenol", "bulgin", "calex", "comchip", "ctmicro", "dcc", "e-switch", "eris", "feasycom", "fibocom", "fitipower", "fourucon", "gmt", "gowin", "ic-haus", "itelcond", "kingstate", "lowpowersemi", "micrometals", "moko", "mtronpti", "nichicon", "orient-opto", "posifa", "prisemi", "ptr", "sino-micro", "stocko", "swissbit"]

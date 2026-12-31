@@ -1,0 +1,35 @@
+[package]
+name = "zs-engine"
+description = "The composition: connections, pipelines and rules over the store, and the read models every surface (CLI, MCP, web) uses."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+zs-alternates.workspace = true
+zs-bom.workspace = true
+zs-check.workspace = true
+zs-connect.workspace = true
+zs-derive.workspace = true
+zs-extract.workspace = true
+zs-gen.workspace = true
+zs-identity.workspace = true
+zs-ir.workspace = true
+zs-model.workspace = true
+zs-overlap.workspace = true
+zs-schema.workspace = true
+zs-store.workspace = true
+zs-supply.workspace = true
+zs-target.workspace = true
+zs-terms.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

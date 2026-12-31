@@ -1,0 +1,5 @@
+# The context a plain `zap build` uses; the settings of making the board are in `src/contexts.zap`.
+default_context = "Folded"
+
+[package]
+name = "hdi-flex"

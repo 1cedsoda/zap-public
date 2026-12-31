@@ -1,0 +1,13 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "route"
+version = 2
+
+[[pinned]]
+used_by = ["OnBench:fixture", "Tester"]
+inputs = "ff324857319d4da0bb22b9dd792d9bcc"
+
+[pinned.items]
+"header.pin[0] -> needle[0].p" = { asked = "b0efbb23d5b504d2", result = ["L1: 0.25 25.7,-12.6 46.2,7.9 46.2,33"] }
+"header.pin[1] -> needle[1].p" = { asked = "c2257a6266031b4c", result = ["L1: 0.25 28.2,-12.6 47,6.2 47,29.5 50,32.5 50,33.5 50.8,34.3 52.5,34.3 53.8,33"] }
+"header.pin[2] -> needle[2].p" = { asked = "260d4b87fc251d65", result = ["L1: 0.25 30.8,-12.6 48.2,4.8 48.2,26.3 47.5,27 47.5,29.2 51.3,33"] }
+"header.pin[3] -> needle[3].p" = { asked = "f7077c93a6f303c7", result = ["L1: 0.25 33.3,-12.6 49.2,3.3 49.2,27.1", "L2: 0.25 49.2,27.1 48.7,27.6 48.7,33"] }

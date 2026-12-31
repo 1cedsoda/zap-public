@@ -1,0 +1,46 @@
+[package]
+name = "zap-control"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+description = "Hosted sessions: starts an editor server per session in a sandbox or a child process, and the gateway in front of them."
+
+[lib]
+doctest = false
+
+[[bin]]
+name = "zap-control"
+path = "src/main.rs"
+
+[dependencies]
+zap-base.workspace = true
+zap-protocol.workspace = true
+inception.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+clap = { version = "4.6.10", features = ["derive", "env"] }
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio", "json", "query", "form"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "net", "sync", "macros", "signal", "process", "time", "io-util", "fs"] }
+# Bodies that are passed on as they come.
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+# Upgraded connections (WebSocket) of the gateway's own server; the crate axum is built on.
+hyper = { version = "1", features = ["server", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+# Requests to editors, also over TLS for sandboxes elsewhere; the version `e2b-rs` uses.
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "stream", "rustls"] }
+getrandom = "0.4.4"
+# The session database.
+rusqlite = { version = "0.43.0", features = ["bundled", "fallible_uint"] }
+# The sandboxes. The product owner's own SDK, on the branch with the template builder.
+e2b-rs = { git = "https://github.com/traumventures/e2b-rs", rev = "c5ab90b" }
+
+[target.'cfg(unix)'.dependencies]
+# Ends an editor with everything it started.
+rustix = { version = "1.1", features = ["fs", "process"] }
+
+[dev-dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["ws"] }
+
+[lints]
+workspace = true

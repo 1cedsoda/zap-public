@@ -1,0 +1,11 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 46fdf4402ac81249c4fbfbc83d116ff8f585455b6e5a0a46fff9b3c02676e78d # shrinks to steps = [((0, 1, 1), (false, false, 2), [(13, 7, true), (3, 18, true), (28, 11, false)])]
+cc c88c641c0404e05d811705ccc4f9951d97ad4c0a87ec2f97fd73aaf4696be9ee # shrinks to steps = [((1, 1, 1), (false, false, 0), [(2, 7, true), (17, 18, false)])]
+cc a36937b6a10e9300b8f957307b18d5c98c1a5176964bd956e21eb20ae653763b # shrinks to steps = [((0, 1, 1), (false, false, 2), [(25, 10, true), (34, 8, true), (38, 19, false)])]
+cc 2c0827a2be87dfd8020cb648a31beb2611315e6cba2a76b177f9805e7b5bda82 # shrinks to steps = [((0, 1, 4), (false, false, 2), [(12, 5, true), (3, 3, true), (5, 0, false)])]
+cc 0e0c8b00423b046b8eee57e381d2cde060c201075920339195035c8e5bbcf847 # shrinks to steps = [((2, 36, 14), (false, false, 0), []), ((0, 1, 1), (false, false, 2), [(0, 5, true), (34, 13, false)])]

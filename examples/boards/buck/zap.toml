@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "buck"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

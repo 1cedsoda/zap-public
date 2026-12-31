@@ -1,0 +1,4 @@
+*
+!templates/zap-editor/Dockerfile
+!deploy/bin/zap
+!deploy/bin/zap-control

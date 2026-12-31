@@ -1,0 +1,17 @@
+# Open findings of the boards: board, step, code, count.
+analog-in check assembly.break_line 2
+analog-in drc assembly.break_line 2
+audio-amp check assembly.tombstone 1
+audio-amp drc assembly.tombstone 1
+buck check assembly.tombstone 4
+buck drc assembly.tombstone 4
+li-charger check assembly.tombstone 2
+li-charger drc assembly.tombstone 2
+motor-driver check assembly.tombstone 1
+motor-driver drc assembly.tombstone 1
+radio-node check assembly.spacing 1
+radio-node drc assembly.spacing 1
+usb-uart check assembly.edge 1
+usb-uart drc assembly.edge 1
+wifi-sensor check assembly.spacing 1
+wifi-sensor drc assembly.spacing 1

@@ -1,0 +1,56 @@
+# Yageo RC_L, general-purpose thick-film chip resistors (datasheet RC_L V.14, 2025-11-14: sizes, power, voltage, TCR, value
+# ranges): standard power (code 07) and maximum working voltage per size, TCR ±100 ppm/K at 1 % and ±200 ppm/K at 5 % (0201 at
+# 1 %: ±200), 1 % from 10 Ω and 5 % from 1 Ω to 10 MΩ (inside the datasheet's ranges, which reach lower at 1 % and higher at
+# 5 %).
+format = 1
+kind = "resistor"
+manufacturer = "Yageo"
+series = "RC"
+datasheet = "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+source = "datasheet"
+# Series, size, tolerance letter, `R` (paper tape), `-07` (7-inch reel), value, `L`: `RC0402FR-0710KL`.
+number = "RC{size}{grade}R-07{value}L"
+value_code = "letter"
+
+[[size]]
+size = "I0201"
+power = "50m"
+v_max = "25"
+min_tcr_ppm = "200"
+
+[[size]]
+size = "I0402"
+power = "62.5m"
+v_max = "50"
+
+[[size]]
+size = "I0603"
+power = "100m"
+v_max = "75"
+
+[[size]]
+size = "I0805"
+power = "125m"
+v_max = "150"
+
+[[size]]
+size = "I1206"
+power = "250m"
+v_max = "200"
+
+[[grade]]
+code = "F"
+tolerance = "0.01"
+series = ["E24", "E96"]
+tcr_ppm = "100"
+min = "10"
+max = "10M"
+
+[[grade]]
+code = "J"
+tolerance = "0.05"
+series = ["E24"]
+tcr_ppm = "200"
+min = "1"
+max = "10M"
+jumper = true

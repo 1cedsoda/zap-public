@@ -1,0 +1,4 @@
+f.load: f.load, r.a
+gnd: led.cathode
+led.anode: led.anode, r.b
+vin: f.line

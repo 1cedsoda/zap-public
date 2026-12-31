@@ -1,0 +1,45 @@
+{
+  "ProductPricings": [
+    {
+      "ManufacturerProductNumber": "ZX100-3.3",
+      "Manufacturer": { "Id": 1, "Name": "Acme Semi" },
+      "Description": { "ProductDescription": "IC REG LINEAR 3.3V", "DetailedDescription": null },
+      "QuantityAvailable": 9100,
+      "ProductUrl": "https://www.digikey.com/en/products/detail/acme/ZX100-3-3/1",
+      "IsDiscontinued": false, "IsObsolete": false, "IsEndOfLife": false,
+      "ManufacturerLeadWeeks": "12",
+      "ProductVariations": [
+        {
+          "DigiKeyProductNumber": "1-ZX100-3.3TR-ND",
+          "QuantityAvailableforPackageType": 9000,
+          "MinimumOrderQuantity": 3000,
+          "MaxQuantityForDistribution": 0,
+          "PackageType": { "Id": 1, "Name": "Tape & Reel (TR)" },
+          "MarketPlace": false,
+          "StandardPricing": [ { "BreakQuantity": 3000, "UnitPrice": 0.1, "TotalPrice": 300.0 } ],
+          "MyPricing": []
+        },
+        {
+          "DigiKeyProductNumber": "1-ZX100-3.3CT-ND",
+          "QuantityAvailableforPackageType": 9100,
+          "MinimumOrderQuantity": 1,
+          "MaxQuantityForDistribution": 0,
+          "PackageType": { "Id": 2, "Name": "Cut Tape (CT)" },
+          "MarketPlace": false,
+          "StandardPricing": [
+            { "BreakQuantity": 1, "UnitPrice": 0.5, "TotalPrice": 0.5 },
+            { "BreakQuantity": 100, "UnitPrice": 0.2, "TotalPrice": 20.0 }
+          ],
+          "MyPricing": null
+        }
+      ]
+    },
+    {
+      "ManufacturerProductNumber": "ZX100-3.3-EVAL",
+      "Manufacturer": { "Id": 1, "Name": "Acme Semi" },
+      "ProductVariations": []
+    }
+  ],
+  "ProductsCount": 2,
+  "SettingsUsed": { "SearchLocale": { "Site": "DE", "Language": "en", "Currency": "EUR" } }
+}

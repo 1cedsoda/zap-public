@@ -1,0 +1,4 @@
+c.a: c.a, r2.b, t.p
+gnd: c.b
+mid: r1.b, r2.a
+vin: r1.a

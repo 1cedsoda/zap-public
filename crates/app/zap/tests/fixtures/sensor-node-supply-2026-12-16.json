@@ -1,0 +1,1403 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "sources": [
+    "invented"
+  ],
+  "parts": {
+    "ABM8-12.000MHZ-B2-T": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C596894",
+        "manufacturer": "Abracon LLC",
+        "mpn": "ABM8-12.000MHZ-B2-T",
+        "stock": 30000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.2000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.1600"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.1200"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SMD3225-4P",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "AP2112K-3.3TRG1": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C23380830",
+        "manufacturer": "TECH PUBLIC",
+        "mpn": "AP2112K-3.3TRG1",
+        "stock": 80000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.8000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.6400"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.4800"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-5",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C51118",
+        "manufacturer": "Diodes Incorporated",
+        "mpn": "AP2112K-3.3TRG1",
+        "stock": 80000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "1.0000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.8000"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.6000"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-25-5",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "GRM1555C1H270J*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C19403956",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM1555C1H270JZ01J",
+        "stock": 30000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0035"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0028"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0021"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C3892269",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM1555C1H270JA01J",
+        "stock": 40000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0025"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0015"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C76961",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM1555C1H270JA01D",
+        "stock": 40000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C9900013021",
+        "manufacturer": "JLCPCB Assembly",
+        "mpn": "GRM1555C1H270JA01J",
+        "stock": 40000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.1500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.1200"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0900"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "C0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM155R60J105K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C15684",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R60J105KE19D",
+        "stock": 60000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM155R61A105K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C389008",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R61A105KE01D",
+        "stock": 50000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C76998",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R61A105KE01D",
+        "stock": 50000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.1250"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.1000"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0750"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "C0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C76999",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R61A105KE15D",
+        "stock": 50000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0030"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0024"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0018"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C9900094903",
+        "manufacturer": "JLCPCB Assembly",
+        "mpn": "GRM155R61A105KE15D",
+        "stock": 50000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.1750"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.1400"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.1050"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "C0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM155R61C105K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C77006",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R61C105KA12D",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM155R71C104K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C71629",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R71C104KA88D",
+        "stock": 60000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM155R71E104K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2168305",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R71E104KE14J",
+        "stock": 40000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0025"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0015"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C77014",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM155R71E104KE14D",
+        "stock": 30000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM21?R71C105K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C77079",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM21BR71C105KA01L",
+        "stock": 80000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0100"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0080"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0060"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0805",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM21?R71E105K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C77080",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM21BR71E105KA99L",
+        "stock": 80000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0100"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0080"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0060"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0805",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "GRM21?R71H105K*": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C77083",
+        "manufacturer": "Murata Electronics",
+        "mpn": "GRM21BR71H105KA12L",
+        "stock": 60000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0100"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0080"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0060"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0805",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "LTST-C191KGKT": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C125098",
+        "manufacturer": "Lite-On",
+        "mpn": "LTST-C191KGKT",
+        "stock": 30000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0400"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0300"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0603",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "RC0402FR-074K53L": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C276271",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402FR-074K53L",
+        "stock": 80000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0402FR-074K64L": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C309548",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402FR-074K64L",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0402FR-075K1L": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C105872",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402FR-075K1L",
+        "stock": 20000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0402JR-07150RL": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C137918",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402JR-07150RL",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0402JR-07160RL": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C477621",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402JR-07160RL",
+        "stock": 30000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0402JR-07180RL": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C137913",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402JR-07180RL",
+        "stock": 70000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0402JR-074K7L": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C105870",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0402JR-074K7L",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0008"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0006"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C9900299830",
+        "manufacturer": "JLCPCB Assembly",
+        "mpn": "RC0402JR-074K7L",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0013"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0010"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0008"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0402",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RC0603FR-071KL": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C22548",
+        "manufacturer": "YAGEO",
+        "mpn": "RC0603FR-071KL",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.0020"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0016"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0012"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "0603",
+        "attributes": {
+          "jlcpcb.library": "basic"
+        }
+      }
+    ],
+    "RP2040": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2040",
+        "manufacturer": "Raspberry Pi",
+        "mpn": "RP2040",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.4000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.3200"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.2400"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "LQFN-56(7x7)",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2761095",
+        "manufacturer": "Raspberry Pi",
+        "mpn": "RP2040",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.5000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.4000"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.3000"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "QFN-56",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2961140",
+        "manufacturer": "Raspberry Pi",
+        "mpn": "RP2040",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.6000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.4800"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.3600"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "QFN-56-EP(7x7)",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "TMP1075DR": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2878381",
+        "manufacturer": "Texas Instruments",
+        "mpn": "TMP1075DR",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.1000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.0800"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.0600"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOIC-8",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "USB4105-GF-A": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C3020560",
+        "manufacturer": "Global Connector Technology",
+        "mpn": "USB4105-GF-A",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.2000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.1600"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.1200"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SMD",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "USBLC6-2SC6": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C21713975",
+        "manufacturer": "GOODWORK",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.2000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.1600"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.1200"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C22390014",
+        "manufacturer": "DOWO",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.2500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.2000"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.1500"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6L",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2687116",
+        "manufacturer": "UMW(Youtai Semiconductor Co., Ltd.)",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.3000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.2400"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.1800"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2827654",
+        "manufacturer": "TECH PUBLIC",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.3500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.2800"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.2100"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C323793",
+        "manufacturer": "Yenji Elec",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.4000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.3200"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.2400"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C47147619",
+        "manufacturer": "KUU",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.4500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.3600"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.2700"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6L",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C48971164",
+        "manufacturer": "Slkor(SLKORMICRO Elec.)",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.5000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.4000"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.3000"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6L",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C5250994",
+        "manufacturer": "TWGMC",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.5500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.4400"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.3300"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C5261088",
+        "manufacturer": "HXY MOSFET",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.6000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.4800"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.3600"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6L",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C7519",
+        "manufacturer": "STMicroelectronics",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.6500"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.5200"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.3900"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6L",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C9900186896",
+        "manufacturer": "JLCPCB Assembly",
+        "mpn": "USBLC6-2SC6",
+        "stock": 10000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.7000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.5600"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.4200"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOT-23-6",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ],
+    "W25Q16JVSNIQ": [
+      {
+        "distributor": "JLCPCB",
+        "sku": "C115407",
+        "manufacturer": "Winbond Elec",
+        "mpn": "W25Q16JVSNIQ",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "0.8000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.6400"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.4800"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOIC-8",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C2456211",
+        "manufacturer": "Winbond Elec",
+        "mpn": "W25Q16JVSNIQ",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "1.0000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.8000"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.6000"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOIC-8",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      },
+      {
+        "distributor": "JLCPCB",
+        "sku": "C52207884",
+        "manufacturer": "Winbond Elec",
+        "mpn": "W25Q16JVSNIQ",
+        "stock": 90000,
+        "moq": 1,
+        "currency": "USD",
+        "price_breaks": [
+          {
+            "quantity": 1,
+            "unit_price": "1.2000"
+          },
+          {
+            "quantity": 100,
+            "unit_price": "0.9600"
+          },
+          {
+            "quantity": 1000,
+            "unit_price": "0.7200"
+          }
+        ],
+        "lifecycle": "unknown",
+        "package": "SOIC-8",
+        "attributes": {
+          "jlcpcb.library": "extended"
+        }
+      }
+    ]
+  }
+}

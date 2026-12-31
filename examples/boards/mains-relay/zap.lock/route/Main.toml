@@ -1,0 +1,31 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "route"
+version = 2
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "cc78ea83dbf483d8bc02eb1d2575136e"
+
+[pinned.items]
+"c_bulk.pos -> supply.vout" = { asked = "775a8b8461dc7f0a", result = ["L1: 0.8 65.6,40 59.9,34.3 57.7,34.3"] }
+"d.anode -> led.cathode" = { asked = "b891c1f59a69472c", result = ["L1: 0.8 60,16.6 60.9,17.5 63,17.5 64.5,16 65.3,16"] }
+"d.anode -> relay.coil_b" = { asked = "f435f9ccdc2d3258", result = ["L1: 0.8 60,16.6 59.5,16.1 58,16.1", "L2: 0.8 58,16.1 58,14.4 52.6,9 48,9"] }
+"d.cathode -> r_led.a" = { asked = "117b0ff6de0c0d47", result = ["L1: 0.8 60,13.4 59.2,13.4 56.8,15.8 56.8,16.4 60.4,20 65.2,20"] }
+"d.cathode -> relay.coil_a" = { asked = "c6b4a330f3205df8", result = ["L1: 0.8 60,13.4 58.8,13.4 55.2,17 55.2,18.4 52.6,21 48,21"] }
+"fuse.a -> j_mains.pin[0]" = { asked = "75877265c6c5a19e", result = ["L1: 2.5 15.5,49 7,40.5 6,40.5"] }
+"fuse.b -> supply.l" = { asked = "ca4c5ad0100a3da9", result = ["L1: 1 20.5,49 25,44.5 28.3,44.5"] }
+"j_load.pin[0] -> relay.no" = { asked = "e8fc5f69e49a2e76", result = ["L1: 2.5 6,18.5 8.5,21 35.8,21"] }
+"j_load.pin[1] -> j_mains.pin[1]" = { asked = "b03baa545c926ee9", result = ["L2: 2.5 6,13.5 8.8,13.5 11.1,15.8 11.1,30.4 6,35.5"] }
+"j_logic.pin[0] -> r_led.a" = { asked = "e357ac416c75aa80", result = ["L1: 0.8 81,28.5 73.7,28.5 65.2,20"] }
+"j_logic.pin[1] -> r_gate.a" = { asked = "37400cff0a276ccd", result = ["L1: 0.3 81,26 70.2,15.2 70.2,11"] }
+"j_mains.pin[1] -> surge.b" = { asked = "3def5c12a0822e28", result = ["L1: 2.5 6,35.5 15.7,35.5 18,37.8"] }
+"join c_bulk.neg -> supply.gnd" = { asked = "92eee9db1c741fb3", result = ["L1: 0.3 70.4,40 60.7,49.7 57.7,49.7"] }
+"led.anode -> r_led.b" = { asked = "31ba3d6dea09535a", result = ["L1: 0.3 66.8,16 66.8,20"] }
+"led.cathode -> q.drain" = { asked = "855cfceff834966e", result = ["L1: 0.8 65.3,16 65.3,11.3 67.2,9.4 67.2,9"] }
+"q.gate -> r_off.a" = { asked = "c52803c239e4b5f4", result = ["L1: 0.3 64.8,10 64.8,9.9 67.7,7 70.2,7"] }
+"r_gate.b -> r_off.a" = { asked = "9be3c9825d879e98", result = ["L1: 0.3 71.8,11 70.2,9.4 70.2,7"] }
+"r_led.a -> supply.vout" = { asked = "36a45b7b3023df05", result = ["L1: 0.8 65.2,20 57.7,27.5 57.7,34.3"] }
+"supply.l -> surge.a" = { asked = "e74eae592e70e163", result = ["L1: 1 28.3,44.5 29.4,44.5 32.6,41.3 32.6,37.6 25.3,30.3 18,30.3"] }
+"supply.n -> surge.b" = { asked = "34a109da736ea6e8", result = ["L1: 2.5 28.3,39.5 26.6,37.8 26.6,37.7 18.1,37.7 18,37.8"] }
+"to_contact: fuse.a -> turn" = { asked = "c4ba6a82641b2165", result = ["L2: 2.5 15.5,49 15.5,47.2 23.4,39.3 23.4,21.6 30,15"] }
+"to_contact: turn -> relay.com" = { asked = "51fb85bdfecb50e9", result = ["L2: 2.5 30,15 50,15"] }

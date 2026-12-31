@@ -1,0 +1,13 @@
+k1#core[0]: x1.t[0].outer - m1.l, 2.5mm2, 12000mm
+k1#core[1]: x1.t[1].outer - m1.n, 2.5mm2, 12000mm
+k1#core[2]: x_pe.outer - m1.pe, 2.5mm2, 12000mm
+k2#core[0]: x1.t[2].outer - h1.plus, 0.75mm2, 4000 .. 5000mm
+k2#core[1]: x1.t[3].outer - h1.minus, 0.75mm2, 4000 .. 5000mm
+k2#core[2]: nc - nc, 0.75mm2, 4000 .. 5000mm
+w_l1#core: l - q1.line[0], 6mm2, 300mm, Brown
+w_l2#core: l - q2.line[0], 6mm2, 320mm, Brown
+w_minus#core: psu.minus - x1.t[3].inner, 0.75mm2, 350mm, Blue
+w_motor#core: q1.load[0] - x1.t[0].inner, 2.5mm2, 400mm, Brown
+w_n#core: n + psu.n - x1.t[1].inner, 2.5mm2, 400mm, Blue
+w_plus#core: psu.plus - x1.t[2].inner, 0.75mm2, 350mm, Red
+w_psu#core: q2.load[0] - psu.l, 1mm2, 250mm, Brown

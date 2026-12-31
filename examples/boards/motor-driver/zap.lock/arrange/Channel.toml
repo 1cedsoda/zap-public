@@ -1,0 +1,25 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series:ch[0]"]
+inputs = "21bc70deb12bf47335e52eb73719146d"
+
+[pinned.items]
+"ch[0].c_bulk" = { asked = "6ad6919368178948", result = { at = "71.12mm, -58.42mm", axis = "upright", pins = ["pos", "neg"] } }
+"ch[0].c_vm" = { asked = "f90dd9fbe78be5d7", result = { at = "40.64mm, -58.42mm", axis = "upright", pins = ["a", "b"] } }
+"ch[0].j_motor" = { asked = "f1267ed98e907333", result = { at = "119.38mm, -15.24mm", mirror = true } }
+"ch[0].r_ilim" = { asked = "f9c9cc9c6b21afc0", result = { at = "10.16mm, -25.4mm", axis = "upright", pins = ["a", "b"] } }
+"ch[0].u" = { asked = "21a11e8b12557cfd", result = { at = "53.34mm, -15.24mm" } }
+
+[[pinned]]
+used_by = ["Series:ch[1]"]
+inputs = "4481d208645a1119ce621b47ebd58bb9"
+
+[pinned.items]
+"ch[1].c_bulk" = { asked = "c12738f3d098e40d", result = { at = "71.12mm, -58.42mm", axis = "upright", pins = ["pos", "neg"] } }
+"ch[1].c_vm" = { asked = "aa1d504d26e8dfd8", result = { at = "40.64mm, -58.42mm", axis = "upright", pins = ["a", "b"] } }
+"ch[1].j_motor" = { asked = "f1267ed98e907333", result = { at = "119.38mm, -15.24mm", mirror = true } }
+"ch[1].r_ilim" = { asked = "6cddca239440f497", result = { at = "10.16mm, -25.4mm", axis = "upright", pins = ["a", "b"] } }
+"ch[1].u" = { asked = "21a11e8b12557cfd", result = { at = "53.34mm, -15.24mm" } }

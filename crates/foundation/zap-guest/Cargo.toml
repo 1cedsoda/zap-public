@@ -1,0 +1,17 @@
+[package]
+name = "zap-guest"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license = "Apache-2.0"
+
+[lib]
+doctest = false
+
+# What the author of a WebAssembly module depends on (spec section 6.7), and nothing else: the values and their
+# encoding are those of the host.
+[dependencies]
+zap-base.workspace = true
+
+[lints]
+workspace = true

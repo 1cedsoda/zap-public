@@ -1,0 +1,70 @@
+# FOJAN FRL, thick-film chip resistors below 1 Ω for sensing current, at 1 % (FOJAN's resistor catalog, FRL series, pages 17 to
+# 20: "parts number explanation", "electrical characteristics"). 0402 begins at 100 mΩ. The larger sizes are made from 10 mΩ,
+# but the catalog gives a temperature coefficient only from 20 mΩ. Below 100 mΩ the number has room for two digits, which E24
+# needs. No working voltage is stated.
+format = 1
+kind = "resistor"
+manufacturer = "FOJAN"
+series = "FRL"
+datasheet = "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRL1206FR270TS_C2934293.pdf"
+source = "datasheet"
+# Series, size, tolerance letter, `R` and the thousandths of an ohm, 7-inch reel, tin: `FRL1206FR270TS` is 270 mΩ.
+number = "FRL{size}{grade}R{value}TS"
+value_code = "thousandths"
+
+[[size]]
+size = "I0402"
+power = "62.5m"
+min = "100m"
+
+[[size]]
+size = "I0603"
+power = "100m"
+
+[[size]]
+size = "I0805"
+power = "125m"
+
+[[size]]
+size = "I1206"
+power = "250m"
+
+[[grade]]
+code = "F"
+tolerance = "0.01"
+series = ["E24"]
+tcr_ppm = "1200"
+min = "20m"
+max = "60m"
+
+[[grade]]
+code = "F"
+tolerance = "0.01"
+series = ["E24"]
+tcr_ppm = "600"
+min = "61m"
+max = "99m"
+
+[[grade]]
+code = "F"
+tolerance = "0.01"
+series = ["E24", "E96"]
+tcr_ppm = "600"
+min = "100m"
+max = "200m"
+
+[[grade]]
+code = "F"
+tolerance = "0.01"
+series = ["E24", "E96"]
+tcr_ppm = "300"
+min = "201m"
+max = "500m"
+
+[[grade]]
+code = "F"
+tolerance = "0.01"
+series = ["E24", "E96"]
+tcr_ppm = "200"
+min = "501m"
+max = "999m"

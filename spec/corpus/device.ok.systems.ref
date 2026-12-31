@@ -1,0 +1,4 @@
+at_main.plug.pin[0], at_main.socket.pin[0], at_sensor.plug.pin[0], at_sensor.socket.pin[0]
+at_main.plug.pin[1], at_main.socket.pin[1], at_sensor.plug.pin[1], at_sensor.socket.pin[1]
+at_main.plug.pin[2], at_main.socket.pin[2], at_sensor.plug.pin[2], at_sensor.socket.pin[2]
+at_main.plug.pin[3], at_main.socket.pin[3], at_sensor.plug.pin[3], at_sensor.socket.pin[3]

@@ -1,0 +1,224 @@
+# Functions inside a chip or module. Each sits on a unit, so a part can have several.
+
+[regulator]
+title = "Voltage regulator"
+level = ["unit"]
+roles.input = { level = "terminal", min = 1, types = ["power_input", "input"] }
+roles.output = { level = "terminal", min = 1, not = ["not_connected"] }
+roles.ground = { level = "terminal", min = 0 }
+roles.enable = { level = "terminal", min = 0 }
+roles.feedback = { level = "terminal", min = 0 }
+params.input_voltage = { quantity = "voltage", property = "supply_voltage", ask = ["abs_max:max", "recommended:min,max"], from = "input", to = "ground", words = ["input voltage"] }
+params.output_voltage = { quantity = "voltage", property = "output_voltage", ask = ["nominal:nominal,tolerance", "recommended:min,max"], from = "output", to = "ground", words = ["output voltage"] }
+params.output_current = { quantity = "current", property = "output_current", condition = "load_current", ask = ["recommended:max"], from = "output", words = ["output current"] }
+params.quiescent_current = { quantity = "current", property = "supply_current", ask = ["typical:typ", "guaranteed:max"], words = [] }
+
+[linear_regulator]
+title = "Linear regulator"
+level = ["unit"]
+is_a = ["regulator"]
+excludes = ["switching_regulator"]
+params.dropout = { quantity = "voltage", property = "dropout_voltage", ask = ["typical:typ", "guaranteed:max"], from = "input", to = "output", conditions = ["output_current"], words = ["dropout voltage"] }
+params.noise = { quantity = "voltage", words = ["output noise voltage"] }
+params.ripple_rejection = { quantity = "level", conditions = ["frequency"], from = "input", to = "output", words = ["power supply rejection ratio"] }
+
+[switching_regulator]
+title = "Switching regulator"
+level = ["unit"]
+is_a = ["regulator"]
+excludes = ["linear_regulator"]
+roles.switch_node = { level = "terminal", min = 0 }
+params.switching_frequency = { quantity = "frequency", property = "switching_frequency", ask = ["typical:typ"], words = ["switching frequency"] }
+params.efficiency = { quantity = "ratio", ask = ["typical:typ"], words = ["efficiency"] }
+params.topology = { quantity = "word", ask = ["by_design:words"], words = ["converter topology"] }
+
+[charger]
+title = "Battery charger"
+level = ["unit"]
+roles.input = { level = "terminal", min = 1 }
+roles.battery = { level = "terminal", min = 1 }
+params.charge_current = { quantity = "current", property = "charge_current", ask = ["recommended:max"], from = "battery", words = ["charging current", "charge current"] }
+params.charge_voltage = { quantity = "voltage", ask = ["nominal:nominal"], from = "battery", words = ["charging voltage"] }
+
+[amplifier]
+title = "Amplifier"
+level = ["unit"]
+roles.input_positive = { level = "terminal", min = 1 }
+roles.input_negative = { level = "terminal", min = 0 }
+roles.output = { level = "terminal", min = 1, not = ["not_connected"] }
+params.gain_bandwidth = { quantity = "frequency", ask = ["typical:typ"], words = ["gain bandwidth product"] }
+params.gain = { quantity = "level", from = "input_positive", to = "output", words = ["amplifier gain"] }
+params.slew_rate = { quantity = "slew_rate", ask = ["typical:typ"], words = ["slew rate"] }
+params.offset_voltage = { quantity = "voltage", ask = ["guaranteed:max", "typical:typ"], from = "input_positive", to = "input_negative", words = ["input offset voltage"] }
+params.output_current = { quantity = "current", property = "output_current", ask = ["recommended:max"], from = "output", words = [] }
+
+[comparator]
+title = "Comparator"
+level = ["unit"]
+roles.input_positive = { level = "terminal", min = 1 }
+roles.input_negative = { level = "terminal", min = 0 }
+roles.output = { level = "terminal", min = 1, not = ["not_connected"] }
+params.offset_voltage = { quantity = "voltage", ask = ["guaranteed:max"], from = "input_positive", to = "input_negative", words = [] }
+params.delay = { quantity = "time", ask = ["typical:typ"], from = "input_positive", to = "output", words = [] }
+
+[voltage_reference]
+title = "Voltage reference"
+level = ["unit"]
+roles.output = { level = "terminal", min = 1 }
+roles.ground = { level = "terminal", min = 0 }
+params.output_voltage = { quantity = "voltage", property = "output_voltage", ask = ["nominal:nominal,tolerance"], from = "output", to = "ground", words = ["reference voltage"] }
+params.temperature_coefficient = { quantity = "temperature_coefficient", property = "temperature_coefficient", ask = ["guaranteed:max"], words = ["temperature drift"] }
+
+[data_converter]
+title = "Converter between analogue and digital"
+level = ["unit"]
+roles.analog = { level = "terminal", min = 1 }
+roles.reference = { level = "terminal", min = 0 }
+roles.digital = { level = "terminal", min = 0 }
+params.resolution = { quantity = "information", ask = ["by_design:nominal"], words = ["converter resolution"] }
+params.sample_rate = { quantity = "frequency", ask = ["recommended:max"], words = ["sampling rate"] }
+params.channels = { quantity = "count", ask = ["by_design:nominal"], words = ["number of channels"] }
+params.nonlinearity = { quantity = "number", words = ["linearity error"] }
+
+[adc]
+title = "Analogue to digital converter"
+level = ["unit"]
+is_a = ["data_converter"]
+
+[dac]
+title = "Digital to analogue converter"
+level = ["unit"]
+is_a = ["data_converter"]
+
+[logic_function]
+title = "Logic function"
+level = ["unit"]
+roles.input = { level = "terminal", min = 1 }
+roles.output = { level = "terminal", min = 1, not = ["not_connected"] }
+roles.control = { level = "terminal", min = 0 }
+params.function = { quantity = "word", ask = ["by_design:words"], words = ["logic function"] }
+params.delay = { quantity = "time", ask = ["guaranteed:max"], from = "input", to = "output", conditions = ["supply.voltage"], words = ["propagation delay"] }
+params.output_current = { quantity = "current", property = "output_current", ask = ["recommended:max"], from = "output", words = [] }
+
+[driver]
+title = "Driver of a load"
+level = ["unit"]
+roles.input = { level = "terminal", min = 0 }
+roles.output = { level = "terminal", min = 1, not = ["not_connected"] }
+roles.sense = { level = "terminal", min = 0 }
+params.output_current = { quantity = "current", property = "output_current", ask = ["recommended:max", "abs_max:max"], from = "output", words = ["output current"] }
+params.output_voltage = { quantity = "voltage", ask = ["abs_max:max"], from = "output", words = ["output voltage"] }
+params.load = { quantity = "word", ask = ["by_design:words"], words = ["type of load"] }
+params.output_power = { quantity = "power", words = ["output power"] }
+
+[analog_switch]
+title = "Analogue switch or multiplexer"
+level = ["unit"]
+roles.common = { level = "terminal", min = 1 }
+roles.throw = { level = "terminal", min = 1 }
+roles.control = { level = "terminal", min = 0 }
+params.on_resistance = { quantity = "resistance", property = "on_resistance", ask = ["typical:typ", "guaranteed:max"], from = "common", to = "throw", words = [] }
+params.bandwidth = { quantity = "frequency", words = ["switch bandwidth"] }
+
+[bus_interface]
+title = "Bus or signal interface"
+level = ["unit", "part"]
+roles.bus = { level = "terminal", min = 0 }
+roles.logic = { level = "terminal", min = 0 }
+roles.clock = { level = "terminal", min = 0 }
+roles.data = { level = "terminal", min = 0 }
+roles.select = { level = "terminal", min = 0 }
+params.protocol = { quantity = "word", ask = ["by_design:words"], words = ["communication bus", "type of interface", "communication interface", "standard for interfaces", "fieldbus protocol", "type of interface safety communication"] }
+params.data_rate = { quantity = "data_rate", ask = ["recommended:max"], words = ["data transfer rate", "transmission rate", "data rate"] }
+params.clock_frequency = { quantity = "frequency", property = "clock_frequency", words = [] }
+
+[clock_source]
+title = "Clock or timer"
+level = ["unit"]
+roles.output = { level = "terminal", min = 0, not = ["not_connected"] }
+roles.timing = { level = "terminal", min = 0 }
+params.frequency = { quantity = "frequency", property = "clock_frequency", ask = ["recommended:min,max"], from = "output", words = ["clock frequency", "output frequency"] }
+params.jitter = { quantity = "time", words = ["jitter"] }
+params.accuracy = { quantity = "ratio", words = ["timing accuracy"] }
+
+[memory_array]
+title = "Memory"
+level = ["unit", "part"]
+roles.address = { level = "terminal", min = 0 }
+roles.data = { level = "terminal", min = 0 }
+params.capacity = { quantity = "information", ask = ["nominal:nominal"], words = ["memory capacity", "storage capacity", "memory size"] }
+params.organisation = { quantity = "word", ask = ["by_design:words"], words = ["memory organisation"] }
+params.technology = { quantity = "word", ask = ["by_design:words"], words = ["type of memory", "memory type"] }
+params.access_time = { quantity = "time", words = ["access time"] }
+params.endurance = { quantity = "count", ask = ["guaranteed:min"], words = ["write cycles"] }
+params.retention = { quantity = "time", ask = ["guaranteed:min"], words = ["data retention"] }
+
+[processor]
+title = "Processor"
+level = ["unit", "part"]
+roles.reset = { level = "terminal", min = 0 }
+roles.clock_input = { level = "terminal", min = 0 }
+params.core = { quantity = "designation", ask = ["by_design:words"], words = ["processor type"] }
+params.clock = { quantity = "frequency", property = "clock_frequency", ask = ["recommended:max"], conditions = ["supply.voltage"], words = ["processor frequency"] }
+params.word_length = { quantity = "information", words = ["processor word length"] }
+
+[programmable_logic]
+title = "Programmable logic"
+level = ["unit", "part"]
+params.cells = { quantity = "count", ask = ["nominal:nominal"], words = ["number of logic cells"] }
+params.speed_grade = { quantity = "designation", words = ["speed grade"] }
+
+[digital_io]
+title = "Digital pin"
+level = ["terminal", "group"]
+params.high_input = { quantity = "voltage", inherits = true, ask = ["guaranteed:min"], conditions = ["supply.voltage"], words = [] }
+params.low_input = { quantity = "voltage", inherits = true, ask = ["guaranteed:max"], conditions = ["supply.voltage"], words = [] }
+params.current = { quantity = "current", inherits = true, ask = ["abs_max:max"], words = [] }
+
+[analog_input]
+title = "Analogue pin"
+level = ["terminal"]
+params.channel = { quantity = "word", words = [] }
+
+[alternate_functions]
+title = "Functions a pin can be switched to"
+level = ["terminal"]
+params.functions = { quantity = "word", ask = ["by_design:words"], words = [] }
+
+[sensor_element]
+title = "Sensor"
+level = ["unit", "part"]
+roles.output = { level = "terminal", min = 0 }
+params.measurand = { quantity = "word", ask = ["by_design:words"], words = ["physical measurement principle", "measurement principle", "measured quantity"] }
+params.range = { quantity = "any", ask = ["recommended:min,max"], words = ["measuring range"] }
+params.accuracy = { quantity = "any", ask = ["guaranteed:max", "typical:typ"], words = ["measurement accuracy", "relative repeat accuracy", "linearity deflection"] }
+params.sensitivity = { quantity = "any", ask = ["typical:typ"], words = ["sensitivity"] }
+params.response_time = { quantity = "time", words = ["response time"] }
+
+[distance_sensing]
+title = "Detection of an object at a distance"
+level = ["unit", "part"]
+is_a = ["sensor_element"]
+params.distance = { quantity = "length", ask = ["guaranteed:max"], words = ["switching distance", "operating distance", "transmission range", "adjustable distance", "nominal operating distance", "transmission range of safety field"] }
+params.blind_zone = { quantity = "length", words = ["blind zone"] }
+params.object_size = { quantity = "length", words = ["object size"] }
+params.spot = { quantity = "area", words = ["light dot"] }
+
+[signal_path]
+title = "Audio or video path"
+level = ["unit", "part"]
+roles.input = { level = "terminal", min = 0 }
+roles.output = { level = "terminal", min = 0 }
+params.channels = { quantity = "count", ask = ["by_design:nominal"], words = [] }
+params.signal_to_noise = { quantity = "level", ask = ["typical:typ"], words = ["signal-to-noise ratio"] }
+params.distortion = { quantity = "ratio", ask = ["typical:typ"], words = ["total harmonic distortion"] }
+params.output_power = { quantity = "power", ask = ["typical:typ"], words = [] }
+
+[radio]
+title = "Radio"
+level = ["unit", "part"]
+roles.antenna = { level = "terminal", min = 0 }
+params.band = { quantity = "frequency", ask = ["recommended:min,max"], words = ["radio frequency"] }
+params.output_power = { quantity = "level", ask = ["typical:typ", "guaranteed:max"], words = ["transmission power"] }
+params.sensitivity = { quantity = "level", ask = ["typical:typ"], words = ["receiver sensitivity"] }
+params.protocol = { quantity = "word", ask = ["by_design:words"], words = ["radio protocol"] }

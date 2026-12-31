@@ -1,0 +1,22 @@
+# Chosen by `zap solve`, kept until its inputs change; commit it.
+solver = "arrange"
+version = 1
+
+[[pinned]]
+used_by = ["Series"]
+inputs = "b470659b825ed77b8f43b758c9796e32"
+
+[pinned.from]
+anew = "yes"
+
+[pinned.items]
+"ch[0]" = { asked = "f12d5066abf394ba", result = { at = "132.08mm, -2.54mm", mirror = true, pins = ["vm", "in1", "in2", "gnd"] } }
+"ch[1]" = { asked = "f12d5066abf394ba", result = { at = "132.08mm, -35.56mm", mirror = true, pins = ["vm", "in1", "in2", "gnd"] } }
+"hole[0]" = { asked = "32aff213dbfa8984", result = { at = "-7.62mm, -99.06mm" } }
+"hole[1]" = { asked = "32aff213dbfa8984", result = { at = "30.48mm, -99.06mm" } }
+"hole[2]" = { asked = "32aff213dbfa8984", result = { at = "68.58mm, -99.06mm" } }
+"hole[3]" = { asked = "32aff213dbfa8984", result = { at = "106.68mm, -99.06mm" } }
+"j_logic" = { asked = "fd01801c4926ad15", result = { at = "63.5mm, -22.86mm" } }
+"j_supply" = { asked = "f1267ed98e907333", result = { at = "10.16mm, -2.54mm" } }
+"led" = { asked = "105517e6dea5b542", result = { at = "10.16mm, -58.42mm", axis = "upright", pins = ["anode", "cathode"] } }
+"r_led" = { asked = "9a3f0b2bb645dbde", result = { at = "10.16mm, -35.56mm", axis = "upright", pins = ["a", "b"] } }

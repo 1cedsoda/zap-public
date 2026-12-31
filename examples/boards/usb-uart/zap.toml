@@ -1,0 +1,10 @@
+default_context = "Series"
+
+[package]
+name = "usb-uart"
+
+[style]
+spelling = "keep"
+
+[dependencies]
+shop = { path = "../shop" }

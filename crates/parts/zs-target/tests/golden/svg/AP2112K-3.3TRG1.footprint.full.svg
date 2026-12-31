@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.075 -2.865 6.15 5.59" style="background:#0b1220" role="img" aria-label="Footprint SOT-23-5">
+<title>Footprint SOT-23-5</title>
+<g transform="scale(1,-1)" stroke-linecap="round">
+<line x1="-0.91" y1="1.56" x2="0.91" y2="1.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-0.91" y1="1.51" x2="-0.91" y2="1.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="-0.91" y1="-1.56" x2="-0.91" y2="-1.51" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="0.91" y1="1.56" x2="0.91" y2="1.51" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="0.91" y1="0.39" x2="0.91" y2="-0.39" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="0.91" y1="-1.51" x2="0.91" y2="-1.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<line x1="0.91" y1="-1.56" x2="-0.91" y2="-1.56" stroke="#f1f5f9" stroke-width="0.12"/>
+<polygon points="-1.45,1.51 -1.69,1.84 -1.21,1.84" fill="#f1f5f9" stroke="#f1f5f9" stroke-width="0.12" stroke-linejoin="round"/>
+<polygon points="-0.4,1.45 0.8,1.45 0.8,-1.45 -0.8,-1.45 -0.8,1.05" fill="none" stroke="#60a5fa" stroke-width="0.1" stroke-linejoin="round"/>
+<line x1="-2.05" y1="1.5" x2="-1.05" y2="1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-2.05" y1="-1.5" x2="-2.05" y2="1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-1.05" y1="1.7" x2="1.05" y2="1.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-1.05" y1="1.5" x2="-1.05" y2="1.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-1.05" y1="-1.5" x2="-2.05" y2="-1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="-1.05" y1="-1.7" x2="-1.05" y2="-1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="1.05" y1="1.7" x2="1.05" y2="1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="1.05" y1="1.5" x2="2.05" y2="1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="1.05" y1="0.39" x2="1.05" y2="-0.39" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="1.05" y1="-0.39" x2="2.05" y2="-0.39" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="1.05" y1="-1.5" x2="1.05" y2="-1.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="1.05" y1="-1.7" x2="-1.05" y2="-1.7" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.05" y1="1.5" x2="2.05" y2="0.39" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.05" y1="0.39" x2="1.05" y2="0.39" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.05" y1="-0.39" x2="2.05" y2="-1.5" stroke="#e879f9" stroke-width="0.05"/>
+<line x1="2.05" y1="-1.5" x2="1.05" y2="-1.5" stroke="#e879f9" stroke-width="0.05"/>
+<g transform="translate(-1.1375 0.95) rotate(0)"><rect x="-0.6625" y="-0.3" width="1.325" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-1.1375 0) rotate(0)"><rect x="-0.6625" y="-0.3" width="1.325" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-1.1375 -0.95) rotate(0)"><rect x="-0.6625" y="-0.3" width="1.325" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(1.1375 -0.95) rotate(0)"><rect x="-0.6625" y="-0.3" width="1.325" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(1.1375 0.95) rotate(0)"><rect x="-0.6625" y="-0.3" width="1.325" height="0.6" rx="0.15" fill="#d4a017" fill-opacity="0.9"/></g>
+<g transform="translate(-1.1375 0.95)"><circle r="0.0492" fill="none" stroke="#f472b6" stroke-width="0.0164"/><circle r="0.0123" fill="#f472b6"/></g>
+</g>
+<text x="-1.1375" y="-0.95" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">1</text>
+<text x="-1.1375" y="0" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">2</text>
+<text x="-1.1375" y="0.95" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">3</text>
+<text x="1.1375" y="0.95" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">4</text>
+<text x="1.1375" y="-0.95" font-size="0.3" fill="#e2e8f0" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, monospace">5</text>
+</svg>

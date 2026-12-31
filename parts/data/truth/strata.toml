@@ -1,0 +1,76 @@
+# What `zs-eval truth select` draws. A quota is a least number: documents that already count for an earlier one
+# are taken into account, so the rare strata stand first. The order within a stratum is SHA-256 of
+# "<seed>|<document hash>". After the quotas the set is filled to `total` in the same order.
+#
+# The strata come from a script (library label, text layer, ordering table) and only sort candidates. The target
+# is written by hand from the document (`<set>.toml`), and what the script got wrong goes to `rejected.toml`.
+
+# Paused sources: their terms forbid it.
+exclude_hosts = ["lcsc.com", "jlcpcb.com"]
+
+[set.pilot]
+split = "dev"
+seed = "truth-pilot-1"
+total = 10
+max_pages = 120
+per_manufacturer = 1
+quota = [
+  { name = "more than 64 pins", count = 1, min_terminals = 65 },
+  { name = "module or connector", count = 1, part = ["module_or_connector"] },
+  { name = "pinout only as a picture", count = 1, pins = ["picture", "scan"] },
+  { name = "family in several packages", count = 1, several_packages = true, family = true },
+  { name = "transistor or diode", count = 1, part = ["discrete"] },
+  { name = "no-lead IC", count = 1, part = ["no_lead_ic"] },
+  { name = "passive family", count = 1, part = ["passive"] },
+  { name = "pins in a drawing with text", count = 1, pins = ["drawing"] },
+  { name = "gull-wing IC", count = 2, part = ["gull_wing_ic"] },
+]
+
+# The real set (E3). `test` also needs new documents: the cache holds two Chinese ones, both from a paused source.
+[set.dev]
+split = "dev"
+seed = "truth-1"
+total = 60
+max_pages = 1000
+per_manufacturer = 5
+quota = [
+  { name = "Chinese", count = 6, language = "zh" },
+  { name = "scan", count = 6, pins = ["scan"] },
+  { name = "pinout only as a picture", count = 6, pins = ["picture"] },
+  { name = "passive family", count = 6, part = ["passive"] },
+  { name = "ball grid or more than 64 pins", count = 6, part = ["ball_grid_or_large"] },
+  { name = "module or connector", count = 6, part = ["module_or_connector"] },
+  { name = "transistor or diode", count = 6, part = ["discrete"] },
+  { name = "no-lead IC", count = 6, part = ["no_lead_ic"] },
+  { name = "gull-wing IC", count = 6, part = ["gull_wing_ic"] },
+  { name = "drawing with text", count = 6, pins = ["drawing"] },
+  { name = "table", count = 6, pins = ["table"] },
+  { name = "several packages", count = 6, several_packages = true },
+  { name = "one package", count = 6, several_packages = false },
+  { name = "family", count = 6, family = true },
+  { name = "one part", count = 6, family = false },
+]
+
+[set.test]
+split = "held_out"
+seed = "truth-1"
+total = 140
+max_pages = 1000
+per_manufacturer = 5
+quota = [
+  { name = "Chinese", count = 14, language = "zh" },
+  { name = "scan", count = 14, pins = ["scan"] },
+  { name = "pinout only as a picture", count = 14, pins = ["picture"] },
+  { name = "passive family", count = 14, part = ["passive"] },
+  { name = "ball grid or more than 64 pins", count = 14, part = ["ball_grid_or_large"] },
+  { name = "module or connector", count = 14, part = ["module_or_connector"] },
+  { name = "transistor or diode", count = 14, part = ["discrete"] },
+  { name = "no-lead IC", count = 14, part = ["no_lead_ic"] },
+  { name = "gull-wing IC", count = 14, part = ["gull_wing_ic"] },
+  { name = "drawing with text", count = 14, pins = ["drawing"] },
+  { name = "table", count = 14, pins = ["table"] },
+  { name = "several packages", count = 14, several_packages = true },
+  { name = "one package", count = 14, several_packages = false },
+  { name = "family", count = 14, family = true },
+  { name = "one part", count = 14, family = false },
+]

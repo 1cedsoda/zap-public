@@ -1,0 +1,60 @@
+avcc: c_a.a, l_a.b, mcu.adc_avdd
+bar.data[0]: bar.r[0].a, mcu.gpio16
+bar.data[1]: bar.r[1].a, mcu.gpio17
+bar.data[2]: bar.r[2].a, mcu.gpio18
+bar.data[3]: bar.r[3].a, mcu.gpio19
+bar.led[0].anode: bar.led[0].anode, bar.r[0].b
+bar.led[1].anode: bar.led[1].anode, bar.r[1].b
+bar.led[2].anode: bar.led[2].anode, bar.r[2].b
+bar.led[3].anode: bar.led[3].anode, bar.r[3].b
+boot: flash.cs, mcu.qspi_ss
+bus.scl: mcu.gpio5, r_scl.b, sensor.i2c.scl
+bus.sda: mcu.gpio4, r_sda.b, sensor.i2c.sda
+c_x1.a: c_x1.a, mcu.xin, y1.a
+c_x2.a: c_x2.a, mcu.xout, y1.b
+cc1: j_usb.pin[Cc1], r_cc1.a
+cc2: j_usb.pin[Cc2], r_cc2.a
+flash.clk: flash.clk, mcu.qspi_sclk
+flash.hold: flash.hold, mcu.qspi_sd3
+flash.si: flash.si, mcu.qspi_sd0
+flash.so: flash.so, mcu.qspi_sd1
+flash.wp: flash.wp, mcu.qspi_sd2
+gnd: bar.led[0].cathode, bar.led[1].cathode, bar.led[2].cathode, bar.led[3].cathode, c_a.b, c_bulk.b, c_core.b, c_in.b, c_mcu.b, c_out.b, c_x1.b, c_x2.b, esd.gnd, flash.pwr.gnd, j_uart.pin[0], j_usb.pin[Gnd], j_usb.pin[Shield], ldo.gnd, mcu.pwr.gnd, mcu.testen, r_cc1.b, r_cc2.b, sensor.a0, sensor.a1, sensor.a2, sensor.pwr.gnd, tvs.anode, y1.gnd, z_in.anode
+io: mcu.gpio15
+j_usb.pin[Sbu1]: j_usb.pin[Sbu1]
+j_usb.pin[Sbu2]: j_usb.pin[Sbu2]
+mcu.gpio10: mcu.gpio10
+mcu.gpio11: mcu.gpio11
+mcu.gpio12: mcu.gpio12
+mcu.gpio13: mcu.gpio13
+mcu.gpio14: mcu.gpio14
+mcu.gpio2: mcu.gpio2
+mcu.gpio20: mcu.gpio20
+mcu.gpio21: mcu.gpio21
+mcu.gpio22: mcu.gpio22
+mcu.gpio23: mcu.gpio23
+mcu.gpio24: mcu.gpio24
+mcu.gpio26: mcu.gpio26, r_in.b, z_in.cathode
+mcu.gpio27: mcu.gpio27
+mcu.gpio28: mcu.gpio28
+mcu.gpio29: mcu.gpio29
+mcu.gpio3: mcu.gpio3
+mcu.gpio6: mcu.gpio6
+mcu.gpio7: mcu.gpio7
+mcu.gpio8: mcu.gpio8
+mcu.gpio9: mcu.gpio9
+mcu.run: mcu.run
+mcu.swclk: mcu.swclk
+mcu.swdio: mcu.swdio
+rail.vcc: c_mcu.a, c_out.a, flash.pwr.vcc, j_uart.pin[3], l_a.a, ldo.vout, mcu.pwr.vcc, mcu.usb_vdd, mcu.vreg_vin, r_scl.a, r_sda.a, sensor.pwr.vcc
+sense: r_in.a
+sensor.alert: sensor.alert
+status: mcu.gpio25
+supply.vcc: c_bulk.a, c_in.a, d_rev.cathode, ldo.en, ldo.vin
+uart.rx: j_uart.pin[2], mcu.gpio1
+uart.tx: j_uart.pin[1], mcu.gpio0
+usb.vcc: esd.vbus, fb.a, j_usb.pin[Vbus]
+usb_d.n: esd.io2, j_usb.pin[Dn1], j_usb.pin[Dn2], mcu.usb.n
+usb_d.p: esd.io1, j_usb.pin[Dp1], j_usb.pin[Dp2], mcu.usb.p
+vbus: d_rev.anode, fb.b, tvs.cathode
+vcore: c_core.a, mcu.dvdd, mcu.vreg_vout

@@ -1,0 +1,29 @@
+[package]
+name = "zap-geom"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+zap-base = { workspace = true, features = ["serde"] }
+zap-model.workspace = true
+inception.workspace = true
+serde.workspace = true
+# The messages to and from the CAD kernel, its cached and recorded models (`cad`).
+serde_json.workspace = true
+# Integer polygon booleans, outlines and strokes (MIT OR Apache-2.0). Pinned exactly: the integer mesh
+# (`MathMode::Integer`) is deterministic only for identical inputs, settings *and library version*, and
+# cached derived copper must not change under a patch update. No features: `allow_multithreading` would add
+# rayon and is not wasm32-friendly.
+i_overlay = { version = "=9.3.0", default-features = false }
+i_triangle = { version = "=0.53.0", default-features = false }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

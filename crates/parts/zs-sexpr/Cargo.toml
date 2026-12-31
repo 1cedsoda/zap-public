@@ -1,0 +1,10 @@
+[package]
+name = "zs-sexpr"
+description = "S-expression reader and writer for KiCad and LibrePCB files."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"

@@ -1,0 +1,3 @@
+gnd: r_bottom.b
+vin: r_top.a
+vout: r_bottom.a, r_top.b

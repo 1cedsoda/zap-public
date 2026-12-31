@@ -1,0 +1,5 @@
+drive: q.gate
+gnd: q.source
+q.drain: q.drain, z.anode
+vin: r.a
+vz: r.b, z.cathode
