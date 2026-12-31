@@ -11,7 +11,7 @@ use zap_geom::board::current::{NetDrop, NetFlow};
 use zap_geom::board::distances::{self, Distances};
 use zap_geom::board::joins::{Group, Terminal, copper_groups};
 use zap_geom::board::measure::{
-    AssemblyMeasure, Extent, Item, Measure, Measured, Owner, Piece, Spot, StackRule, StatedKind,
+    AssemblyMeasure, Extent, Item, Measure, Measured, Owner, Piece, Said, Spot, StackRule, StatedKind,
 };
 use zap_geom::board::relation::ROUNDING;
 use zap_geom::board::signal::LineModel;
@@ -239,7 +239,7 @@ impl Measured for Laid<'_> {
             Measure::ThinSilk { below } => thin_silk(e, below),
             Measure::Slits { of, below } => slits::find(e, board, of, below),
             Measure::SilkOnMask { below } => silk_on_mask(e, below),
-            Measure::CourtyardOverlaps => courtyard_overlaps(e),
+            Measure::CourtyardOverlaps => courtyard_overlaps(e, board),
             Measure::OpenNets => self.open_nets(),
             Measure::Islands => self.islands(),
             Measure::LooseEnds => loose_ends(e, board),
@@ -790,10 +790,85 @@ pub(super) fn silk_on_mask(e: &Elements, below: Nm) -> Vec<Spot> {
         .collect()
 }
 
-pub(super) fn courtyard_overlaps(e: &Elements) -> Vec<Spot> {
+/// With more parts than this on top of each other the board is not placed yet, and a place for each helps nobody.
+const ROOMS: usize = 8;
+
+/// The step of the places that [`room`] tries, and how many of them it goes in every direction.
+const ROOM_STEP: i64 = 500_000;
+const ROOM_REACH: i64 = 100;
+
+/// A place near its own where the courtyard `of` of a part lies on the board and on no other courtyard or hole, and
+/// not where `taken` is: the position to state for the part, and the box it would take. `None` for a part inside a
+/// module, whose position counts from the module, and for a locked one.
+fn room(e: &Elements, board: &Board, of: usize, taken: &[Rect]) -> Option<(Point2, Rect)> {
+    let yard = &e.courtyards[of];
+    let part = yard.owner.part()?;
+    let own = board.placements.get(part)?;
+    let origin = board.placements.world(part)?.frame.apply_point(Point2::ORIGIN)?;
+    if own.locked || origin != own.position {
+        return None;
+    }
+    let area = &e.edge(board)?.area;
+    let yards = e.courtyards.iter().filter(|c| c.bottom == yard.bottom);
+    let yards = yards.filter(|c| c.owner != yard.owner).map(|c| c.bbox);
+    let holes = e.holes.iter().filter(|h| h.owner.part() != Some(part));
+    let others: Vec<Rect> = yards
+        .chain(holes.map(|h| h.bbox))
+        .chain(taken.iter().copied())
+        .collect();
+    let start = [own.position.x.0, own.position.y.0].map(|v| (v + ROOM_STEP / 2).div_euclid(ROOM_STEP));
+    let free = |&(x, y): &(i64, i64)| {
+        let at = Point2::new(Nm((start[0] + x) * ROOM_STEP), Nm((start[1] + y) * ROOM_STEP));
+        let moved = |p: Point2| {
+            let x = p.x.0 + at.x.0 - own.position.x.0;
+            Point2::new(Nm(x), Nm(p.y.0 + at.y.0 - own.position.y.0))
+        };
+        let lies = Rect {
+            min: moved(yard.bbox.min),
+            max: moved(yard.bbox.max),
+        };
+        let on_board = || Shape::rect(lies.min, lies.max).is_ok_and(|r| r.difference(area).is_empty());
+        (!others.iter().any(|o| touch(o, &lies)) && on_board()).then_some((at, lies))
+    };
+    (1..=ROOM_REACH).find_map(|r| {
+        let side = (-r..=r).flat_map(|k| [(k, -r), (k, r), (-r, k), (r, k)]);
+        let mut ring: Vec<(i64, i64)> = side.collect();
+        ring.sort_by_key(|&(x, y)| (x * x + y * y, x, y));
+        ring.iter().find_map(free)
+    })
+}
+
+/// What [`Spot::said`] of an overlap tells: a place that is free for one of the two parts, and which one.
+fn rooms(e: &Elements, board: &Board, pairs: &[(usize, usize)], out: &mut [Spot]) {
+    if pairs.len() > ROOMS {
+        return;
+    }
+    let mut found: BTreeMap<usize, Option<(Point2, Rect)>> = BTreeMap::new();
+    for (&(i, j), spot) in pairs.iter().zip(out) {
+        // The smaller part is the easier one to move.
+        let mut two = [j, i];
+        two.sort_by_key(|k| e.courtyards[*k].shape.area());
+        let free = two.into_iter().find_map(|k| {
+            if !found.contains_key(&k) {
+                let taken: Vec<Rect> = found.values().flatten().map(|(_, lies)| *lies).collect();
+                found.insert(k, room(e, board, k, &taken));
+            }
+            found.get(&k)?.map(|(at, _)| (k, at))
+        });
+        spot.said = free.and_then(|(k, at)| {
+            let mm = |v: Nm| v.0 as f64 / 1e6;
+            Some(Said {
+                detail: format!("({}mm, {}mm)", mm(at.x), mm(at.y)),
+                limit: Some(e.courtyards[k].owner.part()?.to_string()),
+            })
+        });
+    }
+}
+
+pub(super) fn courtyard_overlaps(e: &Elements, board: &Board) -> Vec<Spot> {
     let boxes: Vec<Rect> = e.courtyards.iter().map(|c| c.bbox).collect();
     let grid = Grid::new(&boxes, Nm::ZERO, CELL);
-    let mut out = Vec::new();
+    let (mut out, mut pairs) = (Vec::new(), Vec::new());
     for (i, j) in grid.pairs(&boxes, Nm::ZERO) {
         let (a, b) = (&e.courtyards[i], &e.courtyards[j]);
         if a.bottom != b.bottom || a.owner == b.owner {
@@ -819,8 +894,10 @@ pub(super) fn courtyard_overlaps(e: &Elements) -> Vec<Spot> {
                 Nm::ZERO,
             );
             out.push(Spot { overlap: true, ..two });
+            pairs.push((i, j));
         }
     }
+    rooms(e, board, &pairs, &mut out);
     out
 }
 

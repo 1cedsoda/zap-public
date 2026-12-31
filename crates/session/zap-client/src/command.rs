@@ -273,7 +273,12 @@ pub fn perform<C: Connection>(
         CommandId::AlignY => client.align_selection(Axis::Y),
         CommandId::Row => client.distribute_selection(false),
         CommandId::Column => client.distribute_selection(true),
-        CommandId::RouteNetAuto => client.route_net_auto(text(args, "net")).map(Some),
+        CommandId::RouteNetAuto => {
+            let length = |name| text(args, name).and_then(zap_base::grid::parse_step).map(|l| l.0);
+            client
+                .route_net_auto(text(args, "net"), length("width"), length("clearance"))
+                .map(Some)
+        }
         CommandId::RemoveConstraints => client.remove_constraints_of(&given("path")),
         CommandId::SwapPins => client
             .apply(vec![Operation::SwapPins {

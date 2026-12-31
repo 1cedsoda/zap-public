@@ -21,11 +21,20 @@ others are no-lead packages whose pins do not follow from their dimensions; thei
 the maker's datasheet as source. No distributor is asked for them. Of 150 of these parts, drawn at random, 97 datasheets could be fetched;
 89 parts got limits from them and 42 a table of pins.
 
-*Agents.* Of the twenty tasks of `tools/agent_measure`, one run each, Codex with its usual model solves all: 35 s and 185 000 tokens of
-input for a task on average, nine tenths of them cached. The small `gpt-6-luna` solves 11 of 20 and, after the repairs below, 12, which one run cannot
-tell from chance. It most often stopped before the first change, since a change has to be accepted by a person; the guide, the answers and
-`get_project` now say that proposing is all that is asked for. `parts` did not find a pin header when asked for its number of pins, and
-does. What remains is a model that announces a change and ends. Claude Code was not measured.
+
+*Parts that boards use.* In the schematics of 617 open KiCad projects on GitHub, 137 parts of that catalogue stand by their exact number in
+three projects or more. For 96 of them the datasheet could be fetched; most of the other links are refused or lead to something else. 61 got
+limits with page and words, 37 of these for the supply; the rest are mostly diodes and transistors. An agent read the supply limits
+against their quotation: five were wrong (the range that an INA226 and an ADS1115 measure taken for their supply, a dash of a range taken for a
+minus, twice a maximum that holds for 400 ms). Those rows are refused now, and so is any operating range beyond the maximum. The limits of
+the diodes and transistors were not read again by a person.
+
+*Agents.* Of the twenty tasks of `tools/agent_measure`, three runs each, Codex with its usual model solves 60 of 60: 44 s and
+195 000 tokens of input for a task on average, nine tenths of them cached. The small `gpt-6-luna`, three runs each, solves 37 of 60; with a
+guide that says that proposing is all that is asked for 38; and with `board.route_auto` taking a width and a clearance, and an overlap
+telling where there is room, 39. That is no more than chance: none of the repairs has been shown to help it. In the last measurement 11 of
+the 60 runs ended without a proposal, and none of the three that were to design a board from nothing began. No agent was told of a free
+place in it, so what that hint is worth is not known. Claude Code was not measured.
 
 *Not proven yet:* no board made with it has been manufactured, and no distributor has been asked with a real key.
 
@@ -39,9 +48,10 @@ The order is the statement; there are no dates.
   [1 Real offers], [DigiKey, Mouser, element14, Nexar and JLCPCB's official interface with real keys. A search for parts that JLCPCB
     can assemble: its interface answers for known numbers only.], [`zap supply fetch` prices the sensor node from each.],
   [2 A manufactured board], [The sensor node ordered, assembled and measured.], [It works, and what did not is a case in the corpus.],
-  [3 Limits for the many], [The parts taken from KiCad's library have pins, a package and the link to the maker's datasheet. Their limits
-    come from reading it: fetch, extract, check.], [Limits with page and words for the parts that boards use most.],
-  [4 More agents measured], [Claude Code on the twenty tasks of `tools/agent_measure`, and three runs of each agent.], [Success, time and tokens
+  [3 Limits for the many], [Of the 137 parts that open projects use most, 76 have no limits yet: for 41 the datasheet could not be
+    fetched, which a distributor with a key may have, and from 35 datasheets none were read.], [Limits with page and words for
+    nine of ten.],
+  [4 Another agent measured], [Claude Code on the twenty tasks of `tools/agent_measure`.], [Success, time and tokens
     per task; the most frequent causes of failure repaired.],
 )
 

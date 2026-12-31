@@ -455,7 +455,7 @@ impl CanvasView {
     /// `route(<net>)` for the selected net (`route(all)` without one).
     pub fn route_net_auto(&mut self, cx: &mut Context<Self>) {
         let net = self.selected_net(cx);
-        self.board_edit(cx, |c| c.route_net_auto(net.as_deref()));
+        self.board_edit(cx, |c| c.route_net_auto(net.as_deref(), None, None));
     }
 
     fn selected_net(&self, cx: &App) -> Option<String> {

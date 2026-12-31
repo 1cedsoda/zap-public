@@ -15,7 +15,7 @@ impl Extractor for Ratings {
         "ratings"
     }
     fn version(&self) -> u32 {
-        7
+        8
     }
     fn extract(&self, doc: &PageText, hint: &Hint) -> Result<Extraction, String> {
         Ok(Extraction {
@@ -633,6 +633,10 @@ fn is_vin(v: &Vals) -> bool {
         "voltage high",
         "voltage low",
         "hysteresis",
+        // What a converter measures, not what feeds it.
+        "full-scale",
+        "full scale",
+        "bus voltage input",
     ];
     let named = matches!(
         sym,
@@ -645,6 +649,15 @@ fn is_vin(v: &Vals) -> bool {
         .next()
         .is_some_and(|w| ["ce", "en", "shdn"].contains(&w));
     v.unit == Unit::Volt && named && !enable && !v.relative && !excluded.iter().any(|x| v.param.contains(x))
+}
+
+/// Whether a rating holds for a moment only (`+40.0 (400ms)`), beside the one that holds for good.
+fn is_brief(text: &str) -> bool {
+    static RE: OnceLock<Regex> = OnceLock::new();
+    RE.get_or_init(|| {
+        Regex::new(r"(?i)\(\s*[<≤]?\s*\d+\s?(?:ms|[µμu]s|ns)\s*\)|transient").expect("valid regex")
+    })
+    .is_match(text)
 }
 
 /// Output voltage a fixed regulator's MPN encodes (`AP2112K-3.3TRG1`, `XY-1V8`).
@@ -1327,7 +1340,7 @@ pub(crate) fn ratings(doc: &PageText, hint: &Hint) -> Vec<Extracted> {
         }
         match k {
             Kind::AbsMax => {
-                if is_vin(&v) {
+                if is_vin(&v) && !is_brief(&row.text()) {
                     let top = hi.or_else(|| v.rating.iter().copied().reduce(f64::max));
                     push(
                         "supply_voltage.abs_max",
@@ -1498,5 +1511,23 @@ pub(crate) fn ratings(doc: &PageText, hint: &Hint) -> Vec<Extracted> {
             Some(_) => {}
         }
     }
+    drop_impossible(&mut out);
     out
+}
+
+/// Takes out what cannot be: a supply whose maximum is not above ground, and an operating range that goes beyond the
+/// maximum, which was read from a row about something else.
+fn drop_impossible(out: &mut Vec<Extracted>) {
+    let top = |e: &Extracted| match e.value {
+        Value::Quantity { value, .. } => Some(value),
+        Value::Range { max, .. } => max,
+        _ => None,
+    };
+    let limit = "supply_voltage.abs_max";
+    out.retain(|e| e.property != limit || top(e).is_some_and(|v| v > 0.0));
+    let limit = out.iter().find(|e| e.property == limit).and_then(top);
+    out.retain(|e| {
+        let beyond = |l: f64| top(e).is_some_and(|v| v > l);
+        e.property != "supply_voltage.recommended" || !limit.is_some_and(beyond)
+    });
 }

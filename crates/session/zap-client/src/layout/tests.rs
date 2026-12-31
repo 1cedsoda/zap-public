@@ -504,12 +504,12 @@ fn zones_nodes_and_statement_lengths() {
             statement: LayoutStatement::Text("dist(r1, r2, max: 8mm)".to_owned()),
         }]
     );
-    c.route_net_auto(Some("vout")).unwrap();
+    c.route_net_auto(Some("vout"), Some(200_000), None).unwrap();
     assert_eq!(
         last_ops(&c),
         vec![set_layout(LayoutStatement::Route {
             net: Some("vout".into()),
-            width_nm: None,
+            width_nm: Some(200_000),
             clearance_nm: None,
         })]
     );

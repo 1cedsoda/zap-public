@@ -1143,6 +1143,61 @@ fn ratings_from_multi_row_parameter_cells() {
     );
 }
 
+/// What stands under the operating conditions beside the supply is not the supply: INA226's bus, ADS1115's full scale;
+/// AP63203 bears 40 V for a moment only.
+#[test]
+fn ratings_of_the_supply_are_of_nothing_else() {
+    let table = |title: &'static str, y: f32, rows: &[(&'static str, &'static str, &'static str)]| {
+        let mut out = vec![
+            row(y, &[(40.0, title)]),
+            row(
+                y + 20.0,
+                &[
+                    (40.0, "PARAMETER"),
+                    (300.0, "MIN"),
+                    (380.0, "MAX"),
+                    (470.0, "UNIT"),
+                ],
+            ),
+        ];
+        for (i, (name, min, max)) in rows.iter().enumerate() {
+            let at = y + 40.0 + 15.0 * i as f32;
+            out.push(row(at, &[(40.0, name), (300.0, min), (380.0, max), (470.0, "V")]));
+        }
+        out
+    };
+    let read = |limits: &[_], operating: &[_]| {
+        let mut lines = table("ABSOLUTE MAXIMUM RATINGS", 60.0, limits);
+        lines.extend(table("RECOMMENDED OPERATING CONDITIONS", 300.0, operating));
+        let doc = PageText {
+            ocr: Vec::new(),
+            pages: vec![page(1, lines)],
+        };
+        let got = ratings_of(&doc, "INA226");
+        let of = |name: &str| value(&got, name).map(|v| v.value.clone());
+        (of("supply_voltage.abs_max"), of("supply_voltage.recommended"))
+    };
+    let volts = |v| Some(Value::qty(v, Unit::Volt));
+    let supply = ("Supply voltage", "-0.3", "6");
+    assert_eq!(
+        read(&[supply], &[("Bus voltage input range", "0", "36")]),
+        (volts(6.0), None)
+    );
+    assert_eq!(
+        read(&[supply], &[("Full-scale input voltage range", "0.256", "6.144")]),
+        (volts(6.0), None)
+    );
+    assert_eq!(
+        read(&[supply], &[("Input voltage", "1", "36")]),
+        (volts(6.0), None)
+    );
+    let brief = ("Supply voltage (400ms)", "-0.3", "40");
+    assert_eq!(
+        read(&[brief, ("Supply voltage", "-0.3", "35")], &[]).0,
+        volts(35.0)
+    );
+}
+
 /// One column per part, the values centred over the parts they apply to, a sign set apart.
 #[test]
 fn ratings_per_part_column_take_the_nearest_value() {

@@ -336,7 +336,7 @@ pub struct Spot {
     pub count: usize,
     /// For [`Measure::Stated`]: what, of which net or statement, and where in the text of the day.
     pub stated: Option<(StatedKind, Path, Span)>,
-    /// For [`Measure::Stack`].
+    /// For [`Measure::Stack`]. For [`Measure::CourtyardOverlaps`] a free place, and as `limit` the part it is free for.
     pub said: Option<Said>,
     /// Of bodies: the fold states in which it is so; none on a board that does not bend.
     pub states: Vec<String>,

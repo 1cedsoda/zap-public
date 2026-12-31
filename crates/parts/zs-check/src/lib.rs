@@ -344,6 +344,13 @@ pub fn ratings(values: &BTreeMap<String, Value>) -> CheckResult {
     {
         problems.push(format!("output_voltage.nominal {vout} V not below {k} {vin} V"));
     }
+    if let (Some(limit), Some(top)) = (q("supply_voltage.abs_max"), q("supply_voltage.recommended"))
+        && top > limit
+    {
+        problems.push(format!(
+            "supply_voltage.recommended {top} V above supply_voltage.abs_max {limit} V"
+        ));
+    }
     for (k, v) in values {
         match v {
             Value::Quantity { value, unit }
@@ -453,6 +460,12 @@ mod tests {
         v.insert("supply_voltage.abs_max".to_owned(), Value::qty(6.0, Unit::Volt));
         assert_eq!(ratings(&v).status, Status::Pass);
         v.insert("supply_voltage.abs_max".to_owned(), Value::qty(3.0, Unit::Volt));
+        assert_eq!(ratings(&v).status, Status::Fail);
+        v.insert("supply_voltage.abs_max".to_owned(), Value::qty(6.0, Unit::Volt));
+        v.insert(
+            "supply_voltage.recommended".to_owned(),
+            Value::qty(36.0, Unit::Volt),
+        );
         assert_eq!(ratings(&v).status, Status::Fail);
     }
 }

@@ -48,6 +48,8 @@ typst compile docs/parts/main.typ build/zapsourcing.pdf
 
 Start with `00-vision`, `03-language` and `11-architecture`. The threat model of hosted sessions is `docs/hosting-security.md`.
 
+Who wants to change something reads `CONTRIBUTING.md`.
+
 ## Licence
 
 The language, its standard library, the examples and the documentation are under Apache-2.0, the program under the Functional Source

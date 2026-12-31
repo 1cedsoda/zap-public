@@ -183,7 +183,7 @@ fn command_args(command: CommandId) -> Value {
         CommandId::GenerateDocumentation => json!({"template": "review"}),
         CommandId::AddPart => json!({"source": "kicad", "id": "Regulator_Linear:AP2112K-3.3"}),
         CommandId::ExportFab => json!({}),
-        CommandId::RouteNetAuto => json!({"net": "mid"}),
+        CommandId::RouteNetAuto => json!({"net": "mid", "width": "0.2mm", "clearance": "0.15mm"}),
         CommandId::RemoveConstraints => json!({"path": "r3"}),
         CommandId::MoveToModule => json!({"path": "ch[0]"}),
         CommandId::SwapPins => json!({"path": "j", "a": "pin[0]", "b": "pin[1]"}),

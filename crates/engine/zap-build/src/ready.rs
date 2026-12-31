@@ -117,7 +117,9 @@ impl Cause {
                 "read what the module declares, then accept it for the project in `[trust]` of `zap.toml`"
             }
             Cause::Target => "name the profile of the fab in the context: `target: JlcpcbStandard2L`",
-            Cause::Open => "state `route(all)` or a track in the layout, then run `zap solve route`",
+            Cause::Open => {
+                "state `route(all)`, with `width: 0.2mm, clearance: 0.15mm` where pads are close, or a track in the layout, then run `zap solve route`"
+            }
             Cause::Unrouted => "run `zap solve route`",
             Cause::Pins => "run `zap solve` for the board and `zap lock` for the parts",
             Cause::NoPart => "ask for less, or name a part of your own with its data",

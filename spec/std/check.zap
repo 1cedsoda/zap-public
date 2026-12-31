@@ -114,7 +114,8 @@ struct Spot {
   count: Int,
   what: Option<StatedKind>,
   place: Option<Place>, fix: Option<String>,
-  /// Of `stack_faults`: what is wrong, and whose limit it is, in English.
+  /// Of `stack_faults`: what is wrong, and whose limit it is, in English. Of `courtyard_overlaps`: a free place, and the
+  /// part it is free for; empty where none was found.
   detail: String, source: Option<String>,
   /// Of bodies: the fold states in which it is so; empty on a board that does not bend.
   states: String,

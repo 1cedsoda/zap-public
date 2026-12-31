@@ -538,14 +538,20 @@ impl<C: Connection> Client<C> {
         self.apply(ops).map(Some)
     }
 
-    /// `route <net> auto`: the router joins the net (writes nothing about its copper).
-    pub fn route_net_auto(&mut self, net: Option<&str>) -> Result<RequestId, ConnectionError> {
+    /// `route(<net>)`, or `route(all)` without one: the router joins the net with tracks as wide and as far from other
+    /// copper as is given, by the rules of the design where nothing is.
+    pub fn route_net_auto(
+        &mut self,
+        net: Option<&str>,
+        width_nm: Option<i64>,
+        clearance_nm: Option<i64>,
+    ) -> Result<RequestId, ConnectionError> {
         self.set_layout(
             None,
             LayoutStatement::Route {
                 net: net.map(str::to_owned),
-                width_nm: None,
-                clearance_nm: None,
+                width_nm,
+                clearance_nm,
             },
         )
     }

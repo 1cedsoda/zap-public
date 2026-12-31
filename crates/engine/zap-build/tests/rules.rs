@@ -171,6 +171,21 @@ const WITH_GAP: [&str; 11] = [
 ];
 
 #[test]
+fn an_overlap_tells_where_there_is_room() {
+    let found = cases().into_iter().find(|(name, _)| name == "drc::courtyards");
+    let case = found.expect("the case").1;
+    let (built, _) = build(&case);
+    let findings = &built.analysis(Checks::All).diagnostics;
+    let overlap = findings
+        .iter()
+        .find(|d| d.code.as_str() == "drc.courtyard_overlap");
+    let hints = &overlap.expect("the finding").hints;
+    // Between the two others there is none; beside them on the other side of the board does not count.
+    let room = "`b` as it is turned has room at `(3mm, -4.5mm)`";
+    assert!(hints.iter().any(|h| h == room), "{hints:?}");
+}
+
+#[test]
 fn findings_say_how_much_there_is() {
     let mut seen = std::collections::BTreeSet::new();
     for (name, case) in cases() {

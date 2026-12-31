@@ -471,7 +471,11 @@ commands! {
         .canvas("shift-v").on(Scope::Board).edit(ROW),
     RouteNetAuto = spec("board.route_auto", "Board: Route Selected Net Automatically")
         .canvas("shift-a").on(Scope::Board)
-        .edit(args![optional("net", ArgKind::Path, "The net; every net without it.")]),
+        .edit(args![
+            optional("net", ArgKind::Path, "The net; every net without it."),
+            optional("width", ArgKind::Length, "How wide the tracks are (`0.2mm`); what the fab prefers without it."),
+            optional("clearance", ArgKind::Length, "How far they stay from other copper (`0.15mm`). Fine pads need less than what the fab prefers."),
+        ]),
     RemoveConstraints = spec("board.remove_constraints", "Board: Remove Constraints of Selection")
         .on(Scope::Board).edit(args![required("path", ArgKind::Path, "The part.")]),
     MoveToModule = spec("board.move_to_module", "Board: Move the Layout into Its Module")

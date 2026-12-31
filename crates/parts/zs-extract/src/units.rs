@@ -81,7 +81,14 @@ pub fn numbers(text: &str) -> Vec<Num> {
     static SPACED: OnceLock<Regex> = OnceLock::new();
     let spaced =
         SPACED.get_or_init(|| Regex::new(r"(^|[^\d.\s])(\s*)([+\-−–])\s+(\d)").expect("valid regex"));
-    let joined = spaced.replace_all(text, "$1$2$3$4");
+    // `- 0.3 V – 6.0 V`: after a value with its unit it is one too.
+    static VALUE: OnceLock<Regex> = OnceLock::new();
+    let value = VALUE.get_or_init(|| Regex::new(r"\d\s?[µμa-zA-Z°℃ºΩ%]{1,3}\s*$").expect("valid regex"));
+    let joined = spaced.replace_all(text, |c: &regex::Captures| {
+        let end = c.get(3).map_or(0, |m| m.start());
+        let sign = if value.is_match(&text[..end]) { "~ " } else { &c[3] };
+        format!("{}{}{sign}{}", &c[1], &c[2], &c[4])
+    });
     let text: &str = &joined;
     let mut out = Vec::new();
     for c in re.captures_iter(text) {
@@ -205,6 +212,10 @@ mod tests {
         assert_eq!(n.iter().map(|x| x.value).collect::<Vec<_>>(), vec![-65.0, 150.0]);
         assert_eq!(numbers("6.5V")[0].unit, Some((1.0, Unit::Volt)));
         assert!(numbers("AP2112 VIN2").is_empty());
+        let values = |t: &str| numbers(t).iter().map(|n| n.value).collect::<Vec<_>>();
+        assert_eq!(values("- 0.3 V – 6.0 V"), [-0.3, 6.0]);
+        assert_eq!(values("- 55 to + 150"), [-55.0, 150.0]);
+        assert_eq!(values("VDD - 0.3"), [-0.3]);
         assert_eq!(
             numbers("2.5-6.0").iter().map(|x| x.value).collect::<Vec<_>>(),
             vec![2.5, 6.0]

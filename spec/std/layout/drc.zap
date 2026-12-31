@@ -164,11 +164,18 @@ check Silkscreen(target: FabProfile) for layout {
   }
 }
 
+fn room(s: Spot) -> Option<Text> {
+  match s.source {
+    Some(part) => Some(tr("drc.courtyard_overlap.room", part: part, place: s.detail)),
+    None => None,
+  }
+}
+
 /// `drc.courtyard_overlap`
 check Courtyards(target: FabProfile) for layout {
   for s in courtyard_overlaps() {
     finding(error, "drc.courtyard_overlap", at: involved(s), place: s.place, labels: others(s),
-      message: tr("drc.courtyard_overlap.message", a: named(s.items[0]), b: named(s.items[1])))
+      message: tr("drc.courtyard_overlap.message", a: named(s.items[0]), b: named(s.items[1])), hint: room(s))
   }
 }
 
