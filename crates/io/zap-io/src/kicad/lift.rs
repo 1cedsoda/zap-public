@@ -179,7 +179,8 @@ fn family(meaning: &str) -> u8 {
 }
 
 fn is_ground(name: &str) -> bool {
-    let n = name.to_ascii_lowercase();
+    // KiCad writes an index as `V_{SS}`.
+    let n = name.to_ascii_lowercase().replace(['_', '{', '}'], "");
     n.contains("gnd") || n.contains("vss") || n == "0v" || n.starts_with("ep") && n.len() <= 3
 }
 

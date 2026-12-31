@@ -21,13 +21,14 @@ others are no-lead packages whose pins do not follow from their dimensions; thei
 the maker's datasheet as source. No distributor is asked for them. Of 150 of these parts, drawn at random, 97 datasheets could be fetched;
 89 parts got limits from them and 42 a table of pins.
 
-
 *Parts that boards use.* In the schematics of 617 open KiCad projects on GitHub, 137 parts of that catalogue stand by their exact number in
-three projects or more. For 96 of them the datasheet could be fetched; most of the other links are refused or lead to something else. 61 got
-limits with page and words, 37 of these for the supply; the rest are mostly diodes and transistors. An agent read the supply limits
-against their quotation: five were wrong (the range that an INA226 and an ADS1115 measure taken for their supply, a dash of a range taken for a
-minus, twice a maximum that holds for 400 ms). Those rows are refused now, and so is any operating range beyond the maximum. The limits of
-the diodes and transistors were not read again by a person.
+three projects or more. For 96 of them the datasheet could be fetched; most of the other links are refused or lead to something else. 78 got
+limits with page and words, 50 of these for the supply; the rest are diodes and transistors. An agent, no person, read the voltages and
+currents against their quotation. That found nine wrong ones, which are right now or left out: the range that an INA226 and an ADS1115 measure taken for
+their supply, a dash of a range taken for a minus, twice a maximum that holds for 400 ms, and four times the column or row of another part
+of the family. Two known ones still err to the safe side: LM358 has the 26 V of the part beside it instead of 32 V, and 2N7000 its current at
+100 °C. An operating range beyond the maximum is refused. Where a part has several supply pins, a limit is stated for those that
+the datasheet names beside it; of the others the design is told that nothing is known.
 
 *Agents.* Of the twenty tasks of `tools/agent_measure`, three runs each, Codex with its usual model solves 60 of 60: 44 s and
 195 000 tokens of input for a task on average, nine tenths of them cached. The small `gpt-6-luna`, three runs each, solves 37 of 60; with a
@@ -48,8 +49,8 @@ The order is the statement; there are no dates.
   [1 Real offers], [DigiKey, Mouser, element14, Nexar and JLCPCB's official interface with real keys. A search for parts that JLCPCB
     can assemble: its interface answers for known numbers only.], [`zap supply fetch` prices the sensor node from each.],
   [2 A manufactured board], [The sensor node ordered, assembled and measured.], [It works, and what did not is a case in the corpus.],
-  [3 Limits for the many], [Of the 137 parts that open projects use most, 76 have no limits yet: for 41 the datasheet could not be
-    fetched, which a distributor with a key may have, and from 35 datasheets none were read.], [Limits with page and words for
+  [3 Limits for the many], [Of the 137 parts that open projects use most, 59 have no limits yet: for 41 the datasheet could not be
+    fetched, which a distributor with a key may have, and from 18 datasheets none were read.], [Limits with page and words for
     nine of ten.],
   [4 Another agent measured], [Claude Code on the twenty tasks of `tools/agent_measure`.], [Success, time and tokens
     per task; the most frequent causes of failure repaired.],

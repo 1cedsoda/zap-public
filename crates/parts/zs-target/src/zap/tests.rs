@@ -140,6 +140,52 @@ fn limits_of_a_distributor_are_no_datasheet() {
     assert!(source(&part).contains("limits(unknown)"));
 }
 
+/// Of several supply pins a value is of those that its words name; of two rails it is the voltage between them.
+#[test]
+fn a_supply_voltage_is_of_the_pins_that_are_named() {
+    let port = |name: &str| PartPort {
+        name: name.into(),
+        pads: vec![],
+        meaning: Some("SupplyIn"),
+    };
+    let text = |words: &str, names: &[&str]| {
+        let limit = Rated {
+            words: words.into(),
+            ..rated("supply_voltage.abs_max", None, Some(6.0), Some(3))
+        };
+        let facts = Facts {
+            values: vec![limit],
+            ..Facts::default()
+        };
+        let ports: Vec<PartPort> = names.iter().map(|n| port(n)).collect();
+        statements(&facts, &ports, None)
+    };
+    let sensor = text("V DD Supply voltage 6 V", &["vdd", "vdd_io"]);
+    assert!(
+        sensor.contains("require(vdd, voltage: <= 6V, level: abs_max"),
+        "{sensor}"
+    );
+    assert!(!sensor.contains("require(vdd_io"), "{sensor}");
+    let io = text("Vdd_IO supply voltage 6 V", &["vdd", "vdd_io"]);
+    assert!(
+        io.contains("require(vdd_io,") && !io.contains("require(vdd,"),
+        "{io}"
+    );
+    let both = text("V IN1 , V IN2 Input Voltage 6 V", &["vin1", "vin2"]);
+    assert!(
+        both.contains("require(vin1,") && both.contains("require(vin2,"),
+        "{both}"
+    );
+    let amplifier = text("Supply voltage 6 V", &["v_p", "v_n"]);
+    assert!(amplifier.contains("require(v_p, voltage: <= 6V"), "{amplifier}");
+    assert!(amplifier.contains("require(v_n, voltage: >= -6V"), "{amplifier}");
+    let nobody = text("Supply voltage 6 V", &["vdd", "vdd_io"]);
+    assert!(
+        nobody.contains("limits(unknown)") && !nobody.contains("require("),
+        "{nobody}"
+    );
+}
+
 #[test]
 fn a_regulator_is_judged_as_one_of_std() {
     let port = |name: &str, meaning| PartPort {

@@ -50,6 +50,114 @@ fn mosfet(on: Vec<Vec<Line>>) -> Vec<Vec<Line>> {
     rows
 }
 
+/// The sheet of BC546 to BC550 has a row for each of them, that of 2N3906 a symbol whose index stands a line lower, so that
+/// its `V` looks like a unit.
+#[test]
+fn a_transistor_has_its_row_and_no_other() {
+    let head = || limits("Rating", "Symbol", "Value", "Unit", 100.0);
+    let current = || limits("Collector Current", "IC", "100", "mA", 160.0);
+    let family = vec![
+        head(),
+        row(
+            114.0,
+            &[(40.0, "Collector-Emitter Voltage"), (220.0, "VCEO"), (380.0, "V")],
+        ),
+        row(123.0, &[(50.0, "BC546"), (300.0, "65")]),
+        row(132.0, &[(50.0, "BC547 / BC550"), (300.0, "45")]),
+        row(141.0, &[(50.0, "BC548 / BC549"), (300.0, "30")]),
+        current(),
+    ];
+    let of_part = |mpn: &str| number(&read(mpn, family.clone()), "collector_emitter_voltage.abs_max");
+    assert_eq!(of_part("BC547B"), Some(45.0));
+    assert_eq!(of_part("BC549"), Some(30.0));
+    // BC817's sheet sets the name between the two rows.
+    let between = vec![
+        head(),
+        row(114.0, &[(150.0, "BC817"), (300.0, "45")]),
+        row(
+            120.0,
+            &[(40.0, "Collector-Emitter Voltage"), (220.0, "VCEO"), (380.0, "V")],
+        ),
+        row(126.0, &[(225.0, "CEO"), (250.0, "BC818"), (300.0, "25")]),
+        current(),
+    ];
+    for (mpn, volts) in [("BC817", 45.0), ("BC818", 25.0)] {
+        let got = read(mpn, between.clone());
+        assert_eq!(
+            number(&got, "collector_emitter_voltage.abs_max"),
+            Some(volts),
+            "{mpn}"
+        );
+    }
+    // BC857's has the first of its parts on the line of the name.
+    let beside = vec![
+        head(),
+        row(
+            114.0,
+            &[
+                (40.0, "Collector-Emitter Voltage"),
+                (150.0, ": BC856"),
+                (300.0, "-65"),
+                (380.0, "V"),
+            ],
+        ),
+        row(123.0, &[(150.0, ": BC857"), (300.0, "-45"), (380.0, "V")]),
+        current(),
+    ];
+    for (mpn, volts) in [("BC856", Some(65.0)), ("BC857", Some(45.0)), ("BC859", None)] {
+        let got = read(mpn, beside.clone());
+        assert_eq!(number(&got, "collector_emitter_voltage.abs_max"), volts, "{mpn}");
+    }
+    let index = vec![
+        head(),
+        limits("Collector-Emitter Voltage", "V", "40", "Vdc", 114.0),
+        row(124.0, &[(228.0, "CEO")]),
+        current(),
+    ];
+    assert_eq!(
+        number(&read("2N3906", index), "collector_emitter_voltage.abs_max"),
+        Some(40.0)
+    );
+}
+
+#[test]
+fn a_number_that_begins_with_a_digit_heads_its_column_too() {
+    let rows = vec![
+        limits("Parameter", "Symbol", "Value", "Unit", 100.0),
+        row(110.0, &[(270.0, "1N4001"), (310.0, "1N4002"), (350.0, "1N4007")]),
+        row(
+            124.0,
+            &[
+                (40.0, "Maximum repetitive peak reverse voltage"),
+                (230.0, "VRRM"),
+                (275.0, "50"),
+                (315.0, "100"),
+                (355.0, "1000"),
+                (400.0, "V"),
+            ],
+        ),
+        limits("Average forward rectified current", "IF(AV)", "1.0", "A", 138.0),
+    ];
+    for (mpn, volts) in [("1N4001", 50.0), ("1N4007", 1000.0)] {
+        assert_eq!(
+            number(&read(mpn, rows.clone()), "reverse_voltage.abs_max"),
+            Some(volts),
+            "{mpn}"
+        );
+    }
+}
+
+#[test]
+fn a_protection_diode_has_what_it_is_worked_at() {
+    let rows = vec![
+        limits("Parameter", "Symbol", "Max", "Unit", 100.0),
+        limits("Reverse Working Voltage", "VRWM", "24", "V", 114.0),
+    ];
+    let got = read("NUP2105L", rows);
+    assert_eq!(number(&got, "standoff_voltage.recommended"), Some(24.0));
+    assert_eq!(number(&got, "reverse_voltage.abs_max"), None);
+}
+
 #[test]
 fn on_resistance_comes_with_its_gate_voltage() {
     let got = read(

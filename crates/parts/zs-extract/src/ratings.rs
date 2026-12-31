@@ -15,7 +15,7 @@ impl Extractor for Ratings {
         "ratings"
     }
     fn version(&self) -> u32 {
-        8
+        9
     }
     fn extract(&self, doc: &PageText, hint: &Hint) -> Result<Extraction, String> {
         Ok(Extraction {
@@ -311,7 +311,7 @@ fn part_value(t: &Table, roles: &[Role], row: &Row, col: usize) -> String {
 fn relative_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
     RE.get_or_init(|| {
-        Regex::new(r"(?i)(?:IO)?V\s?(?:CC|DD|IN)\w*\s*[+−–-]\s*\d|\*\s*(?:IO)?V\s?(?:CC|DD)")
+        Regex::new(r"(?i)(?:IO)?V\s?(?:CC|DD|IN)\w*\s*[+−–-]\s*\d|[*×]\s*(?:IO)?V\s?(?:CC|DD)")
             .expect("valid regex")
     })
 }
@@ -466,7 +466,12 @@ fn row_vals(
             .join(" ")
             .as_str(),
     );
-    let unit_cell = unit_text(&col_text(Role::Unit));
+    let unit_text_cell = col_text(Role::Unit);
+    let unit_cell = unit_text(&unit_text_cell);
+    // `INL -12 … 12 LSB` in a block that speaks of the temperature is no temperature.
+    if ["lsb", "ppm", "bit", "bits"].contains(&unit_text_cell.trim().to_lowercase().as_str()) {
+        return None;
+    }
     let (scale, unit) = unit_cell
         .or_else(|| {
             [&min, &typ, &max, &rating]
@@ -648,7 +653,21 @@ fn is_vin(v: &Vals) -> bool {
         .split_whitespace()
         .next()
         .is_some_and(|w| ["ce", "en", "shdn"].contains(&w));
-    v.unit == Unit::Volt && named && !enable && !v.relative && !excluded.iter().any(|x| v.param.contains(x))
+    // The levels of a logic input, of which RP2350 says `Input Voltage` too.
+    let level = ["VIL", "VIH"].contains(&sym);
+    v.unit == Unit::Volt
+        && named
+        && !enable
+        && !level
+        && !v.relative
+        && !excluded.iter().any(|x| v.param.contains(x))
+}
+
+/// Whether a row names the diode drop below ground (`(1) –0.3 4.0`, where the note's number passes for the minimum).
+fn starts_below(text: &str) -> bool {
+    static RE: OnceLock<Regex> = OnceLock::new();
+    RE.get_or_init(|| Regex::new(r"[-−–]\s?0\.\d").expect("valid regex"))
+        .is_match(text)
 }
 
 /// Whether a rating holds for a moment only (`+40.0 (400ms)`), beside the one that holds for good.
@@ -927,7 +946,9 @@ fn joined_rows(body: &[Row]) -> Vec<Row> {
 /// 125°C`); a label beside others (two lists side by side) only the lines indented under it.
 fn listed(doc: &PageText, tables: &[Table]) -> Vec<Item> {
     static LEADER: OnceLock<Regex> = OnceLock::new();
-    let leader = LEADER.get_or_init(|| Regex::new(r"[-.…·_]{4,}|:\s*").expect("valid regex"));
+    // The dash behind the dots is the sign of the value (`......-65°C`).
+    let leader =
+        LEADER.get_or_init(|| Regex::new(r"[.…·_][-.…·_]{2,}[.…·_]|-{4,}|:\s*").expect("valid regex"));
     let in_table = |r: &Row| {
         tables
             .iter()
@@ -948,6 +969,9 @@ fn listed(doc: &PageText, tables: &[Table]) -> Vec<Item> {
             if !matches!(k, Kind::AbsMax | Kind::Operating) || in_table(&row) {
                 continue;
             }
+            // `V CC ........ 6.5V`: before dots stands a name, in a sentence anything may.
+            let dotted = row.text().contains("....");
+            let compact = |l: &str| l.split_whitespace().collect::<String>();
             let segments: Vec<(f32, String)> = layout::cells(&row.words)
                 .iter()
                 .flat_map(|c| {
@@ -996,7 +1020,11 @@ fn listed(doc: &PageText, tables: &[Table]) -> Vec<Item> {
                             vals: Vals {
                                 param: translate(&param),
                                 own: label.to_lowercase(),
-                                sym: String::new(),
+                                sym: if dotted {
+                                    compact(&label).to_uppercase()
+                                } else {
+                                    String::new()
+                                },
                                 unit: u,
                                 min: None,
                                 typ: None,
@@ -1340,7 +1368,14 @@ pub(crate) fn ratings(doc: &PageText, hint: &Hint) -> Vec<Extracted> {
         }
         match k {
             Kind::AbsMax => {
-                if is_vin(&v) && !is_brief(&row.text()) {
+                if is_vin(&v)
+                    && v.min.is_some_and(|x| x > 0.0)
+                    && v.max.is_some()
+                    && !starts_below(&row.text())
+                {
+                    // A maximum rating starts at ground or below: `1.8 … 6.0 V` is what the part works at.
+                    supply(&mut push, (v.min, v.max), 1, 0.8);
+                } else if is_vin(&v) && !is_brief(&row.text()) {
                     let top = hi.or_else(|| v.rating.iter().copied().reduce(f64::max));
                     push(
                         "supply_voltage.abs_max",
@@ -1525,6 +1560,8 @@ fn drop_impossible(out: &mut Vec<Extracted>) {
     };
     let limit = "supply_voltage.abs_max";
     out.retain(|e| e.property != limit || top(e).is_some_and(|v| v > 0.0));
+    // The upper end of the range stands on another line and was not found.
+    out.retain(|e| e.property != "storage_temperature.abs_max" || top(e).is_none_or(|v| v > 0.0));
     let limit = out.iter().find(|e| e.property == limit).and_then(top);
     out.retain(|e| {
         let beyond = |l: f64| top(e).is_some_and(|v| v > l);

@@ -1191,10 +1191,46 @@ fn ratings_of_the_supply_are_of_nothing_else() {
         read(&[supply], &[("Input voltage", "1", "36")]),
         (volts(6.0), None)
     );
+    // MCP6001 has its operating range under the title of the maximum ratings, RP2350 the level of its inputs.
+    let works = Some(Value::Range {
+        min: Some(1.8),
+        max: Some(6.0),
+        unit: Unit::Volt,
+    });
+    assert_eq!(read(&[("Supply voltage", "1.8", "6.0")], &[]), (None, works));
+    assert_eq!(
+        read(&[("Input voltage VIL", "-0.3", "0.35 × IOVDD")], &[]),
+        (None, None)
+    );
     let brief = ("Supply voltage (400ms)", "-0.3", "40");
     assert_eq!(
         read(&[brief, ("Supply voltage", "-0.3", "35")], &[]).0,
         volts(35.0)
+    );
+}
+
+/// Microchip's list of maximum ratings: dots up to the value, whose minus is no dot.
+#[test]
+fn ratings_behind_dots_keep_their_sign() {
+    let doc = PageText {
+        ocr: Vec::new(),
+        pages: vec![page(
+            2,
+            vec![
+                row(60.0, &[(40.0, "Absolute Maximum Ratings")]),
+                row(80.0, &[(40.0, "VCC ....................6.5V")]),
+                row(95.0, &[(40.0, "Storage temperature ..........-65°C to +150°C")]),
+            ],
+        )],
+    };
+    let got = ratings_of(&doc, "24AA02");
+    assert_eq!(
+        value(&got, "supply_voltage.abs_max").unwrap().value,
+        Value::qty(6.5, Unit::Volt)
+    );
+    assert_eq!(
+        value(&got, "storage_temperature.abs_max").unwrap().value,
+        celsius(-65.0, 150.0)
     );
 }
 

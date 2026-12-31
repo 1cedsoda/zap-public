@@ -20,6 +20,7 @@ pub const PROPERTIES: &[&str] = &[
     "collector_current.abs_max",
     "power_dissipation.abs_max",
     "reverse_voltage.abs_max",
+    "standoff_voltage.recommended",
     "forward_current.abs_max",
     "surge_current.abs_max",
     "forward_voltage.guaranteed",
@@ -36,7 +37,7 @@ impl Extractor for Discretes {
         "discretes"
     }
     fn version(&self) -> u32 {
-        1
+        3
     }
     fn extract(&self, doc: &PageText, hint: &Hint) -> Result<Extraction, String> {
         Ok(Extraction {
@@ -66,6 +67,8 @@ enum Quantity {
     /// Repetitive peak or working peak: what the diode is sold by.
     PeakReverse,
     Reverse,
+    /// What a protection diode is worked at.
+    Standoff,
     ForwardCurrent,
     /// The average rectified current, what a rectifier is rated by where the sheet has it.
     Average,
@@ -79,7 +82,7 @@ use Quantity::*;
 impl Quantity {
     fn unit(self) -> Unit {
         match self {
-            DrainSource | GateSource | CollectorEmitter | EmitterBase | PeakReverse | Reverse
+            DrainSource | GateSource | CollectorEmitter | EmitterBase | PeakReverse | Reverse | Standoff
             | ForwardVoltage => Unit::Volt,
             DrainCurrent | CollectorCurrent | ForwardCurrent | Average | Surge | ReverseCurrent => {
                 Unit::Ampere
@@ -168,6 +171,8 @@ fn by_name(text: &str) -> Option<Quantity> {
         Power
     } else if has(&["surge"]) {
         Surge
+    } else if has(&["stand off voltage", "standoff voltage", "reverse working voltage"]) {
+        Standoff
     } else if has(&["repetitive peak reverse voltage", "peak reverse voltage"]) {
         PeakReverse
     } else if has(&["forward voltage"]) {
@@ -210,6 +215,10 @@ fn columns(r: &Row) -> Vec<(Role, f32)> {
                 "value" | "values" | "rating" | "ratings" | "limit" | "limits" => Role::Plain,
                 _ => return None,
             };
+            // `Rating | Symbol | Value`: the first heads the names.
+            if role == Role::Plain && cells[0].x0 == w.bbox[0] {
+                return None;
+            }
             Some((role, (w.bbox[0] + w.bbox[2]) / 2.0))
         })
         .collect();
@@ -293,11 +302,11 @@ fn lines(doc: &PageText, mpn: &str) -> Vec<Line> {
                 own = None;
                 left = row.words.first().map_or(f32::MAX, |w| w.bbox[0]);
             }
-            // `SS32 | SS33 | SS34 | …` heads a column for each part.
+            // `SS32 | SS33 | SS34 | …` and `2N7000 | 2N7002 | NDS7002A` heads a column for each part.
             let parts: Vec<&crate::Word> = row
                 .words
                 .iter()
-                .filter(|w| rx!(r"^[A-Z]{1,6}-?\d{1,4}[A-Z]{0,3}$").is_match(&w.text))
+                .filter(|w| rx!(r"^\d?[A-Z]{1,6}-?\d{1,4}[A-Z]{0,3}$").is_match(&w.text))
                 .collect();
             if parts.len() >= 3 {
                 let fit = parts
@@ -318,8 +327,11 @@ fn lines(doc: &PageText, mpn: &str) -> Vec<Line> {
             let first = cells.first().map(Cell::text).unwrap_or_default();
             let condition = first.contains('=') || first.starts_with('(');
             // Right of the unit there is no value: a lead's number in a drawing beside the table.
+            // Left of the value columns `V` is the symbol, whose index stands on a line of its own.
+            let from = head.iter().map(|(_, x)| *x).fold(f32::MAX, f32::min);
             let unit_at = cells
                 .iter()
+                .filter(|c| head.is_empty() || c.x1 > from)
                 .find(|c| number(&c.text()).is_none() && electrical(&c.text()).is_some())
                 .map_or(f32::MAX, |c| c.x0);
             let values = cells
@@ -391,8 +403,25 @@ struct Found {
     bbox: Option<[f32; 4]>,
 }
 
-fn found(lines: &[Line]) -> Vec<Found> {
+/// The names of parts that a row of values begins with: `BC547 / BC550` of `BC547 / BC550 45`.
+fn of_parts<'l>(l: &'l Line, family: &str) -> Vec<&'l str> {
+    let words = l
+        .row
+        .words
+        .iter()
+        .map(|w| w.text.trim_matches(|c: char| !c.is_ascii_alphanumeric()));
+    let digits = |w: &str| {
+        w.strip_prefix(family)
+            .is_some_and(|r| r.len() >= 2 && r.as_bytes()[..2].iter().all(u8::is_ascii_digit))
+    };
+    words.filter(|w| !family.is_empty() && digits(w)).collect()
+}
+
+fn found(lines: &[Line], mpn: &str) -> Vec<Found> {
     let mut out = Vec::new();
+    let up = mpn.to_uppercase();
+    // `BC` of `BC547B`, `2N` of `2N3906`: what the parts of one sheet have in common.
+    let family = rx!(r"^\d?[A-Z]+").find(&up).map_or("", |m| m.as_str());
     for (i, l) in lines.iter().enumerate() {
         let Some(q) = l.quantity else { continue };
         let near =
@@ -439,6 +468,17 @@ fn found(lines: &[Line]) -> Vec<Found> {
                 (i + 1..lines.len())
                     .take_while(|&j| near(j) && !lines[j].named && lines[j].quantity.is_none()),
             );
+        }
+        // A row for each part of the family under the name: only that of the part counts.
+        let has_parts = |j: usize| !lines[j].values.is_empty() && !of_parts(&lines[j], family).is_empty();
+        let more = |j: &usize| lines[*j].page == l.page && lines[*j].quantity.is_none() && has_parts(*j);
+        let ours = |j: &usize| of_parts(&lines[*j], family).iter().any(|p| up.starts_with(p));
+        let below: Vec<usize> = (i + 1..lines.len()).take_while(more).collect();
+        if has_parts(i) && !ours(&i) || l.values.is_empty() && !below.is_empty() {
+            // The name may stand in the middle of its rows; what lies above is else of the quantity before.
+            let mut above = (0..i).rev().take_while(more).take_while(|&j| near(j));
+            let found = below.iter().copied().find(&ours).or_else(|| above.find(&ours));
+            rows = found.into_iter().collect();
         }
         rows.retain(|&j| j == i || !excluded(&lines[j].text));
         let around = (i.saturating_sub(3)..(i + 4).min(lines.len()))
@@ -564,7 +604,7 @@ fn condition(text: &str, symbol: &str, unit: Unit) -> Option<f64> {
 }
 
 fn values(doc: &PageText, hint: &Hint) -> Vec<Extracted> {
-    let mut all = found(&lines(doc, &hint.mpn));
+    let mut all = found(&lines(doc, &hint.mpn), &hint.mpn);
     all.retain(|f| !f.hot);
     // `R qJA` for the thermal resistance: the Symbol font's letters are lost, and with them the micro.
     let greek_lost = doc
@@ -723,6 +763,14 @@ fn values(doc: &PageText, hint: &Hint) -> Vec<Extracted> {
                 f,
             );
         }
+    }
+    // The sheet states it as a limit to work at, under whichever column.
+    if !transistor
+        && !bipolar
+        && let Some(f) = all.iter().find(|f| f.quantity == Standoff && f.value != 0.0)
+    {
+        let v = Value::qty(f.value.abs(), Unit::Volt);
+        push("standoff_voltage.recommended", v, vec![], f);
     }
     let zener = zener(doc, &hint.mpn);
     if (transistor || bipolar || diode || zener.is_some())

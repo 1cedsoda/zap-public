@@ -443,6 +443,11 @@ fn set(r: &Rated) -> Option<String> {
     })
 }
 
+/// The upper end of a value.
+fn top(r: &Rated) -> Option<String> {
+    quantity(r.max?, &r.unit)
+}
+
 fn commented(lines: impl Iterator<Item = String>, out: &mut String) {
     for line in lines {
         let _ = writeln!(
@@ -509,6 +514,44 @@ fn model(facts: &Facts, ports: &[PartPort]) -> Option<(&'static str, String)> {
     }
     None
 }
+/// The ports that the words of a datasheet name: `V DD` and `AVDD, DVDD`, but `VDD` not in `Vdd_IO`.
+fn named_in<'p>(words: &str, ports: &[&'p PartPort]) -> Vec<&'p PartPort> {
+    let plain = |t: &str| t.replace('_', "").to_lowercase();
+    let tokens: Vec<String> = words
+        .split(|c: char| !(c.is_ascii_alphanumeric() || c == '_'))
+        .filter(|t| !t.is_empty())
+        .map(plain)
+        .collect();
+    let mut found: Vec<&PartPort> = Vec::new();
+    let mut at = 0;
+    while at < tokens.len() {
+        // An index stands apart from its letter, so a name may be up to three words; the longest one counts.
+        let longest = (1..=3.min(tokens.len() - at)).rev().find_map(|n| {
+            let word = tokens[at..at + n].concat();
+            let port = ports
+                .iter()
+                .find(|p| plain(&p.name) == word && word.contains('v') && word.len() > 2)?;
+            Some((n, *port))
+        });
+        match longest {
+            Some((n, port)) => {
+                at += n;
+                if !found.iter().any(|f| f.name == port.name) {
+                    found.push(port);
+                }
+            }
+            None => at += 1,
+        }
+    }
+    found
+}
+
+/// The rails of a part with a positive and a negative supply (`V+`, `V-`), whose sheet rates the voltage between them.
+fn rails<'p>(inputs: &[&'p PartPort]) -> Option<(&'p PartPort, &'p PartPort)> {
+    let named = |name: &str| inputs.iter().copied().find(|p| p.name == name);
+    (inputs.len() == 2).then(|| Some((named("v_p")?, named("v_n")?)))?
+}
+
 /// The limits and values of a part on its ports.
 fn statements(facts: &Facts, ports: &[PartPort], model: Option<&str>) -> String {
     let named = |property: &str| facts.values.iter().find(|r| r.property == property);
@@ -536,6 +579,30 @@ fn statements(facts: &Facts, ports: &[PartPort], model: Option<&str>) -> String 
                     vin.name,
                     string(&because(rated))
                 );
+            }
+            all if !named_in(&rated.words, all).is_empty() => {
+                supply.push(rated);
+                for port in named_in(&rated.words, all) {
+                    let _ = writeln!(
+                        out,
+                        "  require({}, voltage: {set}{level}, because: {})",
+                        port.name,
+                        string(&because(rated))
+                    );
+                }
+            }
+            // With one rail at ground or beyond it, neither can be further from it than both are apart. The least
+            // voltage between them says nothing about one.
+            all if let (Some((plus, minus)), Some(top)) = (rails(all), top(rated)) => {
+                supply.push(rated);
+                for (port, set) in [(plus, format!("<= {top}")), (minus, format!(">= -{top}"))] {
+                    let _ = writeln!(
+                        out,
+                        "  require({}, voltage: {set}{level}, because: {})",
+                        port.name,
+                        string(&because(rated))
+                    );
+                }
             }
             all => left_out.push(format!(
                 "{property} {set}: {}",
